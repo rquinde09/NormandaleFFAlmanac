@@ -4381,10 +4381,10 @@
       2025
     ],
     "requestedMatchupPeriodId": 12,
-    "standingsUpdateDate": 1795856545630,
+    "standingsUpdateDate": 1795943406774,
     "teamsJoined": 14,
     "transactionScoringPeriod": 12,
-    "waiverLastExecutionDate": 1795856545537,
+    "waiverLastExecutionDate": 1795943406636,
     "waiverProcessStatus": {
       "2026-08-28T07:08:41.999+00:00": 3,
       "2026-08-31T07:09:32.025+00:00": 1,
@@ -4648,13 +4648,13 @@
       },
       "transactionCounter": {
         "acquisitionBudgetSpent": 0,
-        "acquisitions": 48,
+        "acquisitions": 49,
         "drops": 51,
         "matchupAcquisitionTotals": {
           "1": 1,
           "10": 4,
           "11": 4,
-          "12": 3,
+          "12": 4,
           "2": 3,
           "3": 4,
           "4": 6,
@@ -4665,7 +4665,7 @@
           "9": 4
         },
         "misc": 0,
-        "moveToActive": 81,
+        "moveToActive": 82,
         "moveToIR": 3,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -5857,7 +5857,7 @@
     },
     {
       "abbrev": "LFY",
-      "currentProjectedRank": 5,
+      "currentProjectedRank": 6,
       "divisionId": 0,
       "draftDayProjectedRank": 2,
       "eliminated": false,
@@ -6148,7 +6148,7 @@
     },
     {
       "abbrev": "AMON",
-      "currentProjectedRank": 6,
+      "currentProjectedRank": 5,
       "divisionId": 0,
       "draftDayProjectedRank": 5,
       "eliminated": false,
@@ -6375,7 +6375,7 @@
         },
         "misc": 0,
         "moveToActive": 93,
-        "moveToIR": 4,
+        "moveToIR": 5,
         "paid": 0.0,
         "teamCharges": 0.0,
         "trades": 1
