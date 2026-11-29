@@ -17,7 +17,7 @@ export default function AppleIcon() {
           background: "#dc2626",
           color: "white",
           fontSize: 112,
-          fontWeight: 800,
+          fontWeight: 900,
         }}
       >
         N
