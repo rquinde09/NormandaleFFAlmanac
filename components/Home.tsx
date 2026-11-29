@@ -124,8 +124,8 @@ export function Home({ data, view }: { data: HomeData; view: View | null }) {
 // (Luke's pick), renamed and reordered in Round 10. On a phone the last two sit below the cards.
 type MenuItem = { href: string; label: string; icon: string; phoneBelow?: boolean };
 const MENU: MenuItem[] = [
-  { href: "/standings", label: "Power Rankings", icon: "📊" },
-  { href: "/teams", label: "Teams", icon: "👥" },
+  { href: "/standings", label: "Power Rankings", icon: "📊", phoneBelow: true  },
+  { href: "/teams", label: "Teams", icon: "👥", phoneBelow: true  },
   { href: "/records", label: "Records", icon: "📜", phoneBelow: true },
   { href: "/hall-of-mahaan-bakaree", label: "Hall of Mahaan Bakaree", icon: "🏆", phoneBelow: true },
 ];
