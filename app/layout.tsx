@@ -27,7 +27,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <header className="sticky top-0 z-20 border-b border-zinc-900 bg-[#09090b]/90 backdrop-blur">
           <div className="mx-auto max-w-5xl px-4 pt-3 pb-2 md:flex md:items-center md:justify-between md:py-3">
             <Link href="/" className="font-[var(--font-oswald)] text-xl font-bold tracking-tight text-zinc-50">
-              Normandale Nation
+              Normandale Nation Almanac
             </Link>
             <Nav />
           </div>
