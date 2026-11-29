@@ -65,7 +65,7 @@ export function Home({ data, view }: { data: HomeData; view: View | null }) {
       <Menu items={MENU} label="Pages" />
       <div className="grid grid-cols-2 gap-3 md:grid-cols-4">
         <Square title={title("standings")} href={homeHref("standings", links)}>
-          <span className="flex h-14 w-14 items-center justify-center rounded-2xl bg-red-600 text-4xl font-extrabold text-white" aria-hidden>
+          <span className="flex h-14 w-14 items-center justify-center rounded-2xl font-[var(--font-oswald)] text-4xl font-normal text-white" aria-hidden>
             N
           </span>
           <span className="mt-2 text-2xl font-semibold text-zinc-200">Season {data.standings.number}</span>
