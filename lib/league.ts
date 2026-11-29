@@ -300,7 +300,7 @@ export function getLeague(): League {
     const rosters = acquisitions(s.seasonId).rosters;
     const division = new Map(s.teams.map((t) => [t.id, t.divisionId ?? 0]));
     const optimized = complete && seasonBench.length ? optimizedSeeds(seasonGames, seasonBench, division) : null;
-    const hurt = seasonInjuries(s.seasonId, complete);
+    const hurt = seasonInjuries(s.seasonId);
     injured.push(...(hurt ?? []).map((i) => ({ ...i, person: credit.get(i.teamId)! })));
 
     // Playoff weeks as scheduled, byes and undecided games included, in ESPN's (bracket) order

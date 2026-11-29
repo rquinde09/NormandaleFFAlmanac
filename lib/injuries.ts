@@ -11,12 +11,13 @@
 // week he missed, so a player traded or picked up while out counts for both teams, and one hurt again
 // after he came back counts again ("AJ Brown is a three count").
 //
-// A team that let him go before he missed a game is charged only if he never played again that
-// season, which is how the site owner checked a player "on IR and dropped" ("I checked the status of
-// the player to confirm if it said they were out for the season"): the game logs can't tell a player
-// dropped because he got hurt from one dropped healthy, and nobody knows who's out for the season
-// until it's over. So those count once the season is over (2023's Chubb and Burrow, 2018's Alex
-// Smith). A missed game also covers a suspension or a healthy scratch. D/STs are left out.
+// A team that let him go before he missed a game is charged only if he hasn't played since, which is
+// how the site owner checked a player "on IR and dropped" ("I checked the status of the player to
+// confirm if it said they were out for the season"): the game logs can't tell a player dropped because
+// he got hurt from one dropped healthy (2023's Chubb and Burrow, 2018's Alex Smith). While a season is
+// on, that counts as soon as he misses a game (the site owner, 2026-11-28: "we do not need to wait
+// until the end of the season"), so a count drops if he comes back. A missed game also covers a
+// suspension or a healthy scratch. D/STs are left out.
 import fs from "node:fs";
 import path from "node:path";
 import { readLineups } from "@/lib/bench";
@@ -45,12 +46,12 @@ export function readPlayers(season: number): RawPlayers | null {
 
 export type Injury = {
   season: number;
-  week: number; // when it counted: the first game he missed while on the team, or the season's last week (letGo)
+  week: number; // when it counted: the first game he missed while on the team (letGo: after it let him go)
   // When he became the team's injury: the game he got hurt in if he was on the team for it, otherwise
   // `week` (picked up or traded for while out). The latest injury is the one with the latest `since`.
   since: number;
   hurt: number | null; // his last game before the missed ones; null if he hadn't played that season
-  letGo: boolean; // the team let him go after his last game, and he never played again that season
+  letGo: boolean; // the team let him go after his last game, and he hasn't played since (that season)
   teamId: number;
   playerId: number;
   name: string;
@@ -58,11 +59,12 @@ export type Injury = {
 
 const D_ST = 16;
 
-// The season's injuries, oldest first; null without game logs (2017). `complete`: the season is over.
-export function injuries(season: number, complete: boolean): Injury[] | null {
+// The season's injuries so far, oldest first; null without game logs (2017)
+export function injuries(season: number): Injury[] | null {
   const players = readPlayers(season);
   const lineups = readLineups(season);
   if (!players?.weekly || !lineups?.weeks.length || players.players.some((p) => p.games === undefined)) return null;
+  const lastRoster = Math.max(...lineups.weeks.map((w) => w.scoringPeriodId)); // the latest week with rosters
 
   // Whose roster each player was on, week by week (any slot)
   const held = new Map<number, Map<number, number>>();
@@ -95,10 +97,12 @@ export function injuries(season: number, complete: boolean): Injury[] | null {
       const since = hurt !== null && teams.get(hurt) === teamId ? hurt : period;
       out.push({ season, week: period, since, hurt, letGo: false, teamId, playerId: p.playerId, name: p.fullName ?? `Player ${p.playerId}` });
     }
-    // Out for the season: the team that had him in his last game, if it let him go before he missed one
+    // Out since: the team that had him in his last game, if it let him go before he missed one. It
+    // counts in the week of his first game missed, once that week's rosters are in.
     const letGo = hurt === null ? undefined : teams.get(hurt);
-    if (complete && letGo !== undefined && !charged.has(letGo) && log.slice(hurt!).includes("M")) {
-      out.push({ season, week: log.length, since: hurt!, hurt, letGo: true, teamId: letGo, playerId: p.playerId, name: p.fullName ?? `Player ${p.playerId}` });
+    const missed = hurt === null ? 0 : log.indexOf("M", hurt) + 1;
+    if (letGo !== undefined && !charged.has(letGo) && missed > 0 && missed <= lastRoster) {
+      out.push({ season, week: missed, since: hurt!, hurt, letGo: true, teamId: letGo, playerId: p.playerId, name: p.fullName ?? `Player ${p.playerId}` });
     }
   }
   return out.sort((a, b) => a.since - b.since || a.week - b.week || a.name.localeCompare(b.name));

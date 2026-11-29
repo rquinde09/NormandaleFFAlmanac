@@ -322,7 +322,8 @@ Env vars, same names in `.env.local` and in Actions secrets: `ESPN_LEAGUE_ID`, `
   says what the record is, the new holder, number and game or season, the old record, and the
   holder's top scorer that week (game records) or the game that took the lead (League records).
   Title: "Abdi breaks The Escape Artist". Through 2026 week 10 there are two, both League records
-  in week 3 (Abdi's Escape Artist, Randy's Heartbreak Hotel); since 2018 there would be 42.
+  in week 3 (Abdi's Escape Artist, Randy's Heartbreak Hotel); since 2018 there would be 49
+  (2026-11-28, through week 11).
 - Old Google Sites URLs redirect in `next.config.ts`: `/home`, `/league-history` (to
   `/standings?view=all`), `/leaderboard` (to `/standings`, its query carried over),
   `/retired-teams`, `/records/game-records`, `/records/season-records`. `/teams/<name>` and
@@ -580,8 +581,9 @@ Env vars, same names in `.env.local` and in Actions secrets: `ESPN_LEAGUE_ID`, `
     season in progress included; a tie goes to fewer seasons (`careerInjuries`, counted from
     `league.injuries`, so the record-break news cuts it at each week). Each entry names the
     manager's latest: the injury that became his last, by `Injury.since` (the site owner, 2026-11-27:
-    AJ's is Jordan Addison, Randy's Jonathon Brooks "after week 12 … AJ Brown"). Through 2026 week
-    11: Jeremy 127, AJ 112, Suny 109.
+    AJ's is Jordan Addison, Randy's Jonathon Brooks "after week 12 … AJ Brown"; since let-go players
+    count during the season, 2026-11-28, Randy's is Omar Cooper Jr., let go after week 10). Through
+    2026 week 11: Jeremy 128, AJ 114, Suny 109.
 
   On a phone, small cards two to a row, as in his mockup: the name in red capitals, the
   description (none on the Match Up records, as mocked), the number, the holder ("Luke def.
@@ -654,22 +656,25 @@ Env vars, same names in `.env.local` and in Actions secrets: `ESPN_LEAGUE_ID`, `
   It counts in the week of his first game missed on that roster (`Injury.week`), which is how the
   live season and the record-break news cut it. His other case, a player "on IR and dropped",
   which he confirmed from the player's status ("out for the season"): a team that had him in his
-  last game and let him go before he missed one is charged only if he never played again that
-  season (`letGo`), counted once the season is over (`week` = its last week), since game logs
-  can't tell a player dropped hurt from one dropped healthy (2023's Chubb and Burrow, 2018's Alex
-  Smith). Counting that for the live season ("hasn't played since") would add his Reed, Dart,
-  Michael Wilson, Omar Cooper, Achane and Brooks for Jeremy, plus 14 more he didn't list (2026
-  through week 11); a question for him. `Injury.since` (the game he got hurt in while on the team,
+  last game and let him go before he missed one is charged only if he hasn't played since
+  (`letGo`), since game logs can't tell a player dropped hurt from one dropped healthy (2023's
+  Chubb and Burrow, 2018's Alex Smith). While a season is on, that counts from the week of his
+  first game missed (`week`), once that week's rosters are in, and comes off if he plays again (the
+  site owner, 2026-11-28: "the let go players can be counted and we do not need to wait until the
+  end of the season"). In 2026 through week 11 that's 20 of 101: his Reed and Achane for Robel,
+  Brooks for Jeremy, Dart and Omar Cooper for Randy and Michael Wilson for Ammari, and 14 he didn't
+  list, among them Kyler Murray for Randy a second time (let go after week 8). `Injury.since` (the game he got hurt in while on the team,
   or the week the team got him while out) orders the latest. Benched that week counts (Kamara,
   Ammari's 2025); so does a suspension or a healthy scratch, which look the same; the notes say so
   (`INJURIES_COUNTED` in `lib/review.ts`, one wording everywhere). D/STs are left out. Seasons
   2018–2025 average 8.7 to 16.6 a team-season; 2017 has none (`TeamSeason.injuries` null). His
-  2026 list (68 through week 11, by hand) differs from the rule's 81: he left out single games the
+  2026 list (68 through week 11, by hand) differs from the rule's 101: he left out single games the
   logs show (Keenan Allen and Zay Flowers for Jeremy, Justin Jefferson for Andrew) and longer ones
   (Deebo Samuel 3 games on Nigel's bench, Jayden Daniels 2 on Robel's IR, Rashee Rice 2 for
   Jeremy), counted Lamar Jackson and DeVonta Smith once though each missed two separate stretches,
-  and counted the dropped-when-hurt players above and Goedert, Price, Croskey-Merritt, Jordan
-  Mason and Kyler Murray for the teams that let them go before they missed a game. The IR slot
+  left out 14 of the let-go players above, and counted Goedert, Price, Croskey-Merritt, Jordan
+  Mason and Kyler Murray (Kaden's) for teams that let them go before they missed a game, though
+  each came back. The IR slot
   (2025 on, one per team) was the Round 10 idea; it counts managers' IR moves, not injuries, so it
   isn't used.
 - Season pages (`lib/seasons.ts`, `components/Bracket.tsx`, Luke 2026-11-15). `/seasons` lists
@@ -886,8 +891,9 @@ Records (game and season subpages, kept by hand, "Will Update End of Season").
    say a champion seeded in the bottom half, gives Robel 2021 and Jeremy 2019); (7) The
    Infirmary's name. His injury clarification (2026-11-27) is built: every rostered player counts,
    each stretch of missed games once per team, The Infirmary's latest, and the season pages'
-   "How the … stats are counted". Open: whether players let go right after getting hurt count
-   while the season is on (see Injuries). Next: the domain.
+   "How the … stats are counted". His answer of 2026-11-28 is built too: players let go right
+   after getting hurt count while the season is on, as long as they haven't played since (see
+   Injuries). Next: the domain.
 
 Later, not v1: head-to-head records, photos for the Hall.
 

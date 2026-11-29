@@ -630,7 +630,7 @@ check(VIEWS.map((v) => v.label).join() === "Power Rankings,Season Averages,Caree
 // logs. 2023: Jefferson hurt in week 5 (out through Minnesota's week 13 bye), Walker missing weeks
 // 12–13, Stafford one game for Kaden (one missed game counts now); 2025: Kamara, benched by Ammari the
 // week he got hurt. Chubb (2023, week 2), Burrow (2023, week 11) and Alex Smith (2018, week 11) were
-// let go before they missed a game and never played again that season, so they count at its end.
+// let go before they missed a game and never played again that season, so they count for that team.
 const hurtIn = (season: number, person: string, name: string) => full.injuries.find((i) => i.season === season && i.person === person && i.name === name);
 const knownHurt: [number, string, string, number, boolean][] = [
   [2023, "randy", "Justin Jefferson", 5, false],
@@ -651,17 +651,19 @@ check(knownHurt.every(([y, p, n, w, letGo]) => hurtIn(y, p, n)?.hurt === w && hu
 // Goedert for AJ, Price for Ryan, Tank Dell for Robel and AJ but not Ammari (he came back the week
 // Ammari got him). Adonai Mitchell counts for Ryan only: Jeremy let him go before he missed a game.
 // Unlike his list, Robel isn't charged for Goedert, traded before he missed a game and back in week 5.
+// Let go before he missed a game and not back counts now (2026-11-28): Kyler Murray twice for Randy,
+// on his bench in week 2 and let go after week 8, so Randy's latest is Omar Cooper Jr. (after week 10).
 const hurt26 = (person: string, name: string) => full.injuries.filter((i) => i.season === 2026 && i.week <= 11 && i.person === person && i.name === name).length;
 const owner26: [string, string, number][] = [
   ["randy", "A.J. Brown", 2], ["kyle", "TreVeyon Henderson", 2], ["suny", "RJ Harvey", 2], ["ryan", "Ladd McConkey", 2],
   ["jeremy", "Jeremiyah Love", 2], ["kaden", "DJ Moore", 1], ["randy", "Jonathon Brooks", 1], ["robel", "Dallas Goedert", 0],
   ["aj", "Dallas Goedert", 1], ["ryan", "Jadarian Price", 1], ["robel", "Tank Dell", 1], ["aj", "Tank Dell", 1], ["ammari", "Tank Dell", 0],
-  ["ryan", "Adonai Mitchell", 1], ["jeremy", "Adonai Mitchell", 0], ["aj", "Adonai Mitchell", 0], ["randy", "Kyler Murray", 1],
+  ["ryan", "Adonai Mitchell", 1], ["jeremy", "Adonai Mitchell", 0], ["aj", "Adonai Mitchell", 0], ["randy", "Kyler Murray", 2],
 ];
 const owner26Off = owner26.filter(([p, n, c]) => hurt26(p, n) !== c);
 // His latest for each manager, through week 11 (Randy's becomes A.J. Brown once he misses week 12)
 const latest26 = careerInjuries(cutAt(2026, 11));
-const latestWant: [string, string][] = [["aj", "Jordan Addison"], ["jeremy", "Jeremiyah Love"], ["randy", "Jonathon Brooks"], ["kaden", "Mike Evans"]];
+const latestWant: [string, string][] = [["aj", "Jordan Addison"], ["jeremy", "Jeremiyah Love"], ["randy", "Omar Cooper Jr."], ["kaden", "Mike Evans"]];
 const latestOff = latestWant.filter(([p, n]) => latest26.get(p)?.latest?.name !== n);
 check(owner26Off.length === 0 && latestOff.length === 0, "injuries: the site owner's 2026 examples through week 11, and the latest for AJ, Jeremy, Randy and Kaden",
   [...owner26Off.map(([p, n, c]) => `${p} ${n} ${hurt26(p, n)}, not ${c}`), ...latestOff.map(([p]) => `${p} latest ${latest26.get(p)?.latest?.name}`)].join(", "));
@@ -676,9 +678,11 @@ check(logsOff.length === 0, "game logs: every player who scored in a lineup play
 // Every team-season from 2018 has a count (2017 none), and each season's counts are its injuries
 const countsOff = full.teamSeasons.filter((t) =>
   t.season === 2017 ? t.injuries !== null : t.injuries !== full.injuries.filter((i) => i.season === t.season && i.teamId === t.teamId).length);
-const seasonOver = new Map(full.seasons.map((s) => [s.season, s.complete]));
-check(countsOff.length === 0 && full.injuries.every((i) => (i.hurt === null || i.week > i.hurt) && i.since <= i.week && (!i.letGo || seasonOver.get(i.season))),
-  "injuries counted for every team-season from 2018 (none for 2017); out-for-the-season ones once it's over", `${full.injuries.length} through ${latestSeason(full).season} week ${latestSeason(full).throughWeek}`);
+// A player let go before he missed a game counts, while the season is on too (the site owner,
+// 2026-11-28), only if he hasn't played since: no game after his last one
+const playedAfter = (i: (typeof full.injuries)[number]) => readPlayers(i.season)!.players.find((p) => p.playerId === i.playerId)!.games!.slice(i.hurt!).includes("P");
+check(countsOff.length === 0 && full.injuries.every((i) => (i.hurt === null || i.week > i.hurt) && i.since <= i.week && (!i.letGo || !playedAfter(i))),
+  "injuries counted for every team-season from 2018 (none for 2017); a player let go before he missed a game only if he hasn't played since", `${full.injuries.length} through ${latestSeason(full).season} week ${latestSeason(full).throughWeek}`);
 // Injuries in Against the Odds is the league's average minus the team's count, so it adds up to zero
 const injurySums = full.seasons.filter((s) => s.season >= 2018).map((info) => reviews.filter(({ s }) => s.season === info.season).reduce((n, { s }) => n + (s.review.injuries.value ?? 0), 0));
 check(injurySums.every((n) => Math.abs(n) < 1e-6) && reviews.every(({ s }) => (s.review.injuries.value === null) === (s.season === 2017)),
