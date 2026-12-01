@@ -3151,11 +3151,11 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "12": 90.02
+          "12": 96.32
         },
         "teamId": 3,
         "tiebreak": 0.0,
-        "totalPoints": 0.0
+        "totalPoints": 96.32
       },
       "home": {
         "adjustment": 0.0,
@@ -3172,12 +3172,12 @@
         },
         "teamId": 19,
         "tiebreak": 0.0,
-        "totalPoints": 0.0
+        "totalPoints": 84.04
       },
       "id": 78,
       "matchupPeriodId": 12,
       "playoffTierType": "NONE",
-      "winner": "UNDECIDED"
+      "winner": "AWAY"
     },
     {
       "away": {
@@ -3195,7 +3195,7 @@
         },
         "teamId": 9,
         "tiebreak": 0.0,
-        "totalPoints": 0.0
+        "totalPoints": 119.92
       },
       "home": {
         "adjustment": 0.0,
@@ -3208,16 +3208,16 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "12": 101.34
+          "12": 153.34
         },
         "teamId": 12,
         "tiebreak": 0.0,
-        "totalPoints": 0.0
+        "totalPoints": 153.34
       },
       "id": 79,
       "matchupPeriodId": 12,
       "playoffTierType": "NONE",
-      "winner": "UNDECIDED"
+      "winner": "HOME"
     },
     {
       "away": {
@@ -3235,7 +3235,7 @@
         },
         "teamId": 1,
         "tiebreak": 0.0,
-        "totalPoints": 0.0
+        "totalPoints": 132.3
       },
       "home": {
         "adjustment": 0.0,
@@ -3252,12 +3252,12 @@
         },
         "teamId": 16,
         "tiebreak": 0.0,
-        "totalPoints": 0.0
+        "totalPoints": 178.86
       },
       "id": 80,
       "matchupPeriodId": 12,
       "playoffTierType": "NONE",
-      "winner": "UNDECIDED"
+      "winner": "HOME"
     },
     {
       "away": {
@@ -3275,7 +3275,7 @@
         },
         "teamId": 11,
         "tiebreak": 0.0,
-        "totalPoints": 0.0
+        "totalPoints": 96.42
       },
       "home": {
         "adjustment": 0.0,
@@ -3288,16 +3288,16 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "12": 128.5
+          "12": 143.42
         },
         "teamId": 17,
         "tiebreak": 0.0,
-        "totalPoints": 0.0
+        "totalPoints": 143.42
       },
       "id": 81,
       "matchupPeriodId": 12,
       "playoffTierType": "NONE",
-      "winner": "UNDECIDED"
+      "winner": "HOME"
     },
     {
       "away": {
@@ -3311,11 +3311,11 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "12": 91.62
+          "12": 153.92
         },
         "teamId": 13,
         "tiebreak": 0.0,
-        "totalPoints": 0.0
+        "totalPoints": 153.92
       },
       "home": {
         "adjustment": 0.0,
@@ -3328,16 +3328,16 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "12": 100.44
+          "12": 130.14
         },
         "teamId": 2,
         "tiebreak": 0.0,
-        "totalPoints": 0.0
+        "totalPoints": 130.14
       },
       "id": 82,
       "matchupPeriodId": 12,
       "playoffTierType": "NONE",
-      "winner": "UNDECIDED"
+      "winner": "AWAY"
     },
     {
       "away": {
@@ -3355,7 +3355,7 @@
         },
         "teamId": 15,
         "tiebreak": 0.0,
-        "totalPoints": 0.0
+        "totalPoints": 77.52
       },
       "home": {
         "adjustment": 0.0,
@@ -3368,16 +3368,16 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "12": 113.62
+          "12": 109.62
         },
         "teamId": 20,
         "tiebreak": 0.0,
-        "totalPoints": 0.0
+        "totalPoints": 109.62
       },
       "id": 83,
       "matchupPeriodId": 12,
       "playoffTierType": "NONE",
-      "winner": "UNDECIDED"
+      "winner": "HOME"
     },
     {
       "away": {
@@ -3395,7 +3395,7 @@
         },
         "teamId": 8,
         "tiebreak": 0.0,
-        "totalPoints": 0.0
+        "totalPoints": 74.34
       },
       "home": {
         "adjustment": 0.0,
@@ -3412,26 +3412,44 @@
         },
         "teamId": 18,
         "tiebreak": 0.0,
-        "totalPoints": 0.0
+        "totalPoints": 57.5
       },
       "id": 84,
       "matchupPeriodId": 12,
       "playoffTierType": "NONE",
-      "winner": "UNDECIDED"
+      "winner": "AWAY"
     },
     {
       "away": {
         "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
+        "pointsByScoringPeriod": {
+          "13": 0.0
+        },
         "teamId": 19,
         "tiebreak": 0.0,
         "totalPoints": 0.0
       },
       "home": {
         "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
+        "pointsByScoringPeriod": {
+          "13": 0.0
+        },
         "teamId": 12,
         "tiebreak": 0.0,
         "totalPoints": 0.0
@@ -3444,16 +3462,34 @@
     {
       "away": {
         "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
+        "pointsByScoringPeriod": {
+          "13": 0.0
+        },
         "teamId": 16,
         "tiebreak": 0.0,
         "totalPoints": 0.0
       },
       "home": {
         "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
+        "pointsByScoringPeriod": {
+          "13": 0.0
+        },
         "teamId": 3,
         "tiebreak": 0.0,
         "totalPoints": 0.0
@@ -3466,16 +3502,34 @@
     {
       "away": {
         "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
+        "pointsByScoringPeriod": {
+          "13": 0.0
+        },
         "teamId": 17,
         "tiebreak": 0.0,
         "totalPoints": 0.0
       },
       "home": {
         "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
+        "pointsByScoringPeriod": {
+          "13": 0.0
+        },
         "teamId": 9,
         "tiebreak": 0.0,
         "totalPoints": 0.0
@@ -3488,16 +3542,34 @@
     {
       "away": {
         "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
+        "pointsByScoringPeriod": {
+          "13": 0.0
+        },
         "teamId": 2,
         "tiebreak": 0.0,
         "totalPoints": 0.0
       },
       "home": {
         "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
+        "pointsByScoringPeriod": {
+          "13": 0.0
+        },
         "teamId": 1,
         "tiebreak": 0.0,
         "totalPoints": 0.0
@@ -3510,16 +3582,34 @@
     {
       "away": {
         "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
+        "pointsByScoringPeriod": {
+          "13": 0.0
+        },
         "teamId": 20,
         "tiebreak": 0.0,
         "totalPoints": 0.0
       },
       "home": {
         "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
+        "pointsByScoringPeriod": {
+          "13": 0.0
+        },
         "teamId": 11,
         "tiebreak": 0.0,
         "totalPoints": 0.0
@@ -3532,16 +3622,34 @@
     {
       "away": {
         "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
+        "pointsByScoringPeriod": {
+          "13": 0.0
+        },
         "teamId": 18,
         "tiebreak": 0.0,
         "totalPoints": 0.0
       },
       "home": {
         "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
+        "pointsByScoringPeriod": {
+          "13": 0.0
+        },
         "teamId": 13,
         "tiebreak": 0.0,
         "totalPoints": 0.0
@@ -3554,16 +3662,34 @@
     {
       "away": {
         "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
+        "pointsByScoringPeriod": {
+          "13": 0.0
+        },
         "teamId": 8,
         "tiebreak": 0.0,
         "totalPoints": 0.0
       },
       "home": {
         "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
+        "pointsByScoringPeriod": {
+          "13": 0.0
+        },
         "teamId": 15,
         "tiebreak": 0.0,
         "totalPoints": 0.0
@@ -3728,7 +3854,7 @@
       "winner": "UNDECIDED"
     }
   ],
-  "scoringPeriodId": 12,
+  "scoringPeriodId": 13,
   "seasonId": 2026,
   "segmentId": 0,
   "settings": {
@@ -4358,7 +4484,7 @@
     "activatedDate": 1786414062809,
     "createdAsLeagueType": 0,
     "currentLeagueType": 0,
-    "currentMatchupPeriod": 12,
+    "currentMatchupPeriod": 13,
     "finalScoringPeriod": 17,
     "firstScoringPeriod": 1,
     "isActive": true,
@@ -4368,7 +4494,7 @@
     "isToBeDeleted": false,
     "isViewable": false,
     "isWaiverOrderEdited": false,
-    "latestScoringPeriod": 12,
+    "latestScoringPeriod": 13,
     "previousSeasons": [
       2017,
       2018,
@@ -4380,11 +4506,11 @@
       2024,
       2025
     ],
-    "requestedMatchupPeriodId": 12,
-    "standingsUpdateDate": 1796028828814,
+    "requestedMatchupPeriodId": 13,
+    "standingsUpdateDate": 1796116019364,
     "teamsJoined": 14,
-    "transactionScoringPeriod": 12,
-    "waiverLastExecutionDate": 1796028828403,
+    "transactionScoringPeriod": 13,
+    "waiverLastExecutionDate": 1796116019227,
     "waiverProcessStatus": {
       "2026-08-28T07:08:41.999+00:00": 3,
       "2026-08-31T07:09:32.025+00:00": 1,
@@ -4449,8 +4575,8 @@
         "{0315B39C-8650-4799-A87D-B38CE878FC4B}"
       ],
       "playoffClinchType": "UNKNOWN",
-      "playoffSeed": 8,
-      "points": 1256.12,
+      "playoffSeed": 9,
+      "points": 1388.4199999999998,
       "pointsAdjusted": 0.0,
       "pointsDelta": 0.0,
       "primaryOwner": "{36DFC88A-C92D-478D-9FC8-8AC92DE78D3A}",
@@ -4459,23 +4585,23 @@
       "record": {
         "away": {
           "gamesBack": 0.0,
-          "losses": 3,
-          "percentage": 0.4,
+          "losses": 4,
+          "percentage": 0.3333333333333333,
           "pointsAgainst": 0.0,
           "pointsFor": 0.0,
-          "streakLength": 1,
+          "streakLength": 2,
           "streakType": "LOSS",
           "ties": 0,
           "wins": 2
         },
         "division": {
-          "gamesBack": 3.0,
-          "losses": 6,
-          "percentage": 0.45454545454545453,
+          "gamesBack": 4.0,
+          "losses": 7,
+          "percentage": 0.4166666666666667,
           "pointsAgainst": 0.0,
           "pointsFor": 0.0,
           "streakLength": 1,
-          "streakType": "WIN",
+          "streakType": "LOSS",
           "ties": 0,
           "wins": 5
         },
@@ -4491,13 +4617,13 @@
           "wins": 3
         },
         "overall": {
-          "gamesBack": 3.0,
-          "losses": 6,
-          "percentage": 0.45454545454545453,
-          "pointsAgainst": 1256.6,
-          "pointsFor": 1256.12,
+          "gamesBack": 4.0,
+          "losses": 7,
+          "percentage": 0.4166666666666667,
+          "pointsAgainst": 1435.46,
+          "pointsFor": 1388.4199999999998,
           "streakLength": 1,
-          "streakType": "WIN",
+          "streakType": "LOSS",
           "ties": 0,
           "wins": 5
         }
@@ -4536,45 +4662,45 @@
         "125": 0.0,
         "128": 0.0,
         "129": 0.0,
-        "130": 6.0,
+        "130": 7.0,
         "132": 1.0,
         "133": 2.0,
         "134": 0.0,
         "135": 0.0,
         "136": 0.0,
         "19": 0.0,
-        "198": 7.0,
+        "198": 8.0,
         "20": 10.0,
         "201": 0.0,
         "206": 0.0,
         "209": 0.0,
-        "24": 1618.0,
-        "25": 10.0,
-        "26": 0.0,
-        "3": 2613.0,
-        "4": 18.0,
-        "42": 2948.0,
-        "43": 21.0,
+        "24": 1773.0,
+        "25": 11.0,
+        "26": 1.0,
+        "3": 2958.0,
+        "4": 20.0,
+        "42": 3218.0,
+        "43": 22.0,
         "44": 0.0,
-        "53": 272.0,
+        "53": 295.0,
         "63": 0.0,
-        "72": 5.0,
-        "77": 5.0,
-        "80": 8.0,
-        "85": 1.0,
-        "86": 33.0,
+        "72": 6.0,
+        "77": 7.0,
+        "80": 9.0,
+        "85": 2.0,
+        "86": 35.0,
         "89": 1.0,
         "90": 0.0,
         "91": 3.0,
-        "92": 3.0,
+        "92": 4.0,
         "93": 0.0,
-        "95": 10.0,
+        "95": 12.0,
         "96": 8.0,
         "97": 0.0,
         "98": 0.0,
-        "99": 19.0
+        "99": 28.0
       },
-      "waiverRank": 13
+      "waiverRank": 6
     },
     {
       "abbrev": "BBL",
@@ -4594,7 +4720,7 @@
       ],
       "playoffClinchType": "UNKNOWN",
       "playoffSeed": 11,
-      "points": 1077.96,
+      "points": 1208.1,
       "pointsAdjusted": 0.0,
       "pointsDelta": 0.0,
       "primaryOwner": "{95984AA0-C6D7-4C9F-A2B5-6680E44FADDE}",
@@ -4613,35 +4739,35 @@
           "wins": 2
         },
         "division": {
-          "gamesBack": 3.0,
-          "losses": 6,
-          "percentage": 0.45454545454545453,
+          "gamesBack": 4.0,
+          "losses": 7,
+          "percentage": 0.4166666666666667,
           "pointsAgainst": 0.0,
           "pointsFor": 0.0,
-          "streakLength": 3,
-          "streakType": "WIN",
+          "streakLength": 1,
+          "streakType": "LOSS",
           "ties": 0,
           "wins": 5
         },
         "home": {
           "gamesBack": 0.0,
-          "losses": 3,
-          "percentage": 0.5,
+          "losses": 4,
+          "percentage": 0.42857142857142855,
           "pointsAgainst": 0.0,
           "pointsFor": 0.0,
-          "streakLength": 2,
-          "streakType": "WIN",
+          "streakLength": 1,
+          "streakType": "LOSS",
           "ties": 0,
           "wins": 3
         },
         "overall": {
-          "gamesBack": 3.0,
-          "losses": 6,
-          "percentage": 0.45454545454545453,
-          "pointsAgainst": 1146.16,
-          "pointsFor": 1077.96,
-          "streakLength": 3,
-          "streakType": "WIN",
+          "gamesBack": 4.0,
+          "losses": 7,
+          "percentage": 0.4166666666666667,
+          "pointsAgainst": 1300.0800000000002,
+          "pointsFor": 1208.1,
+          "streakLength": 1,
+          "streakType": "LOSS",
           "ties": 0,
           "wins": 5
         }
@@ -4665,7 +4791,7 @@
           "9": 4
         },
         "misc": 0,
-        "moveToActive": 82,
+        "moveToActive": 84,
         "moveToIR": 3,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -4673,53 +4799,53 @@
       },
       "valuesByStat": {
         "101": 0.0,
-        "102": 0.0,
+        "102": 1.0,
         "103": 0.0,
         "104": 2.0,
-        "123": 1.0,
+        "123": 2.0,
         "124": 1.0,
         "125": 0.0,
         "128": 0.0,
         "129": 1.0,
         "130": 3.0,
-        "132": 1.0,
+        "132": 2.0,
         "133": 4.0,
         "134": 0.0,
         "135": 0.0,
         "136": 0.0,
         "19": 0.0,
-        "198": 6.0,
+        "198": 8.0,
         "20": 8.0,
         "201": 1.0,
         "206": 0.0,
         "209": 0.0,
-        "24": 2338.0,
-        "25": 15.0,
+        "24": 2760.0,
+        "25": 19.0,
         "26": 0.0,
-        "3": 2259.0,
-        "4": 20.0,
-        "42": 2018.0,
+        "3": 2605.0,
+        "4": 22.0,
+        "42": 2149.0,
         "43": 4.0,
         "44": 1.0,
-        "53": 199.0,
+        "53": 211.0,
         "63": 0.0,
         "72": 2.0,
         "77": 3.0,
         "80": 10.0,
         "85": 1.0,
-        "86": 31.0,
+        "86": 32.0,
         "89": 0.0,
         "90": 2.0,
         "91": 2.0,
         "92": 1.0,
         "93": 0.0,
-        "95": 5.0,
+        "95": 6.0,
         "96": 7.0,
         "97": 0.0,
         "98": 1.0,
         "99": 24.0
       },
-      "waiverRank": 10
+      "waiverRank": 4
     },
     {
       "abbrev": "LLA",
@@ -4737,9 +4863,9 @@
       "owners": [
         "{3C0E9C5C-0F6D-4167-9AE2-BFE959FF1FF3}"
       ],
-      "playoffClinchType": "UNKNOWN",
-      "playoffSeed": 1,
-      "points": 1350.54,
+      "playoffClinchType": "PLAYOFFS",
+      "playoffSeed": 2,
+      "points": 1446.86,
       "pointsAdjusted": 0.0,
       "pointsDelta": 0.0,
       "primaryOwner": "{3C0E9C5C-0F6D-4167-9AE2-BFE959FF1FF3}",
@@ -4749,24 +4875,24 @@
         "away": {
           "gamesBack": 0.0,
           "losses": 1,
-          "percentage": 0.8,
+          "percentage": 0.8333333333333334,
           "pointsAgainst": 0.0,
           "pointsFor": 0.0,
           "streakLength": 1,
-          "streakType": "LOSS",
+          "streakType": "WIN",
           "ties": 0,
-          "wins": 4
+          "wins": 5
         },
         "division": {
           "gamesBack": 0.0,
           "losses": 3,
-          "percentage": 0.7272727272727273,
+          "percentage": 0.75,
           "pointsAgainst": 0.0,
           "pointsFor": 0.0,
           "streakLength": 1,
-          "streakType": "LOSS",
+          "streakType": "WIN",
           "ties": 0,
-          "wins": 8
+          "wins": 9
         },
         "home": {
           "gamesBack": 0.0,
@@ -4782,13 +4908,13 @@
         "overall": {
           "gamesBack": 0.0,
           "losses": 3,
-          "percentage": 0.7272727272727273,
-          "pointsAgainst": 1252.56,
-          "pointsFor": 1350.54,
+          "percentage": 0.75,
+          "pointsAgainst": 1336.6,
+          "pointsFor": 1446.86,
           "streakLength": 1,
-          "streakType": "LOSS",
+          "streakType": "WIN",
           "ties": 0,
-          "wins": 8
+          "wins": 9
         }
       },
       "transactionCounter": {
@@ -4809,7 +4935,7 @@
           "9": 1
         },
         "misc": 0,
-        "moveToActive": 31,
+        "moveToActive": 32,
         "moveToIR": 2,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -4833,41 +4959,41 @@
         "136": 0.0,
         "19": 2.0,
         "198": 2.0,
-        "20": 6.0,
+        "20": 7.0,
         "201": 0.0,
         "206": 0.0,
         "209": 0.0,
-        "24": 1144.0,
-        "25": 8.0,
+        "24": 1240.0,
+        "25": 9.0,
         "26": 0.0,
-        "3": 2781.0,
+        "3": 2979.0,
         "4": 24.0,
-        "42": 3689.0,
-        "43": 23.0,
+        "42": 4067.0,
+        "43": 24.0,
         "44": 1.0,
-        "53": 346.0,
+        "53": 373.0,
         "63": 0.0,
-        "72": 4.0,
-        "77": 3.0,
+        "72": 5.0,
+        "77": 4.0,
         "80": 8.0,
-        "85": 7.0,
+        "85": 8.0,
         "86": 22.0,
         "89": 0.0,
         "90": 2.0,
         "91": 3.0,
         "92": 1.0,
         "93": 0.0,
-        "95": 8.0,
+        "95": 9.0,
         "96": 5.0,
         "97": 0.0,
         "98": 0.0,
-        "99": 27.0
+        "99": 28.0
       },
-      "waiverRank": 12
+      "waiverRank": 13
     },
     {
       "abbrev": "AAT",
-      "currentProjectedRank": 8,
+      "currentProjectedRank": 7,
       "divisionId": 0,
       "draftDayProjectedRank": 3,
       "eliminated": false,
@@ -4882,8 +5008,8 @@
         "{26356A06-269B-4B1B-8A0C-6544D8D7299E}"
       ],
       "playoffClinchType": "UNKNOWN",
-      "playoffSeed": 10,
-      "points": 1192.98,
+      "playoffSeed": 8,
+      "points": 1267.32,
       "pointsAdjusted": 0.0,
       "pointsDelta": 0.0,
       "primaryOwner": "{26356A06-269B-4B1B-8A0C-6544D8D7299E}",
@@ -4893,24 +5019,24 @@
         "away": {
           "gamesBack": 0.0,
           "losses": 3,
-          "percentage": 0.5,
+          "percentage": 0.5714285714285714,
           "pointsAgainst": 0.0,
           "pointsFor": 0.0,
           "streakLength": 1,
-          "streakType": "LOSS",
+          "streakType": "WIN",
           "ties": 0,
-          "wins": 3
+          "wins": 4
         },
         "division": {
           "gamesBack": 3.0,
           "losses": 6,
-          "percentage": 0.45454545454545453,
+          "percentage": 0.5,
           "pointsAgainst": 0.0,
           "pointsFor": 0.0,
-          "streakLength": 3,
-          "streakType": "LOSS",
+          "streakLength": 1,
+          "streakType": "WIN",
           "ties": 0,
-          "wins": 5
+          "wins": 6
         },
         "home": {
           "gamesBack": 0.0,
@@ -4926,13 +5052,13 @@
         "overall": {
           "gamesBack": 3.0,
           "losses": 6,
-          "percentage": 0.45454545454545453,
-          "pointsAgainst": 1263.92,
-          "pointsFor": 1192.98,
-          "streakLength": 3,
-          "streakType": "LOSS",
+          "percentage": 0.5,
+          "pointsAgainst": 1321.42,
+          "pointsFor": 1267.32,
+          "streakLength": 1,
+          "streakType": "WIN",
           "ties": 0,
-          "wins": 5
+          "wins": 6
         }
       },
       "transactionCounter": {
@@ -4957,14 +5083,14 @@
       "valuesByStat": {
         "101": 0.0,
         "102": 0.0,
-        "103": 1.0,
-        "104": 0.0,
+        "103": 2.0,
+        "104": 1.0,
         "123": 0.0,
         "124": 1.0,
         "125": 0.0,
         "128": 0.0,
         "129": 1.0,
-        "130": 4.0,
+        "130": 5.0,
         "132": 2.0,
         "133": 0.0,
         "134": 1.0,
@@ -4972,37 +5098,37 @@
         "136": 0.0,
         "19": 1.0,
         "198": 1.0,
-        "20": 9.0,
+        "20": 11.0,
         "201": 0.0,
         "206": 0.0,
         "209": 0.0,
-        "24": 1481.0,
+        "24": 1577.0,
         "25": 17.0,
         "26": 0.0,
-        "3": 2822.0,
+        "3": 2903.0,
         "4": 16.0,
-        "42": 2740.0,
+        "42": 2885.0,
         "43": 17.0,
         "44": 2.0,
-        "53": 239.0,
+        "53": 254.0,
         "63": 0.0,
         "72": 4.0,
-        "77": 5.0,
-        "80": 13.0,
+        "77": 6.0,
+        "80": 14.0,
         "85": 4.0,
-        "86": 23.0,
+        "86": 26.0,
         "89": 0.0,
-        "90": 2.0,
+        "90": 3.0,
         "91": 2.0,
         "92": 1.0,
         "93": 0.0,
-        "95": 9.0,
-        "96": 8.0,
+        "95": 11.0,
+        "96": 9.0,
         "97": 0.0,
         "98": 0.0,
-        "99": 32.0
+        "99": 34.0
       },
-      "waiverRank": 3
+      "waiverRank": 7
     },
     {
       "abbrev": "FAH",
@@ -5021,8 +5147,8 @@
         "{80F36648-A72E-4A12-8D90-E403093994D3}"
       ],
       "playoffClinchType": "UNKNOWN",
-      "playoffSeed": 9,
-      "points": 1240.9799999999998,
+      "playoffSeed": 10,
+      "points": 1360.8999999999999,
       "pointsAdjusted": 0.0,
       "pointsDelta": 0.0,
       "primaryOwner": "{80F36648-A72E-4A12-8D90-E403093994D3}",
@@ -5031,23 +5157,23 @@
       "record": {
         "away": {
           "gamesBack": 0.0,
-          "losses": 2,
-          "percentage": 0.6,
+          "losses": 3,
+          "percentage": 0.5,
           "pointsAgainst": 0.0,
           "pointsFor": 0.0,
-          "streakLength": 3,
-          "streakType": "WIN",
+          "streakLength": 1,
+          "streakType": "LOSS",
           "ties": 0,
           "wins": 3
         },
         "division": {
-          "gamesBack": 3.0,
-          "losses": 6,
-          "percentage": 0.45454545454545453,
+          "gamesBack": 4.0,
+          "losses": 7,
+          "percentage": 0.4166666666666667,
           "pointsAgainst": 0.0,
           "pointsFor": 0.0,
-          "streakLength": 3,
-          "streakType": "WIN",
+          "streakLength": 1,
+          "streakType": "LOSS",
           "ties": 0,
           "wins": 5
         },
@@ -5063,13 +5189,13 @@
           "wins": 2
         },
         "overall": {
-          "gamesBack": 3.0,
-          "losses": 6,
-          "percentage": 0.45454545454545453,
-          "pointsAgainst": 1174.7800000000002,
-          "pointsFor": 1240.9799999999998,
-          "streakLength": 3,
-          "streakType": "WIN",
+          "gamesBack": 4.0,
+          "losses": 7,
+          "percentage": 0.4166666666666667,
+          "pointsAgainst": 1328.1200000000001,
+          "pointsFor": 1360.8999999999999,
+          "streakLength": 1,
+          "streakType": "LOSS",
           "ties": 0,
           "wins": 5
         }
@@ -5091,7 +5217,7 @@
           "9": 3
         },
         "misc": 0,
-        "moveToActive": 98,
+        "moveToActive": 99,
         "moveToIR": 6,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -5108,32 +5234,32 @@
         "128": 0.0,
         "129": 0.0,
         "130": 5.0,
-        "132": 2.0,
+        "132": 3.0,
         "133": 1.0,
         "134": 1.0,
         "135": 0.0,
         "136": 0.0,
         "19": 0.0,
         "198": 3.0,
-        "20": 7.0,
+        "20": 8.0,
         "201": 0.0,
         "206": 0.0,
         "209": 0.0,
-        "24": 1582.0,
-        "25": 14.0,
+        "24": 1889.0,
+        "25": 17.0,
         "26": 0.0,
-        "3": 2762.0,
-        "4": 20.0,
-        "42": 3133.0,
-        "43": 22.0,
+        "3": 3075.0,
+        "4": 21.0,
+        "42": 3340.0,
+        "43": 23.0,
         "44": 0.0,
-        "53": 253.0,
+        "53": 271.0,
         "63": 0.0,
         "72": 8.0,
-        "77": 7.0,
-        "80": 4.0,
+        "77": 8.0,
+        "80": 5.0,
         "85": 3.0,
-        "86": 30.0,
+        "86": 33.0,
         "89": 0.0,
         "90": 0.0,
         "91": 3.0,
@@ -5143,13 +5269,13 @@
         "96": 6.0,
         "97": 0.0,
         "98": 0.0,
-        "99": 16.0
+        "99": 19.0
       },
-      "waiverRank": 4
+      "waiverRank": 5
     },
     {
       "abbrev": "BIG3",
-      "currentProjectedRank": 7,
+      "currentProjectedRank": 8,
       "divisionId": 0,
       "draftDayProjectedRank": 8,
       "eliminated": false,
@@ -5165,7 +5291,7 @@
       ],
       "playoffClinchType": "UNKNOWN",
       "playoffSeed": 7,
-      "points": 1253.1399999999999,
+      "points": 1349.56,
       "pointsAdjusted": 0.0,
       "pointsDelta": 0.0,
       "primaryOwner": "{DA75791D-63C1-4BA1-BC7A-B0074CE19036}",
@@ -5174,22 +5300,22 @@
       "record": {
         "away": {
           "gamesBack": 0.0,
-          "losses": 2,
-          "percentage": 0.6,
+          "losses": 3,
+          "percentage": 0.5,
           "pointsAgainst": 0.0,
           "pointsFor": 0.0,
-          "streakLength": 1,
+          "streakLength": 2,
           "streakType": "LOSS",
           "ties": 0,
           "wins": 3
         },
         "division": {
-          "gamesBack": 2.0,
-          "losses": 5,
-          "percentage": 0.5454545454545454,
+          "gamesBack": 3.0,
+          "losses": 6,
+          "percentage": 0.5,
           "pointsAgainst": 0.0,
           "pointsFor": 0.0,
-          "streakLength": 2,
+          "streakLength": 3,
           "streakType": "LOSS",
           "ties": 0,
           "wins": 6
@@ -5206,12 +5332,12 @@
           "wins": 3
         },
         "overall": {
-          "gamesBack": 2.0,
-          "losses": 5,
-          "percentage": 0.5454545454545454,
-          "pointsAgainst": 1355.0600000000002,
-          "pointsFor": 1253.1399999999999,
-          "streakLength": 2,
+          "gamesBack": 3.0,
+          "losses": 6,
+          "percentage": 0.5,
+          "pointsAgainst": 1498.4800000000002,
+          "pointsFor": 1349.56,
+          "streakLength": 3,
           "streakType": "LOSS",
           "ties": 0,
           "wins": 6
@@ -5234,7 +5360,7 @@
           "9": 6
         },
         "misc": 0,
-        "moveToActive": 86,
+        "moveToActive": 87,
         "moveToIR": 7,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -5250,45 +5376,45 @@
         "125": 0.0,
         "128": 0.0,
         "129": 1.0,
-        "130": 3.0,
+        "130": 4.0,
         "132": 4.0,
         "133": 0.0,
         "134": 1.0,
         "135": 0.0,
         "136": 0.0,
         "19": 0.0,
-        "198": 4.0,
-        "20": 8.0,
+        "198": 5.0,
+        "20": 10.0,
         "201": 1.0,
         "206": 0.0,
         "209": 0.0,
-        "24": 1344.0,
-        "25": 10.0,
+        "24": 1497.0,
+        "25": 11.0,
         "26": 1.0,
-        "3": 2861.0,
-        "4": 22.0,
-        "42": 3043.0,
-        "43": 21.0,
+        "3": 3059.0,
+        "4": 23.0,
+        "42": 3275.0,
+        "43": 22.0,
         "44": 0.0,
-        "53": 290.0,
+        "53": 310.0,
         "63": 0.0,
         "72": 1.0,
         "77": 5.0,
         "80": 10.0,
-        "85": 5.0,
-        "86": 31.0,
+        "85": 6.0,
+        "86": 36.0,
         "89": 0.0,
         "90": 0.0,
         "91": 1.0,
-        "92": 0.0,
+        "92": 1.0,
         "93": 0.0,
         "95": 5.0,
         "96": 6.0,
         "97": 1.0,
         "98": 0.0,
-        "99": 28.0
+        "99": 34.0
       },
-      "waiverRank": 14
+      "waiverRank": 8
     },
     {
       "abbrev": "BC",
@@ -5306,9 +5432,9 @@
       "owners": [
         "{FC558CB8-E5AE-4BC6-958C-B8E5AEEBC6EA}"
       ],
-      "playoffClinchType": "UNKNOWN",
+      "playoffClinchType": "PLAYOFFS",
       "playoffSeed": 4,
-      "points": 1200.6200000000001,
+      "points": 1353.96,
       "pointsAdjusted": 0.0,
       "pointsDelta": 0.0,
       "primaryOwner": "{FC558CB8-E5AE-4BC6-958C-B8E5AEEBC6EA}",
@@ -5329,35 +5455,35 @@
         "division": {
           "gamesBack": 1.0,
           "losses": 4,
-          "percentage": 0.6363636363636364,
+          "percentage": 0.6666666666666666,
           "pointsAgainst": 0.0,
           "pointsFor": 0.0,
-          "streakLength": 4,
+          "streakLength": 5,
           "streakType": "WIN",
           "ties": 0,
-          "wins": 7
+          "wins": 8
         },
         "home": {
           "gamesBack": 0.0,
           "losses": 1,
-          "percentage": 0.8,
+          "percentage": 0.8333333333333334,
           "pointsAgainst": 0.0,
           "pointsFor": 0.0,
-          "streakLength": 4,
+          "streakLength": 5,
           "streakType": "WIN",
           "ties": 0,
-          "wins": 4
+          "wins": 5
         },
         "overall": {
           "gamesBack": 1.0,
           "losses": 4,
-          "percentage": 0.6363636363636364,
-          "pointsAgainst": 1149.26,
-          "pointsFor": 1200.6200000000001,
-          "streakLength": 4,
+          "percentage": 0.6666666666666666,
+          "pointsAgainst": 1269.18,
+          "pointsFor": 1353.96,
+          "streakLength": 5,
           "streakType": "WIN",
           "ties": 0,
-          "wins": 7
+          "wins": 8
         }
       },
       "transactionCounter": {
@@ -5382,7 +5508,7 @@
         "trades": 2
       },
       "valuesByStat": {
-        "101": 0.0,
+        "101": 1.0,
         "102": 1.0,
         "103": 0.0,
         "104": 0.0,
@@ -5392,44 +5518,44 @@
         "128": 0.0,
         "129": 2.0,
         "130": 4.0,
-        "132": 1.0,
+        "132": 2.0,
         "133": 1.0,
         "134": 0.0,
         "135": 0.0,
         "136": 0.0,
         "19": 1.0,
         "198": 5.0,
-        "20": 6.0,
+        "20": 7.0,
         "201": 0.0,
         "206": 0.0,
         "209": 0.0,
-        "24": 1174.0,
-        "25": 16.0,
+        "24": 1429.0,
+        "25": 23.0,
         "26": 1.0,
-        "3": 2588.0,
-        "4": 15.0,
-        "42": 3007.0,
-        "43": 22.0,
+        "3": 2879.0,
+        "4": 17.0,
+        "42": 3219.0,
+        "43": 23.0,
         "44": 1.0,
-        "53": 215.0,
+        "53": 231.0,
         "63": 0.0,
         "72": 2.0,
         "77": 3.0,
-        "80": 7.0,
+        "80": 8.0,
         "85": 4.0,
-        "86": 25.0,
+        "86": 30.0,
         "89": 0.0,
         "90": 1.0,
         "91": 4.0,
-        "92": 1.0,
+        "92": 2.0,
         "93": 0.0,
-        "95": 10.0,
-        "96": 8.0,
+        "95": 13.0,
+        "96": 9.0,
         "97": 1.0,
         "98": 0.0,
-        "99": 38.0
+        "99": 41.0
       },
-      "waiverRank": 6
+      "waiverRank": 11
     },
     {
       "abbrev": "MAYO",
@@ -5447,9 +5573,9 @@
       "owners": [
         "{3753F86E-E331-4B1C-93F8-6EE3314B1CE2}"
       ],
-      "playoffClinchType": "UNKNOWN",
+      "playoffClinchType": "PLAYOFFS",
       "playoffSeed": 3,
-      "points": 1316.3199999999997,
+      "points": 1470.2399999999998,
       "pointsAdjusted": 0.0,
       "pointsDelta": 0.0,
       "primaryOwner": "{3753F86E-E331-4B1C-93F8-6EE3314B1CE2}",
@@ -5459,24 +5585,24 @@
         "away": {
           "gamesBack": 0.0,
           "losses": 3,
-          "percentage": 0.4,
-          "pointsAgainst": 0.0,
-          "pointsFor": 0.0,
-          "streakLength": 3,
-          "streakType": "LOSS",
-          "ties": 0,
-          "wins": 2
-        },
-        "division": {
-          "gamesBack": 1.0,
-          "losses": 4,
-          "percentage": 0.6363636363636364,
+          "percentage": 0.5,
           "pointsAgainst": 0.0,
           "pointsFor": 0.0,
           "streakLength": 1,
           "streakType": "WIN",
           "ties": 0,
-          "wins": 7
+          "wins": 3
+        },
+        "division": {
+          "gamesBack": 1.0,
+          "losses": 4,
+          "percentage": 0.6666666666666666,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 2,
+          "streakType": "WIN",
+          "ties": 0,
+          "wins": 8
         },
         "home": {
           "gamesBack": 0.0,
@@ -5492,13 +5618,13 @@
         "overall": {
           "gamesBack": 1.0,
           "losses": 4,
-          "percentage": 0.6363636363636364,
-          "pointsAgainst": 1181.86,
-          "pointsFor": 1316.3199999999997,
-          "streakLength": 1,
+          "percentage": 0.6666666666666666,
+          "pointsAgainst": 1312.0,
+          "pointsFor": 1470.2399999999998,
+          "streakLength": 2,
           "streakType": "WIN",
           "ties": 0,
-          "wins": 7
+          "wins": 8
         }
       },
       "transactionCounter": {
@@ -5532,7 +5658,7 @@
         "125": 0.0,
         "128": 0.0,
         "129": 2.0,
-        "130": 2.0,
+        "130": 3.0,
         "132": 2.0,
         "133": 2.0,
         "134": 1.0,
@@ -5540,37 +5666,37 @@
         "136": 0.0,
         "19": 0.0,
         "198": 7.0,
-        "20": 10.0,
+        "20": 11.0,
         "201": 0.0,
         "206": 0.0,
         "209": 0.0,
-        "24": 1822.0,
-        "25": 23.0,
+        "24": 2037.0,
+        "25": 25.0,
         "26": 1.0,
-        "3": 2733.0,
-        "4": 20.0,
-        "42": 2828.0,
-        "43": 20.0,
+        "3": 3001.0,
+        "4": 21.0,
+        "42": 3245.0,
+        "43": 23.0,
         "44": 0.0,
-        "53": 241.0,
+        "53": 266.0,
         "63": 0.0,
         "72": 9.0,
-        "77": 3.0,
-        "80": 11.0,
-        "85": 0.0,
-        "86": 34.0,
+        "77": 4.0,
+        "80": 13.0,
+        "85": 1.0,
+        "86": 36.0,
         "89": 0.0,
         "90": 1.0,
-        "91": 2.0,
+        "91": 3.0,
         "92": 1.0,
         "93": 0.0,
-        "95": 9.0,
-        "96": 6.0,
+        "95": 11.0,
+        "96": 7.0,
         "97": 1.0,
         "98": 1.0,
-        "99": 42.0
+        "99": 43.0
       },
-      "waiverRank": 7
+      "waiverRank": 12
     },
     {
       "abbrev": "PTWP",
@@ -5588,9 +5714,9 @@
       "owners": [
         "{C23D989A-1989-4EC7-B06E-4D82E78547D4}"
       ],
-      "playoffClinchType": "UNKNOWN",
+      "playoffClinchType": "ELIMINATED",
       "playoffSeed": 14,
-      "points": 1122.5800000000002,
+      "points": 1200.1000000000001,
       "pointsAdjusted": 0.0,
       "pointsDelta": 0.0,
       "primaryOwner": "{C23D989A-1989-4EC7-B06E-4D82E78547D4}",
@@ -5599,22 +5725,22 @@
       "record": {
         "away": {
           "gamesBack": 0.0,
-          "losses": 5,
+          "losses": 6,
           "percentage": 0.0,
           "pointsAgainst": 0.0,
           "pointsFor": 0.0,
-          "streakLength": 5,
+          "streakLength": 6,
           "streakType": "LOSS",
           "ties": 0,
           "wins": 0
         },
         "division": {
-          "gamesBack": 6.0,
-          "losses": 9,
-          "percentage": 0.18181818181818182,
+          "gamesBack": 7.0,
+          "losses": 10,
+          "percentage": 0.16666666666666666,
           "pointsAgainst": 0.0,
           "pointsFor": 0.0,
-          "streakLength": 5,
+          "streakLength": 6,
           "streakType": "LOSS",
           "ties": 0,
           "wins": 2
@@ -5631,12 +5757,12 @@
           "wins": 2
         },
         "overall": {
-          "gamesBack": 6.0,
-          "losses": 9,
-          "percentage": 0.18181818181818182,
-          "pointsAgainst": 1328.2,
-          "pointsFor": 1122.5800000000002,
-          "streakLength": 5,
+          "gamesBack": 7.0,
+          "losses": 10,
+          "percentage": 0.16666666666666666,
+          "pointsAgainst": 1437.8200000000002,
+          "pointsFor": 1200.1000000000001,
+          "streakLength": 6,
           "streakType": "LOSS",
           "ties": 0,
           "wins": 2
@@ -5673,7 +5799,7 @@
         "128": 0.0,
         "129": 3.0,
         "130": 2.0,
-        "132": 2.0,
+        "132": 3.0,
         "133": 1.0,
         "134": 0.0,
         "135": 0.0,
@@ -5684,21 +5810,21 @@
         "201": 0.0,
         "206": 0.0,
         "209": 0.0,
-        "24": 1956.0,
-        "25": 13.0,
+        "24": 2112.0,
+        "25": 15.0,
         "26": 0.0,
-        "3": 2807.0,
+        "3": 3065.0,
         "4": 23.0,
-        "42": 2297.0,
+        "42": 2443.0,
         "43": 11.0,
         "44": 3.0,
-        "53": 215.0,
+        "53": 229.0,
         "63": 0.0,
         "72": 7.0,
         "77": 6.0,
-        "80": 6.0,
+        "80": 8.0,
         "85": 8.0,
-        "86": 19.0,
+        "86": 23.0,
         "89": 0.0,
         "90": 2.0,
         "91": 0.0,
@@ -5706,7 +5832,7 @@
         "93": 0.0,
         "95": 10.0,
         "96": 3.0,
-        "97": 1.0,
+        "97": 2.0,
         "98": 1.0,
         "99": 30.0
       },
@@ -5728,9 +5854,9 @@
       "owners": [
         "{F3435930-778D-41EA-9FE9-382F2103D44B}"
       ],
-      "playoffClinchType": "UNKNOWN",
-      "playoffSeed": 2,
-      "points": 1349.14,
+      "playoffClinchType": "PLAYOFFS",
+      "playoffSeed": 1,
+      "points": 1528.0,
       "pointsAdjusted": 0.0,
       "pointsDelta": 0.0,
       "primaryOwner": "{F3435930-778D-41EA-9FE9-382F2103D44B}",
@@ -5751,35 +5877,35 @@
         "division": {
           "gamesBack": 0.0,
           "losses": 3,
-          "percentage": 0.7272727272727273,
+          "percentage": 0.75,
           "pointsAgainst": 0.0,
           "pointsFor": 0.0,
           "streakLength": 1,
-          "streakType": "LOSS",
+          "streakType": "WIN",
           "ties": 0,
-          "wins": 8
+          "wins": 9
         },
         "home": {
           "gamesBack": 0.0,
           "losses": 2,
-          "percentage": 0.6666666666666666,
+          "percentage": 0.7142857142857143,
           "pointsAgainst": 0.0,
           "pointsFor": 0.0,
-          "streakLength": 3,
+          "streakLength": 4,
           "streakType": "WIN",
           "ties": 0,
-          "wins": 4
+          "wins": 5
         },
         "overall": {
           "gamesBack": 0.0,
           "losses": 3,
-          "percentage": 0.7272727272727273,
-          "pointsAgainst": 1126.6,
-          "pointsFor": 1349.14,
+          "percentage": 0.75,
+          "pointsAgainst": 1258.8999999999999,
+          "pointsFor": 1528.0,
           "streakLength": 1,
-          "streakType": "LOSS",
+          "streakType": "WIN",
           "ties": 0,
-          "wins": 8
+          "wins": 9
         }
       },
       "transactionCounter": {
@@ -5809,7 +5935,7 @@
         "101": 0.0,
         "102": 0.0,
         "103": 0.0,
-        "104": 0.0,
+        "104": 1.0,
         "123": 1.0,
         "124": 0.0,
         "125": 0.0,
@@ -5822,38 +5948,38 @@
         "135": 0.0,
         "136": 0.0,
         "19": 0.0,
-        "198": 2.0,
+        "198": 3.0,
         "20": 5.0,
         "201": 1.0,
         "206": 0.0,
         "209": 0.0,
-        "24": 1463.0,
-        "25": 25.0,
+        "24": 1582.0,
+        "25": 26.0,
         "26": 0.0,
-        "3": 3001.0,
+        "3": 3175.0,
         "4": 25.0,
-        "42": 2798.0,
-        "43": 23.0,
+        "42": 3348.0,
+        "43": 27.0,
         "44": 2.0,
-        "53": 261.0,
+        "53": 301.0,
         "63": 0.0,
         "72": 6.0,
         "77": 6.0,
-        "80": 11.0,
+        "80": 13.0,
         "85": 6.0,
-        "86": 28.0,
+        "86": 32.0,
         "89": 0.0,
         "90": 0.0,
         "91": 3.0,
-        "92": 0.0,
+        "92": 1.0,
         "93": 0.0,
-        "95": 7.0,
-        "96": 5.0,
+        "95": 11.0,
+        "96": 7.0,
         "97": 0.0,
         "98": 0.0,
-        "99": 32.0
+        "99": 33.0
       },
-      "waiverRank": 8
+      "waiverRank": 14
     },
     {
       "abbrev": "LFY",
@@ -5873,8 +5999,8 @@
         "{362A92B9-17DA-4A46-979A-72D195A7BF7C}"
       ],
       "playoffClinchType": "UNKNOWN",
-      "playoffSeed": 6,
-      "points": 1271.36,
+      "playoffSeed": 5,
+      "points": 1414.78,
       "pointsAdjusted": 0.0,
       "pointsDelta": 0.0,
       "primaryOwner": "{04CB07A7-80EE-4051-AAEF-93F2A5E4430D}",
@@ -5895,35 +6021,35 @@
         "division": {
           "gamesBack": 2.0,
           "losses": 5,
-          "percentage": 0.5454545454545454,
+          "percentage": 0.5833333333333334,
           "pointsAgainst": 0.0,
           "pointsFor": 0.0,
-          "streakLength": 2,
+          "streakLength": 3,
           "streakType": "WIN",
           "ties": 0,
-          "wins": 6
+          "wins": 7
         },
         "home": {
           "gamesBack": 0.0,
           "losses": 2,
-          "percentage": 0.5,
+          "percentage": 0.6,
           "pointsAgainst": 0.0,
           "pointsFor": 0.0,
-          "streakLength": 1,
+          "streakLength": 2,
           "streakType": "WIN",
           "ties": 0,
-          "wins": 2
+          "wins": 3
         },
         "overall": {
           "gamesBack": 2.0,
           "losses": 5,
-          "percentage": 0.5454545454545454,
-          "pointsAgainst": 1296.6800000000003,
-          "pointsFor": 1271.36,
-          "streakLength": 2,
+          "percentage": 0.5833333333333334,
+          "pointsAgainst": 1393.1000000000004,
+          "pointsFor": 1414.78,
+          "streakLength": 3,
           "streakType": "WIN",
           "ties": 0,
-          "wins": 6
+          "wins": 7
         }
       },
       "transactionCounter": {
@@ -5967,26 +6093,26 @@
         "135": 0.0,
         "136": 0.0,
         "19": 0.0,
-        "198": 1.0,
-        "20": 5.0,
+        "198": 2.0,
+        "20": 7.0,
         "201": 0.0,
         "206": 0.0,
         "209": 0.0,
-        "24": 2376.0,
-        "25": 21.0,
+        "24": 2676.0,
+        "25": 24.0,
         "26": 0.0,
-        "3": 2334.0,
-        "4": 11.0,
-        "42": 3014.0,
+        "3": 2657.0,
+        "4": 12.0,
+        "42": 3449.0,
         "43": 15.0,
         "44": 0.0,
-        "53": 284.0,
+        "53": 316.0,
         "63": 0.0,
-        "72": 6.0,
+        "72": 7.0,
         "77": 4.0,
-        "80": 9.0,
+        "80": 10.0,
         "85": 3.0,
-        "86": 29.0,
+        "86": 30.0,
         "89": 0.0,
         "90": 0.0,
         "91": 1.0,
@@ -5998,11 +6124,11 @@
         "98": 0.0,
         "99": 26.0
       },
-      "waiverRank": 11
+      "waiverRank": 10
     },
     {
       "abbrev": "RA",
-      "currentProjectedRank": 12,
+      "currentProjectedRank": 13,
       "divisionId": 0,
       "draftDayProjectedRank": 11,
       "eliminated": false,
@@ -6018,8 +6144,8 @@
         "{850C06AD-173C-4911-BBEA-FB3446206E3F}"
       ],
       "playoffClinchType": "UNKNOWN",
-      "playoffSeed": 12,
-      "points": 1192.5400000000002,
+      "playoffSeed": 13,
+      "points": 1250.0400000000002,
       "pointsAdjusted": 0.0,
       "pointsDelta": 0.0,
       "primaryOwner": "{FD61E895-178A-4221-B324-97DD9CFE21B8}",
@@ -6038,34 +6164,34 @@
           "wins": 2
         },
         "division": {
-          "gamesBack": 4.0,
-          "losses": 7,
-          "percentage": 0.36363636363636365,
+          "gamesBack": 5.0,
+          "losses": 8,
+          "percentage": 0.3333333333333333,
           "pointsAgainst": 0.0,
           "pointsFor": 0.0,
-          "streakLength": 3,
+          "streakLength": 4,
           "streakType": "LOSS",
           "ties": 0,
           "wins": 4
         },
         "home": {
           "gamesBack": 0.0,
-          "losses": 4,
-          "percentage": 0.3333333333333333,
+          "losses": 5,
+          "percentage": 0.2857142857142857,
           "pointsAgainst": 0.0,
           "pointsFor": 0.0,
-          "streakLength": 3,
+          "streakLength": 4,
           "streakType": "LOSS",
           "ties": 0,
           "wins": 2
         },
         "overall": {
-          "gamesBack": 4.0,
-          "losses": 7,
-          "percentage": 0.36363636363636365,
-          "pointsAgainst": 1284.74,
-          "pointsFor": 1192.5400000000002,
-          "streakLength": 3,
+          "gamesBack": 5.0,
+          "losses": 8,
+          "percentage": 0.3333333333333333,
+          "pointsAgainst": 1359.08,
+          "pointsFor": 1250.0400000000002,
+          "streakLength": 4,
           "streakType": "LOSS",
           "ties": 0,
           "wins": 4
@@ -6090,7 +6216,7 @@
           "9": 3
         },
         "misc": 0,
-        "moveToActive": 112,
+        "moveToActive": 114,
         "moveToIR": 8,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -6102,47 +6228,47 @@
         "103": 1.0,
         "104": 0.0,
         "123": 1.0,
-        "124": 1.0,
+        "124": 2.0,
         "125": 0.0,
         "128": 0.0,
         "129": 0.0,
         "130": 5.0,
-        "132": 0.0,
+        "132": 1.0,
         "133": 2.0,
         "134": 0.0,
         "135": 0.0,
         "136": 0.0,
         "19": 3.0,
         "198": 9.0,
-        "20": 6.0,
+        "20": 7.0,
         "201": 0.0,
         "206": 0.0,
         "209": 0.0,
-        "24": 1791.0,
+        "24": 1891.0,
         "25": 13.0,
         "26": 0.0,
-        "3": 2486.0,
+        "3": 2646.0,
         "4": 15.0,
-        "42": 2900.0,
+        "42": 3101.0,
         "43": 18.0,
         "44": 2.0,
-        "53": 227.0,
+        "53": 243.0,
         "63": 0.0,
         "72": 7.0,
         "77": 6.0,
-        "80": 7.0,
+        "80": 8.0,
         "85": 2.0,
-        "86": 18.0,
+        "86": 19.0,
         "89": 0.0,
         "90": 1.0,
         "91": 1.0,
         "92": 2.0,
         "93": 0.0,
-        "95": 6.0,
+        "95": 7.0,
         "96": 4.0,
         "97": 0.0,
         "98": 0.0,
-        "99": 26.0
+        "99": 31.0
       },
       "waiverRank": 2
     },
@@ -6163,8 +6289,8 @@
         "{8DA56E2D-B028-43B2-9777-45D736D457C0}"
       ],
       "playoffClinchType": "UNKNOWN",
-      "playoffSeed": 5,
-      "points": 1277.1800000000003,
+      "playoffSeed": 6,
+      "points": 1361.2200000000003,
       "pointsAdjusted": 0.0,
       "pointsDelta": 0.0,
       "primaryOwner": "{8DA56E2D-B028-43B2-9777-45D736D457C0}",
@@ -6183,34 +6309,34 @@
           "wins": 2
         },
         "division": {
-          "gamesBack": 2.0,
-          "losses": 5,
-          "percentage": 0.5454545454545454,
+          "gamesBack": 3.0,
+          "losses": 6,
+          "percentage": 0.5,
           "pointsAgainst": 0.0,
           "pointsFor": 0.0,
-          "streakLength": 1,
+          "streakLength": 2,
           "streakType": "LOSS",
           "ties": 0,
           "wins": 6
         },
         "home": {
           "gamesBack": 0.0,
-          "losses": 1,
-          "percentage": 0.8,
+          "losses": 2,
+          "percentage": 0.6666666666666666,
           "pointsAgainst": 0.0,
           "pointsFor": 0.0,
-          "streakLength": 3,
-          "streakType": "WIN",
+          "streakLength": 1,
+          "streakType": "LOSS",
           "ties": 0,
           "wins": 4
         },
         "overall": {
-          "gamesBack": 2.0,
-          "losses": 5,
-          "percentage": 0.5454545454545454,
-          "pointsAgainst": 1267.42,
-          "pointsFor": 1277.1800000000003,
-          "streakLength": 1,
+          "gamesBack": 3.0,
+          "losses": 6,
+          "percentage": 0.5,
+          "pointsAgainst": 1363.74,
+          "pointsFor": 1361.2200000000003,
+          "streakLength": 2,
           "streakType": "LOSS",
           "ties": 0,
           "wins": 6
@@ -6245,7 +6371,7 @@
         "125": 0.0,
         "128": 0.0,
         "129": 0.0,
-        "130": 2.0,
+        "130": 3.0,
         "132": 8.0,
         "133": 0.0,
         "134": 1.0,
@@ -6257,37 +6383,37 @@
         "201": 0.0,
         "206": 0.0,
         "209": 0.0,
-        "24": 1676.0,
-        "25": 14.0,
+        "24": 1830.0,
+        "25": 15.0,
         "26": 0.0,
-        "3": 3407.0,
-        "4": 32.0,
-        "42": 2513.0,
+        "3": 3548.0,
+        "4": 33.0,
+        "42": 2783.0,
         "43": 24.0,
         "44": 2.0,
-        "53": 231.0,
+        "53": 249.0,
         "63": 0.0,
         "72": 4.0,
         "77": 4.0,
         "80": 11.0,
-        "85": 5.0,
-        "86": 27.0,
+        "85": 7.0,
+        "86": 29.0,
         "89": 0.0,
         "90": 0.0,
         "91": 1.0,
-        "92": 3.0,
+        "92": 4.0,
         "93": 0.0,
         "95": 10.0,
-        "96": 5.0,
+        "96": 6.0,
         "97": 1.0,
-        "98": 0.0,
-        "99": 32.0
+        "98": 1.0,
+        "99": 33.0
       },
-      "waiverRank": 5
+      "waiverRank": 9
     },
     {
       "abbrev": "JEFE",
-      "currentProjectedRank": 13,
+      "currentProjectedRank": 12,
       "divisionId": 0,
       "draftDayProjectedRank": 10,
       "eliminated": false,
@@ -6302,8 +6428,8 @@
         "{6A2D5E1F-F054-48FD-8BAE-7C80ECFBBB6D}"
       ],
       "playoffClinchType": "UNKNOWN",
-      "playoffSeed": 13,
-      "points": 1190.92,
+      "playoffSeed": 12,
+      "points": 1300.54,
       "pointsAdjusted": 0.0,
       "pointsDelta": 0.0,
       "primaryOwner": "{6A2D5E1F-F054-48FD-8BAE-7C80ECFBBB6D}",
@@ -6324,35 +6450,35 @@
         "division": {
           "gamesBack": 5.0,
           "losses": 8,
-          "percentage": 0.2727272727272727,
+          "percentage": 0.3333333333333333,
           "pointsAgainst": 0.0,
           "pointsFor": 0.0,
-          "streakLength": 1,
+          "streakLength": 2,
           "streakType": "WIN",
           "ties": 0,
-          "wins": 3
+          "wins": 4
         },
         "home": {
           "gamesBack": 0.0,
           "losses": 4,
-          "percentage": 0.0,
+          "percentage": 0.2,
           "pointsAgainst": 0.0,
           "pointsFor": 0.0,
-          "streakLength": 4,
-          "streakType": "LOSS",
+          "streakLength": 1,
+          "streakType": "WIN",
           "ties": 0,
-          "wins": 0
+          "wins": 1
         },
         "overall": {
           "gamesBack": 5.0,
           "losses": 8,
-          "percentage": 0.2727272727272727,
-          "pointsAgainst": 1208.54,
-          "pointsFor": 1190.92,
-          "streakLength": 1,
+          "percentage": 0.3333333333333333,
+          "pointsAgainst": 1286.06,
+          "pointsFor": 1300.54,
+          "streakLength": 2,
           "streakType": "WIN",
           "ties": 0,
-          "wins": 3
+          "wins": 4
         }
       },
       "transactionCounter": {
@@ -6374,7 +6500,7 @@
           "9": 3
         },
         "misc": 0,
-        "moveToActive": 93,
+        "moveToActive": 94,
         "moveToIR": 5,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -6386,49 +6512,49 @@
         "103": 1.0,
         "104": 0.0,
         "123": 1.0,
-        "124": 1.0,
+        "124": 2.0,
         "125": 0.0,
         "128": 0.0,
         "129": 1.0,
         "130": 5.0,
         "132": 2.0,
         "133": 0.0,
-        "134": 1.0,
+        "134": 2.0,
         "135": 0.0,
         "136": 0.0,
         "19": 1.0,
         "198": 9.0,
-        "20": 6.0,
+        "20": 7.0,
         "201": 0.0,
         "206": 0.0,
         "209": 0.0,
-        "24": 1821.0,
-        "25": 13.0,
+        "24": 1919.0,
+        "25": 14.0,
         "26": 0.0,
-        "3": 2218.0,
-        "4": 13.0,
-        "42": 2831.0,
-        "43": 15.0,
+        "3": 2456.0,
+        "4": 14.0,
+        "42": 3184.0,
+        "43": 18.0,
         "44": 0.0,
-        "53": 254.0,
+        "53": 283.0,
         "63": 0.0,
         "72": 6.0,
         "77": 8.0,
         "80": 11.0,
         "85": 5.0,
-        "86": 16.0,
+        "86": 20.0,
         "89": 0.0,
         "90": 0.0,
         "91": 3.0,
         "92": 2.0,
         "93": 0.0,
         "95": 6.0,
-        "96": 3.0,
+        "96": 4.0,
         "97": 0.0,
         "98": 0.0,
-        "99": 27.0
+        "99": 29.0
       },
-      "waiverRank": 9
+      "waiverRank": 3
     }
   ]
 }

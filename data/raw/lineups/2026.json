@@ -17976,6 +17976,1646 @@
       ],
       "matchupPeriodId": 11,
       "scoringPeriodId": 11
+    },
+    {
+      "games": [
+        {
+          "away": {
+            "lineup": [
+              {
+                "appliedStatTotal": 20.4,
+                "defaultPositionId": 3,
+                "fullName": "CeeDee Lamb",
+                "lineupSlotId": 4,
+                "playerId": 4241389,
+                "projectedTotal": 20.34521446
+              },
+              {
+                "appliedStatTotal": 18.7,
+                "defaultPositionId": 4,
+                "fullName": "Trey McBride",
+                "lineupSlotId": 6,
+                "playerId": 4361307,
+                "projectedTotal": 14.38478361
+              },
+              {
+                "appliedStatTotal": 11.4,
+                "defaultPositionId": 3,
+                "fullName": "Garrett Wilson",
+                "lineupSlotId": 4,
+                "playerId": 4569618,
+                "projectedTotal": 14.26525509
+              },
+              {
+                "appliedStatTotal": 8.600000000000001,
+                "defaultPositionId": 2,
+                "fullName": "Quinshon Judkins",
+                "lineupSlotId": 2,
+                "playerId": 4685702,
+                "projectedTotal": 15.67677013
+              },
+              {
+                "appliedStatTotal": 7.5,
+                "defaultPositionId": 3,
+                "fullName": "Luther Burden III",
+                "lineupSlotId": 23,
+                "playerId": 4685278,
+                "projectedTotal": 13.04840831
+              },
+              {
+                "appliedStatTotal": 0.0,
+                "defaultPositionId": 2,
+                "fullName": "RJ Harvey",
+                "lineupSlotId": 20,
+                "playerId": 4568490,
+                "projectedTotal": 0.0
+              },
+              {
+                "appliedStatTotal": 0.0,
+                "defaultPositionId": 3,
+                "fullName": "De'Zhaun Stribling",
+                "lineupSlotId": 21,
+                "playerId": 4710714,
+                "projectedTotal": 0.0
+              },
+              {
+                "appliedStatTotal": 3.0,
+                "defaultPositionId": 16,
+                "fullName": "Seahawks D/ST",
+                "lineupSlotId": 16,
+                "playerId": -16026,
+                "projectedTotal": 6.45422232
+              },
+              {
+                "appliedStatTotal": 0.0,
+                "defaultPositionId": 1,
+                "fullName": "Brock Purdy",
+                "lineupSlotId": 20,
+                "playerId": 4361741,
+                "projectedTotal": 0.0
+              },
+              {
+                "appliedStatTotal": 6.300000000000001,
+                "defaultPositionId": 2,
+                "fullName": "Kenny Gainwell",
+                "lineupSlotId": 2,
+                "playerId": 4371733,
+                "projectedTotal": 9.2336439
+              },
+              {
+                "appliedStatTotal": 0.6000000000000001,
+                "defaultPositionId": 2,
+                "fullName": "Kaelon Black",
+                "lineupSlotId": 20,
+                "playerId": 4696044,
+                "projectedTotal": 6.28519285
+              },
+              {
+                "appliedStatTotal": 3.0,
+                "defaultPositionId": 5,
+                "fullName": "Wil Lutz",
+                "lineupSlotId": 17,
+                "playerId": 2985659,
+                "projectedTotal": 6.52329509
+              },
+              {
+                "appliedStatTotal": 8.8,
+                "defaultPositionId": 2,
+                "fullName": "Woody Marks",
+                "lineupSlotId": 20,
+                "playerId": 4429059,
+                "projectedTotal": 8.40986063
+              },
+              {
+                "appliedStatTotal": 17.419999999999998,
+                "defaultPositionId": 1,
+                "fullName": "Anthony Richardson Sr.",
+                "lineupSlotId": 0,
+                "playerId": 4429084,
+                "projectedTotal": 13.22632877
+              }
+            ],
+            "teamId": 3,
+            "totalPoints": 96.32
+          },
+          "home": {
+            "lineup": [
+              {
+                "appliedStatTotal": 21.6,
+                "defaultPositionId": 3,
+                "fullName": "Amon-Ra St. Brown",
+                "lineupSlotId": 4,
+                "playerId": 4374302,
+                "projectedTotal": 17.89304672
+              },
+              {
+                "appliedStatTotal": 0.0,
+                "defaultPositionId": 2,
+                "fullName": "Kenneth Walker III",
+                "lineupSlotId": 20,
+                "playerId": 4567048,
+                "projectedTotal": 0.0
+              },
+              {
+                "appliedStatTotal": 7.300000000000001,
+                "defaultPositionId": 2,
+                "fullName": "Cam Skattebo",
+                "lineupSlotId": 2,
+                "playerId": 4696981,
+                "projectedTotal": 17.39977304
+              },
+              {
+                "appliedStatTotal": 19.14,
+                "defaultPositionId": 1,
+                "fullName": "Joe Burrow",
+                "lineupSlotId": 0,
+                "playerId": 3915511,
+                "projectedTotal": 22.37901664
+              },
+              {
+                "appliedStatTotal": 15.9,
+                "defaultPositionId": 2,
+                "fullName": "Kyle Monangai",
+                "lineupSlotId": 20,
+                "playerId": 4608686,
+                "projectedTotal": 7.85248356
+              },
+              {
+                "appliedStatTotal": 13.600000000000001,
+                "defaultPositionId": 3,
+                "fullName": "Stefon Diggs",
+                "lineupSlotId": 4,
+                "playerId": 2976212,
+                "projectedTotal": 12.61106764
+              },
+              {
+                "appliedStatTotal": 8.0,
+                "defaultPositionId": 16,
+                "fullName": "Broncos D/ST",
+                "lineupSlotId": 16,
+                "playerId": -16007,
+                "projectedTotal": 5.77252622
+              },
+              {
+                "appliedStatTotal": 4.0,
+                "defaultPositionId": 4,
+                "fullName": "Isaiah Likely",
+                "lineupSlotId": 6,
+                "playerId": 4361050,
+                "projectedTotal": 12.20317296
+              },
+              {
+                "appliedStatTotal": 4.0,
+                "defaultPositionId": 3,
+                "fullName": "DeMario Douglas",
+                "lineupSlotId": 23,
+                "playerId": 4427095,
+                "projectedTotal": 8.83039391
+              },
+              {
+                "appliedStatTotal": 1.9000000000000001,
+                "defaultPositionId": 2,
+                "fullName": "Mike Washington Jr.",
+                "lineupSlotId": 20,
+                "playerId": 4686658,
+                "projectedTotal": 7.41813964
+              },
+              {
+                "appliedStatTotal": 0.0,
+                "defaultPositionId": 5,
+                "fullName": "Chase McLaughlin",
+                "lineupSlotId": 17,
+                "playerId": 3150744,
+                "projectedTotal": 9.31758075
+              },
+              {
+                "appliedStatTotal": 0.0,
+                "defaultPositionId": 3,
+                "fullName": "Keon Coleman",
+                "lineupSlotId": 20,
+                "playerId": 4635008,
+                "projectedTotal": 4.89237698
+              },
+              {
+                "appliedStatTotal": 6.4,
+                "defaultPositionId": 2,
+                "fullName": "Samaje Perine",
+                "lineupSlotId": 2,
+                "playerId": 3116389,
+                "projectedTotal": 8.82763728
+              }
+            ],
+            "teamId": 19,
+            "totalPoints": 84.04
+          }
+        },
+        {
+          "away": {
+            "lineup": [
+              {
+                "appliedStatTotal": 11.899999999999999,
+                "defaultPositionId": 2,
+                "fullName": "Travis Etienne Jr.",
+                "lineupSlotId": 20,
+                "playerId": 4239996,
+                "projectedTotal": 11.02457581
+              },
+              {
+                "appliedStatTotal": 15.82,
+                "defaultPositionId": 1,
+                "fullName": "Jared Goff",
+                "lineupSlotId": 0,
+                "playerId": 3046779,
+                "projectedTotal": 17.02026689
+              },
+              {
+                "appliedStatTotal": 14.0,
+                "defaultPositionId": 3,
+                "fullName": "Jameson Williams",
+                "lineupSlotId": 4,
+                "playerId": 4426388,
+                "projectedTotal": 12.33996848
+              },
+              {
+                "appliedStatTotal": 11.7,
+                "defaultPositionId": 3,
+                "fullName": "George Pickens",
+                "lineupSlotId": 23,
+                "playerId": 4426354,
+                "projectedTotal": 14.97613824
+              },
+              {
+                "appliedStatTotal": 2.5,
+                "defaultPositionId": 3,
+                "fullName": "Ja'Marr Chase",
+                "lineupSlotId": 4,
+                "playerId": 4362628,
+                "projectedTotal": 23.53514246
+              },
+              {
+                "appliedStatTotal": 33.300000000000004,
+                "defaultPositionId": 2,
+                "fullName": "Javonte Williams",
+                "lineupSlotId": 2,
+                "playerId": 4361579,
+                "projectedTotal": 17.0337297
+              },
+              {
+                "appliedStatTotal": 16.9,
+                "defaultPositionId": 3,
+                "fullName": "Deebo Samuel Sr.",
+                "lineupSlotId": 20,
+                "playerId": 3126486,
+                "projectedTotal": 9.90510991
+              },
+              {
+                "appliedStatTotal": 42.0,
+                "defaultPositionId": 2,
+                "fullName": "Rhamondre Stevenson",
+                "lineupSlotId": 20,
+                "playerId": 4569173,
+                "projectedTotal": 13.10039349
+              },
+              {
+                "appliedStatTotal": 28.500000000000004,
+                "defaultPositionId": 2,
+                "fullName": "Blake Corum",
+                "lineupSlotId": 2,
+                "playerId": 4429096,
+                "projectedTotal": 14.13817654
+              },
+              {
+                "appliedStatTotal": 2.0,
+                "defaultPositionId": 16,
+                "fullName": "Jaguars D/ST",
+                "lineupSlotId": 16,
+                "playerId": -16030,
+                "projectedTotal": 6.70101051
+              },
+              {
+                "appliedStatTotal": 10.0,
+                "defaultPositionId": 5,
+                "fullName": "Chris Boswell",
+                "lineupSlotId": 17,
+                "playerId": 17372,
+                "projectedTotal": 8.6595615
+              },
+              {
+                "appliedStatTotal": 15.700000000000001,
+                "defaultPositionId": 2,
+                "fullName": "Jacory Croskey-Merritt",
+                "lineupSlotId": 21,
+                "playerId": 4575131,
+                "projectedTotal": 11.42064081
+              },
+              {
+                "appliedStatTotal": 24.42,
+                "defaultPositionId": 1,
+                "fullName": "Cam Ward",
+                "lineupSlotId": 20,
+                "playerId": 4688380,
+                "projectedTotal": 11.98142058
+              },
+              {
+                "appliedStatTotal": 2.1,
+                "defaultPositionId": 4,
+                "fullName": "Mike Gesicki",
+                "lineupSlotId": 6,
+                "playerId": 3116164,
+                "projectedTotal": 9.61131768
+              }
+            ],
+            "teamId": 9,
+            "totalPoints": 119.92
+          },
+          "home": {
+            "lineup": [
+              {
+                "appliedStatTotal": 1.4,
+                "defaultPositionId": 3,
+                "fullName": "Courtland Sutton",
+                "lineupSlotId": 20,
+                "playerId": 3128429,
+                "projectedTotal": 7.15098115
+              },
+              {
+                "appliedStatTotal": 16.5,
+                "defaultPositionId": 3,
+                "fullName": "Christian Watson",
+                "lineupSlotId": 23,
+                "playerId": 4248528,
+                "projectedTotal": 13.56412146
+              },
+              {
+                "appliedStatTotal": 11.100000000000001,
+                "defaultPositionId": 4,
+                "fullName": "Travis Kelce",
+                "lineupSlotId": 6,
+                "playerId": 15847,
+                "projectedTotal": 11.31248316
+              },
+              {
+                "appliedStatTotal": 6.300000000000001,
+                "defaultPositionId": 3,
+                "fullName": "Khalil Shakir",
+                "lineupSlotId": 20,
+                "playerId": 4373678,
+                "projectedTotal": 8.92285622
+              },
+              {
+                "appliedStatTotal": 17.0,
+                "defaultPositionId": 16,
+                "fullName": "Vikings D/ST",
+                "lineupSlotId": 16,
+                "playerId": -16016,
+                "projectedTotal": 6.2910447
+              },
+              {
+                "appliedStatTotal": 25.54,
+                "defaultPositionId": 1,
+                "fullName": "Dak Prescott",
+                "lineupSlotId": 0,
+                "playerId": 2577417,
+                "projectedTotal": 19.57016935
+              },
+              {
+                "appliedStatTotal": 3.5,
+                "defaultPositionId": 3,
+                "fullName": "DJ Moore",
+                "lineupSlotId": 4,
+                "playerId": 3915416,
+                "projectedTotal": 12.35107749
+              },
+              {
+                "appliedStatTotal": 5.9,
+                "defaultPositionId": 3,
+                "fullName": "Mike Evans",
+                "lineupSlotId": 4,
+                "playerId": 16737,
+                "projectedTotal": 13.26032154
+              },
+              {
+                "appliedStatTotal": 44.0,
+                "defaultPositionId": 2,
+                "fullName": "Chuba Hubbard",
+                "lineupSlotId": 2,
+                "playerId": 4241416,
+                "projectedTotal": 17.54834087
+              },
+              {
+                "appliedStatTotal": 1.1,
+                "defaultPositionId": 4,
+                "fullName": "Pat Freiermuth",
+                "lineupSlotId": 20,
+                "playerId": 4361411,
+                "projectedTotal": 7.36904705
+              },
+              {
+                "appliedStatTotal": 8.0,
+                "defaultPositionId": 5,
+                "fullName": "Ryan Fitzgerald",
+                "lineupSlotId": 17,
+                "playerId": 4568263,
+                "projectedTotal": 7.36350636
+              },
+              {
+                "appliedStatTotal": 21.8,
+                "defaultPositionId": 2,
+                "fullName": "Chris Rodriguez Jr.",
+                "lineupSlotId": 2,
+                "playerId": 4362619,
+                "projectedTotal": 15.6040951
+              },
+              {
+                "appliedStatTotal": 9.24,
+                "defaultPositionId": 1,
+                "fullName": "Kirk Cousins",
+                "lineupSlotId": 20,
+                "playerId": 14880,
+                "projectedTotal": 17.39722802
+              }
+            ],
+            "teamId": 12,
+            "totalPoints": 153.34
+          }
+        },
+        {
+          "away": {
+            "lineup": [
+              {
+                "appliedStatTotal": 13.8,
+                "defaultPositionId": 2,
+                "fullName": "Ashton Jeanty",
+                "lineupSlotId": 23,
+                "playerId": 4890973,
+                "projectedTotal": 15.6606929
+              },
+              {
+                "appliedStatTotal": 3.9000000000000004,
+                "defaultPositionId": 3,
+                "fullName": "Rashee Rice",
+                "lineupSlotId": 4,
+                "playerId": 4428331,
+                "projectedTotal": 10.88188208
+              },
+              {
+                "appliedStatTotal": 22.0,
+                "defaultPositionId": 3,
+                "fullName": "Zay Flowers",
+                "lineupSlotId": 4,
+                "playerId": 4429615,
+                "projectedTotal": 14.64291586
+              },
+              {
+                "appliedStatTotal": -0.5,
+                "defaultPositionId": 4,
+                "fullName": "Colston Loveland",
+                "lineupSlotId": 6,
+                "playerId": 4723086,
+                "projectedTotal": 10.47586163
+              },
+              {
+                "appliedStatTotal": 25.3,
+                "defaultPositionId": 1,
+                "fullName": "Caleb Williams",
+                "lineupSlotId": 0,
+                "playerId": 4431611,
+                "projectedTotal": 15.90220674
+              },
+              {
+                "appliedStatTotal": 10.0,
+                "defaultPositionId": 2,
+                "fullName": "Zach Charbonnet",
+                "lineupSlotId": 20,
+                "playerId": 4426385,
+                "projectedTotal": 11.55633889
+              },
+              {
+                "appliedStatTotal": 17.0,
+                "defaultPositionId": 5,
+                "fullName": "Ka'imi Fairbairn",
+                "lineupSlotId": 17,
+                "playerId": 2971573,
+                "projectedTotal": 9.76303157
+              },
+              {
+                "appliedStatTotal": 16.0,
+                "defaultPositionId": 16,
+                "fullName": "49ers D/ST",
+                "lineupSlotId": 16,
+                "playerId": -16025,
+                "projectedTotal": 7.39405302
+              },
+              {
+                "appliedStatTotal": 11.7,
+                "defaultPositionId": 3,
+                "fullName": "Devaughn Vele",
+                "lineupSlotId": 20,
+                "playerId": 4569559,
+                "projectedTotal": 7.92209811
+              },
+              {
+                "appliedStatTotal": 0.0,
+                "defaultPositionId": 2,
+                "fullName": "Jeremiyah Love",
+                "lineupSlotId": 21,
+                "playerId": 4870808,
+                "projectedTotal": 0.0
+              },
+              {
+                "appliedStatTotal": 15.2,
+                "defaultPositionId": 2,
+                "fullName": "Jonah Coleman",
+                "lineupSlotId": 2,
+                "playerId": 4702555,
+                "projectedTotal": 15.94739511
+              },
+              {
+                "appliedStatTotal": 19.6,
+                "defaultPositionId": 2,
+                "fullName": "Emmett Johnson",
+                "lineupSlotId": 2,
+                "playerId": 4832955,
+                "projectedTotal": 17.74015564
+              },
+              {
+                "appliedStatTotal": 0.0,
+                "defaultPositionId": 3,
+                "fullName": "Omar Cooper Jr.",
+                "lineupSlotId": 20,
+                "playerId": 4723820,
+                "projectedTotal": 0.0
+              },
+              {
+                "appliedStatTotal": 1.7000000000000002,
+                "defaultPositionId": 3,
+                "fullName": "Michael Pittman Jr.",
+                "lineupSlotId": 20,
+                "playerId": 4035687,
+                "projectedTotal": 4.52675889
+              }
+            ],
+            "teamId": 1,
+            "totalPoints": 132.3
+          },
+          "home": {
+            "lineup": [
+              {
+                "appliedStatTotal": 19.1,
+                "defaultPositionId": 2,
+                "fullName": "Christian McCaffrey",
+                "lineupSlotId": 2,
+                "playerId": 3117251,
+                "projectedTotal": 18.09587313
+              },
+              {
+                "appliedStatTotal": 16.200000000000003,
+                "defaultPositionId": 3,
+                "fullName": "Nico Collins",
+                "lineupSlotId": 4,
+                "playerId": 4258173,
+                "projectedTotal": 15.24395915
+              },
+              {
+                "appliedStatTotal": 43.0,
+                "defaultPositionId": 3,
+                "fullName": "DeVonta Smith",
+                "lineupSlotId": 4,
+                "playerId": 4241478,
+                "projectedTotal": 14.28322695
+              },
+              {
+                "appliedStatTotal": 29.200000000000003,
+                "defaultPositionId": 2,
+                "fullName": "D'Andre Swift",
+                "lineupSlotId": 2,
+                "playerId": 4259545,
+                "projectedTotal": 14.15304935
+              },
+              {
+                "appliedStatTotal": 0.0,
+                "defaultPositionId": 2,
+                "fullName": "TreVeyon Henderson",
+                "lineupSlotId": 21,
+                "playerId": 4432710,
+                "projectedTotal": 0.0
+              },
+              {
+                "appliedStatTotal": 10.9,
+                "defaultPositionId": 4,
+                "fullName": "Harold Fannin Jr.",
+                "lineupSlotId": 23,
+                "playerId": 5083076,
+                "projectedTotal": 11.46387309
+              },
+              {
+                "appliedStatTotal": 12.6,
+                "defaultPositionId": 3,
+                "fullName": "DK Metcalf",
+                "lineupSlotId": 20,
+                "playerId": 4047650,
+                "projectedTotal": 9.52954777
+              },
+              {
+                "appliedStatTotal": 7.16,
+                "defaultPositionId": 1,
+                "fullName": "Patrick Mahomes",
+                "lineupSlotId": 0,
+                "playerId": 3139477,
+                "projectedTotal": 17.28419094
+              },
+              {
+                "appliedStatTotal": 18.3,
+                "defaultPositionId": 4,
+                "fullName": "T.J. Hockenson",
+                "lineupSlotId": 6,
+                "playerId": 4036133,
+                "projectedTotal": 10.89444955
+              },
+              {
+                "appliedStatTotal": 2.3,
+                "defaultPositionId": 2,
+                "fullName": "Alvin Kamara",
+                "lineupSlotId": 20,
+                "playerId": 3054850,
+                "projectedTotal": 6.54163549
+              },
+              {
+                "appliedStatTotal": 11.0,
+                "defaultPositionId": 16,
+                "fullName": "Chiefs D/ST",
+                "lineupSlotId": 20,
+                "playerId": -16012,
+                "projectedTotal": 5.09824031
+              },
+              {
+                "appliedStatTotal": 15.0,
+                "defaultPositionId": 5,
+                "fullName": "Cam Little",
+                "lineupSlotId": 17,
+                "playerId": 4686361,
+                "projectedTotal": 12.54716366
+              },
+              {
+                "appliedStatTotal": 2.1,
+                "defaultPositionId": 3,
+                "fullName": "Xavier Hutchinson",
+                "lineupSlotId": 20,
+                "playerId": 4686422,
+                "projectedTotal": 9.47640075
+              },
+              {
+                "appliedStatTotal": 20.0,
+                "defaultPositionId": 16,
+                "fullName": "Commanders D/ST",
+                "lineupSlotId": 16,
+                "playerId": -16028,
+                "projectedTotal": 8.00921307
+              }
+            ],
+            "teamId": 16,
+            "totalPoints": 178.86
+          }
+        },
+        {
+          "away": {
+            "lineup": [
+              {
+                "appliedStatTotal": 6.4,
+                "defaultPositionId": 2,
+                "fullName": "Rico Dowdle",
+                "lineupSlotId": 20,
+                "playerId": 4038815,
+                "projectedTotal": 8.52146076
+              },
+              {
+                "appliedStatTotal": 9.0,
+                "defaultPositionId": 5,
+                "fullName": "Brandon Aubrey",
+                "lineupSlotId": 17,
+                "playerId": 3953687,
+                "projectedTotal": 10.6391719
+              },
+              {
+                "appliedStatTotal": 13.5,
+                "defaultPositionId": 2,
+                "fullName": "Jordan Mason",
+                "lineupSlotId": 23,
+                "playerId": 4360569,
+                "projectedTotal": 11.45908993
+              },
+              {
+                "appliedStatTotal": 18.3,
+                "defaultPositionId": 2,
+                "fullName": "Ollie Gordon II",
+                "lineupSlotId": 2,
+                "playerId": 4711533,
+                "projectedTotal": 13.95141148
+              },
+              {
+                "appliedStatTotal": 2.3000000000000003,
+                "defaultPositionId": 2,
+                "fullName": "Breece Hall",
+                "lineupSlotId": 2,
+                "playerId": 4427366,
+                "projectedTotal": 13.83855035
+              },
+              {
+                "appliedStatTotal": 14.4,
+                "defaultPositionId": 4,
+                "fullName": "Sam LaPorta",
+                "lineupSlotId": 6,
+                "playerId": 4430027,
+                "projectedTotal": 10.85881304
+              },
+              {
+                "appliedStatTotal": 0.0,
+                "defaultPositionId": 3,
+                "fullName": "Tee Higgins",
+                "lineupSlotId": 20,
+                "playerId": 4239993,
+                "projectedTotal": 0.0
+              },
+              {
+                "appliedStatTotal": 8.620000000000001,
+                "defaultPositionId": 1,
+                "fullName": "Jordan Love",
+                "lineupSlotId": 0,
+                "playerId": 4036378,
+                "projectedTotal": 12.25471527
+              },
+              {
+                "appliedStatTotal": 10.4,
+                "defaultPositionId": 3,
+                "fullName": "Tank Dell",
+                "lineupSlotId": 4,
+                "playerId": 4366031,
+                "projectedTotal": 10.21786694
+              },
+              {
+                "appliedStatTotal": 10.9,
+                "defaultPositionId": 3,
+                "fullName": "Konata Mumpfield",
+                "lineupSlotId": 4,
+                "playerId": 4710855,
+                "projectedTotal": 8.22684149
+              },
+              {
+                "appliedStatTotal": 1.3,
+                "defaultPositionId": 3,
+                "fullName": "Jack Bech",
+                "lineupSlotId": 20,
+                "playerId": 4603186,
+                "projectedTotal": 7.81639698
+              },
+              {
+                "appliedStatTotal": 9.0,
+                "defaultPositionId": 16,
+                "fullName": "Browns D/ST",
+                "lineupSlotId": 16,
+                "playerId": -16005,
+                "projectedTotal": 6.47841426
+              },
+              {
+                "appliedStatTotal": 8.9,
+                "defaultPositionId": 3,
+                "fullName": "Simi Fehoko",
+                "lineupSlotId": 20,
+                "playerId": 4360739,
+                "projectedTotal": 7.95504571
+              }
+            ],
+            "teamId": 11,
+            "totalPoints": 96.42
+          },
+          "home": {
+            "lineup": [
+              {
+                "appliedStatTotal": 48.2,
+                "defaultPositionId": 2,
+                "fullName": "Jahmyr Gibbs",
+                "lineupSlotId": 2,
+                "playerId": 4429795,
+                "projectedTotal": 26.1766196
+              },
+              {
+                "appliedStatTotal": 11.7,
+                "defaultPositionId": 3,
+                "fullName": "Malik Nabers",
+                "lineupSlotId": 4,
+                "playerId": 4595348,
+                "projectedTotal": 16.44050565
+              },
+              {
+                "appliedStatTotal": 19.9,
+                "defaultPositionId": 3,
+                "fullName": "Chris Olave",
+                "lineupSlotId": 4,
+                "playerId": 4361370,
+                "projectedTotal": 13.82296092
+              },
+              {
+                "appliedStatTotal": 22.1,
+                "defaultPositionId": 3,
+                "fullName": "Carnell Tate",
+                "lineupSlotId": 23,
+                "playerId": 4871023,
+                "projectedTotal": 11.72865174
+              },
+              {
+                "appliedStatTotal": 0.0,
+                "defaultPositionId": 1,
+                "fullName": "Lamar Jackson",
+                "lineupSlotId": 21,
+                "playerId": 3916387,
+                "projectedTotal": 0.0
+              },
+              {
+                "appliedStatTotal": 14.2,
+                "defaultPositionId": 2,
+                "fullName": "Tony Pollard",
+                "lineupSlotId": 2,
+                "playerId": 3916148,
+                "projectedTotal": 14.22990694
+              },
+              {
+                "appliedStatTotal": 3.4000000000000004,
+                "defaultPositionId": 4,
+                "fullName": "Tucker Kraft",
+                "lineupSlotId": 6,
+                "playerId": 4572680,
+                "projectedTotal": 8.87702024
+              },
+              {
+                "appliedStatTotal": 11.3,
+                "defaultPositionId": 3,
+                "fullName": "KC Concepcion",
+                "lineupSlotId": 20,
+                "playerId": 4870653,
+                "projectedTotal": 12.37303399
+              },
+              {
+                "appliedStatTotal": 4.0,
+                "defaultPositionId": 4,
+                "fullName": "Mark Andrews",
+                "lineupSlotId": 20,
+                "playerId": 3116365,
+                "projectedTotal": 6.82253243
+              },
+              {
+                "appliedStatTotal": 6.800000000000001,
+                "defaultPositionId": 3,
+                "fullName": "Jordyn Tyson",
+                "lineupSlotId": 20,
+                "playerId": 4880281,
+                "projectedTotal": 9.93419767
+              },
+              {
+                "appliedStatTotal": 8.4,
+                "defaultPositionId": 2,
+                "fullName": "Braelon Allen",
+                "lineupSlotId": 20,
+                "playerId": 4685247,
+                "projectedTotal": 8.24834382
+              },
+              {
+                "appliedStatTotal": 0.0,
+                "defaultPositionId": 16,
+                "fullName": "Lions D/ST",
+                "lineupSlotId": 20,
+                "playerId": -16008,
+                "projectedTotal": 5.14828696
+              },
+              {
+                "appliedStatTotal": 9.0,
+                "defaultPositionId": 5,
+                "fullName": "Evan McPherson",
+                "lineupSlotId": 17,
+                "playerId": 4360234,
+                "projectedTotal": 8.43230172
+              },
+              {
+                "appliedStatTotal": 14.92,
+                "defaultPositionId": 1,
+                "fullName": "Baker Mayfield",
+                "lineupSlotId": 0,
+                "playerId": 3052587,
+                "projectedTotal": 14.2678811
+              }
+            ],
+            "teamId": 17,
+            "totalPoints": 143.42
+          }
+        },
+        {
+          "away": {
+            "lineup": [
+              {
+                "appliedStatTotal": 32.9,
+                "defaultPositionId": 2,
+                "fullName": "Jonathan Taylor",
+                "lineupSlotId": 2,
+                "playerId": 4242335,
+                "projectedTotal": 14.02736734
+              },
+              {
+                "appliedStatTotal": 9.600000000000001,
+                "defaultPositionId": 2,
+                "fullName": "Derrick Henry",
+                "lineupSlotId": 2,
+                "playerId": 3043078,
+                "projectedTotal": 14.61198684
+              },
+              {
+                "appliedStatTotal": 13.7,
+                "defaultPositionId": 3,
+                "fullName": "Tetairoa McMillan",
+                "lineupSlotId": 4,
+                "playerId": 4685472,
+                "projectedTotal": 13.38499292
+              },
+              {
+                "appliedStatTotal": 20.4,
+                "defaultPositionId": 3,
+                "fullName": "Emeka Egbuka",
+                "lineupSlotId": 4,
+                "playerId": 4567750,
+                "projectedTotal": 10.35335518
+              },
+              {
+                "appliedStatTotal": 0.0,
+                "defaultPositionId": 1,
+                "fullName": "Drake Maye",
+                "lineupSlotId": 21,
+                "playerId": 4431452,
+                "projectedTotal": 0.0
+              },
+              {
+                "appliedStatTotal": 0.0,
+                "defaultPositionId": 3,
+                "fullName": "Parker Washington",
+                "lineupSlotId": 20,
+                "playerId": 4432620,
+                "projectedTotal": 0.0
+              },
+              {
+                "appliedStatTotal": 13.5,
+                "defaultPositionId": 4,
+                "fullName": "George Kittle",
+                "lineupSlotId": 6,
+                "playerId": 3040151,
+                "projectedTotal": 12.27648345
+              },
+              {
+                "appliedStatTotal": 16.6,
+                "defaultPositionId": 2,
+                "fullName": "Tyler Allgeier",
+                "lineupSlotId": 20,
+                "playerId": 4373626,
+                "projectedTotal": 8.31527821
+              },
+              {
+                "appliedStatTotal": 28.2,
+                "defaultPositionId": 3,
+                "fullName": "Jalen Coker",
+                "lineupSlotId": 23,
+                "playerId": 4695883,
+                "projectedTotal": 9.01675356
+              },
+              {
+                "appliedStatTotal": 20.16,
+                "defaultPositionId": 1,
+                "fullName": "Bryce Young",
+                "lineupSlotId": 20,
+                "playerId": 4685720,
+                "projectedTotal": 14.16749275
+              },
+              {
+                "appliedStatTotal": -4.0,
+                "defaultPositionId": 16,
+                "fullName": "Bears D/ST",
+                "lineupSlotId": 20,
+                "playerId": -16003,
+                "projectedTotal": 3.71273058
+              },
+              {
+                "appliedStatTotal": 12.0,
+                "defaultPositionId": 16,
+                "fullName": "Rams D/ST",
+                "lineupSlotId": 16,
+                "playerId": -16014,
+                "projectedTotal": 7.76248301
+              },
+              {
+                "appliedStatTotal": 11.0,
+                "defaultPositionId": 5,
+                "fullName": "Jason Sanders",
+                "lineupSlotId": 17,
+                "playerId": 3124679,
+                "projectedTotal": 10.18275922
+              },
+              {
+                "appliedStatTotal": 12.620000000000001,
+                "defaultPositionId": 1,
+                "fullName": "J.J. McCarthy",
+                "lineupSlotId": 0,
+                "playerId": 4433970,
+                "projectedTotal": 16.5060438
+              }
+            ],
+            "teamId": 13,
+            "totalPoints": 153.92
+          },
+          "home": {
+            "lineup": [
+              {
+                "appliedStatTotal": 26.3,
+                "defaultPositionId": 2,
+                "fullName": "Bijan Robinson",
+                "lineupSlotId": 2,
+                "playerId": 4430807,
+                "projectedTotal": 17.7841083
+              },
+              {
+                "appliedStatTotal": 29.7,
+                "defaultPositionId": 2,
+                "fullName": "Bucky Irving",
+                "lineupSlotId": 2,
+                "playerId": 4596448,
+                "projectedTotal": 20.96513968
+              },
+              {
+                "appliedStatTotal": 1.9,
+                "defaultPositionId": 4,
+                "fullName": "Dallas Goedert",
+                "lineupSlotId": 6,
+                "playerId": 3121023,
+                "projectedTotal": 8.23867458
+              },
+              {
+                "appliedStatTotal": 19.9,
+                "defaultPositionId": 2,
+                "fullName": "Omarion Hampton",
+                "lineupSlotId": 23,
+                "playerId": 4685382,
+                "projectedTotal": 13.97034489
+              },
+              {
+                "appliedStatTotal": 3.3,
+                "defaultPositionId": 3,
+                "fullName": "Keenan Allen",
+                "lineupSlotId": 20,
+                "playerId": 15818,
+                "projectedTotal": 5.9069055
+              },
+              {
+                "appliedStatTotal": 0.0,
+                "defaultPositionId": 3,
+                "fullName": "Jordan Addison",
+                "lineupSlotId": 21,
+                "playerId": 4429205,
+                "projectedTotal": 0.0
+              },
+              {
+                "appliedStatTotal": 11.0,
+                "defaultPositionId": 5,
+                "fullName": "Tyler Bass",
+                "lineupSlotId": 17,
+                "playerId": 3917232,
+                "projectedTotal": 10.09983725
+              },
+              {
+                "appliedStatTotal": 24.54,
+                "defaultPositionId": 1,
+                "fullName": "C.J. Stroud",
+                "lineupSlotId": 0,
+                "playerId": 4432577,
+                "projectedTotal": 21.38276413
+              },
+              {
+                "appliedStatTotal": 15.5,
+                "defaultPositionId": 3,
+                "fullName": "Adonai Mitchell",
+                "lineupSlotId": 20,
+                "playerId": 4597500,
+                "projectedTotal": 10.91652129
+              },
+              {
+                "appliedStatTotal": 10.8,
+                "defaultPositionId": 4,
+                "fullName": "Brenton Strange",
+                "lineupSlotId": 20,
+                "playerId": 4430539,
+                "projectedTotal": 9.32806425
+              },
+              {
+                "appliedStatTotal": 6.0,
+                "defaultPositionId": 16,
+                "fullName": "Giants D/ST",
+                "lineupSlotId": 16,
+                "playerId": -16019,
+                "projectedTotal": 6.73272604
+              },
+              {
+                "appliedStatTotal": 0.0,
+                "defaultPositionId": 3,
+                "fullName": "Brandon Aiyuk",
+                "lineupSlotId": 20,
+                "playerId": 4360438,
+                "projectedTotal": null
+              },
+              {
+                "appliedStatTotal": 0.0,
+                "defaultPositionId": 3,
+                "fullName": "Ryan Flournoy",
+                "lineupSlotId": 4,
+                "playerId": 5083754,
+                "projectedTotal": 8.0026539
+              },
+              {
+                "appliedStatTotal": 10.8,
+                "defaultPositionId": 3,
+                "fullName": "Josh Cameron",
+                "lineupSlotId": 4,
+                "playerId": 4879194,
+                "projectedTotal": 11.64985883
+              }
+            ],
+            "teamId": 2,
+            "totalPoints": 130.14
+          }
+        },
+        {
+          "away": {
+            "lineup": [
+              {
+                "appliedStatTotal": 19.500000000000004,
+                "defaultPositionId": 2,
+                "fullName": "James Cook III",
+                "lineupSlotId": 2,
+                "playerId": 4379399,
+                "projectedTotal": 14.17028127
+              },
+              {
+                "appliedStatTotal": 4.0,
+                "defaultPositionId": 2,
+                "fullName": "Chase Brown",
+                "lineupSlotId": 2,
+                "playerId": 4362238,
+                "projectedTotal": 16.42839472
+              },
+              {
+                "appliedStatTotal": 5.800000000000001,
+                "defaultPositionId": 3,
+                "fullName": "Ladd McConkey",
+                "lineupSlotId": 4,
+                "playerId": 4612826,
+                "projectedTotal": 11.76485502
+              },
+              {
+                "appliedStatTotal": 10.3,
+                "defaultPositionId": 3,
+                "fullName": "Jaylen Waddle",
+                "lineupSlotId": 20,
+                "playerId": 4372016,
+                "projectedTotal": 9.77098331
+              },
+              {
+                "appliedStatTotal": 16.42,
+                "defaultPositionId": 1,
+                "fullName": "Trevor Lawrence",
+                "lineupSlotId": 0,
+                "playerId": 4360310,
+                "projectedTotal": 23.25784793
+              },
+              {
+                "appliedStatTotal": 3.3,
+                "defaultPositionId": 4,
+                "fullName": "Dalton Kincaid",
+                "lineupSlotId": 20,
+                "playerId": 4385690,
+                "projectedTotal": 8.18755964
+              },
+              {
+                "appliedStatTotal": 4.4,
+                "defaultPositionId": 2,
+                "fullName": "Jadarian Price",
+                "lineupSlotId": 20,
+                "playerId": 4685512,
+                "projectedTotal": 7.91501849
+              },
+              {
+                "appliedStatTotal": 6.800000000000001,
+                "defaultPositionId": 3,
+                "fullName": "Germie Bernard",
+                "lineupSlotId": 20,
+                "playerId": 4685261,
+                "projectedTotal": 6.37905868
+              },
+              {
+                "appliedStatTotal": 7.9,
+                "defaultPositionId": 3,
+                "fullName": "Caleb Douglas",
+                "lineupSlotId": 4,
+                "playerId": 4869645,
+                "projectedTotal": 10.57552754
+              },
+              {
+                "appliedStatTotal": 6.800000000000001,
+                "defaultPositionId": 4,
+                "fullName": "Chig Okonkwo",
+                "lineupSlotId": 6,
+                "playerId": 4360635,
+                "projectedTotal": 9.36699449
+              },
+              {
+                "appliedStatTotal": 6.1,
+                "defaultPositionId": 2,
+                "fullName": "Dylan Sampson",
+                "lineupSlotId": 23,
+                "playerId": 5081397,
+                "projectedTotal": 11.49555553
+              },
+              {
+                "appliedStatTotal": 1.0,
+                "defaultPositionId": 16,
+                "fullName": "Texans D/ST",
+                "lineupSlotId": 16,
+                "playerId": -16034,
+                "projectedTotal": 6.95083996
+              },
+              {
+                "appliedStatTotal": 10.0,
+                "defaultPositionId": 5,
+                "fullName": "Dominic Zvada",
+                "lineupSlotId": 17,
+                "playerId": 5082424,
+                "projectedTotal": 10.49948345
+              }
+            ],
+            "teamId": 15,
+            "totalPoints": 77.52
+          },
+          "home": {
+            "lineup": [
+              {
+                "appliedStatTotal": 26.8,
+                "defaultPositionId": 3,
+                "fullName": "Jaxon Smith-Njigba",
+                "lineupSlotId": 4,
+                "playerId": 4430878,
+                "projectedTotal": 21.1039708
+              },
+              {
+                "appliedStatTotal": 0.0,
+                "defaultPositionId": 3,
+                "fullName": "A.J. Brown",
+                "lineupSlotId": 21,
+                "playerId": 4047646,
+                "projectedTotal": 0.0
+              },
+              {
+                "appliedStatTotal": 16.5,
+                "defaultPositionId": 2,
+                "fullName": "Kyren Williams",
+                "lineupSlotId": 2,
+                "playerId": 4430737,
+                "projectedTotal": 17.09270163
+              },
+              {
+                "appliedStatTotal": 12.3,
+                "defaultPositionId": 4,
+                "fullName": "Tyler Warren",
+                "lineupSlotId": 6,
+                "playerId": 4431459,
+                "projectedTotal": 7.48650196
+              },
+              {
+                "appliedStatTotal": 6.9,
+                "defaultPositionId": 2,
+                "fullName": "David Montgomery",
+                "lineupSlotId": 2,
+                "playerId": 4035538,
+                "projectedTotal": 11.25859171
+              },
+              {
+                "appliedStatTotal": 14.0,
+                "defaultPositionId": 2,
+                "fullName": "Aaron Jones Sr.",
+                "lineupSlotId": 20,
+                "playerId": 3042519,
+                "projectedTotal": 10.28640264
+              },
+              {
+                "appliedStatTotal": 4.0,
+                "defaultPositionId": 5,
+                "fullName": "Will Reichard",
+                "lineupSlotId": 17,
+                "playerId": 4567104,
+                "projectedTotal": 10.97974259
+              },
+              {
+                "appliedStatTotal": 26.700000000000003,
+                "defaultPositionId": 3,
+                "fullName": "Rome Odunze",
+                "lineupSlotId": 4,
+                "playerId": 4431299,
+                "projectedTotal": 10.88873684
+              },
+              {
+                "appliedStatTotal": 0.0,
+                "defaultPositionId": 2,
+                "fullName": "Jonathon Brooks",
+                "lineupSlotId": 20,
+                "playerId": 4678008,
+                "projectedTotal": 0.0
+              },
+              {
+                "appliedStatTotal": 13.219999999999999,
+                "defaultPositionId": 1,
+                "fullName": "Tyler Shough",
+                "lineupSlotId": 0,
+                "playerId": 4360689,
+                "projectedTotal": 13.61406045
+              },
+              {
+                "appliedStatTotal": -4.0,
+                "defaultPositionId": 16,
+                "fullName": "Buccaneers D/ST",
+                "lineupSlotId": 16,
+                "playerId": -16027,
+                "projectedTotal": 6.06881342
+              },
+              {
+                "appliedStatTotal": 7.2,
+                "defaultPositionId": 3,
+                "fullName": "Antonio Williams",
+                "lineupSlotId": 23,
+                "playerId": 5081432,
+                "projectedTotal": 11.5285356
+              },
+              {
+                "appliedStatTotal": 14.500000000000002,
+                "defaultPositionId": 2,
+                "fullName": "Justice Hill",
+                "lineupSlotId": 20,
+                "playerId": 4038441,
+                "projectedTotal": 9.39456026
+              },
+              {
+                "appliedStatTotal": 11.96,
+                "defaultPositionId": 1,
+                "fullName": "Fernando Mendoza",
+                "lineupSlotId": 20,
+                "playerId": 4837248,
+                "projectedTotal": 15.13062327
+              }
+            ],
+            "teamId": 20,
+            "totalPoints": 109.62
+          }
+        },
+        {
+          "away": {
+            "lineup": [
+              {
+                "appliedStatTotal": 15.4,
+                "defaultPositionId": 3,
+                "fullName": "Justin Jefferson",
+                "lineupSlotId": 4,
+                "playerId": 4262921,
+                "projectedTotal": 20.09557887
+              },
+              {
+                "appliedStatTotal": 0.7000000000000001,
+                "defaultPositionId": 2,
+                "fullName": "Saquon Barkley",
+                "lineupSlotId": 2,
+                "playerId": 3929630,
+                "projectedTotal": 14.18984964
+              },
+              {
+                "appliedStatTotal": 0.0,
+                "defaultPositionId": 3,
+                "fullName": "Davante Adams",
+                "lineupSlotId": 21,
+                "playerId": 16800,
+                "projectedTotal": 0.0
+              },
+              {
+                "appliedStatTotal": 3.54,
+                "defaultPositionId": 1,
+                "fullName": "Josh Allen",
+                "lineupSlotId": 0,
+                "playerId": 3918298,
+                "projectedTotal": 18.05673685
+              },
+              {
+                "appliedStatTotal": 4.9,
+                "defaultPositionId": 4,
+                "fullName": "Kyle Pitts Sr.",
+                "lineupSlotId": 6,
+                "playerId": 4360248,
+                "projectedTotal": 8.381656
+              },
+              {
+                "appliedStatTotal": 5.6000000000000005,
+                "defaultPositionId": 2,
+                "fullName": "Jaylen Warren",
+                "lineupSlotId": 2,
+                "playerId": 4569987,
+                "projectedTotal": 14.47583965
+              },
+              {
+                "appliedStatTotal": 4.9,
+                "defaultPositionId": 3,
+                "fullName": "Matthew Golden",
+                "lineupSlotId": 4,
+                "playerId": 4701936,
+                "projectedTotal": 16.02392741
+              },
+              {
+                "appliedStatTotal": 0.0,
+                "defaultPositionId": 3,
+                "fullName": "Wan'Dale Robinson",
+                "lineupSlotId": 20,
+                "playerId": 4569587,
+                "projectedTotal": 0.0
+              },
+              {
+                "appliedStatTotal": 26.0,
+                "defaultPositionId": 16,
+                "fullName": "Steelers D/ST",
+                "lineupSlotId": 16,
+                "playerId": -16023,
+                "projectedTotal": 6.69680466
+              },
+              {
+                "appliedStatTotal": 0.0,
+                "defaultPositionId": 4,
+                "fullName": "Juwan Johnson",
+                "lineupSlotId": 20,
+                "playerId": 3929645,
+                "projectedTotal": 0.0
+              },
+              {
+                "appliedStatTotal": 0.0,
+                "defaultPositionId": 3,
+                "fullName": "Xavier Worthy",
+                "lineupSlotId": 20,
+                "playerId": 4683062,
+                "projectedTotal": 6.4787314
+              },
+              {
+                "appliedStatTotal": 10.0,
+                "defaultPositionId": 5,
+                "fullName": "Jake Bates",
+                "lineupSlotId": 17,
+                "playerId": 4689936,
+                "projectedTotal": 8.72491679
+              },
+              {
+                "appliedStatTotal": 5.9,
+                "defaultPositionId": 2,
+                "fullName": "Austin Ekeler",
+                "lineupSlotId": 20,
+                "playerId": 3068267,
+                "projectedTotal": 9.02119885
+              },
+              {
+                "appliedStatTotal": 3.3,
+                "defaultPositionId": 3,
+                "fullName": "Malik Washington",
+                "lineupSlotId": 23,
+                "playerId": 4569603,
+                "projectedTotal": 8.54386054
+              }
+            ],
+            "teamId": 8,
+            "totalPoints": 74.34
+          },
+          "home": {
+            "lineup": [
+              {
+                "appliedStatTotal": 0.0,
+                "defaultPositionId": 2,
+                "fullName": "Bhayshul Tuten",
+                "lineupSlotId": 20,
+                "playerId": 4882093,
+                "projectedTotal": 0.0
+              },
+              {
+                "appliedStatTotal": 7.1000000000000005,
+                "defaultPositionId": 1,
+                "fullName": "Jayden Daniels",
+                "lineupSlotId": 0,
+                "playerId": 4426348,
+                "projectedTotal": 21.93917275
+              },
+              {
+                "appliedStatTotal": 0.0,
+                "defaultPositionId": 3,
+                "fullName": "Denzel Boston",
+                "lineupSlotId": 20,
+                "playerId": 4832800,
+                "projectedTotal": 0.0
+              },
+              {
+                "appliedStatTotal": 0.0,
+                "defaultPositionId": 2,
+                "fullName": "Josh Jacobs",
+                "lineupSlotId": 21,
+                "playerId": 4047365,
+                "projectedTotal": 0.0
+              },
+              {
+                "appliedStatTotal": 0.0,
+                "defaultPositionId": 4,
+                "fullName": "Brock Bowers",
+                "lineupSlotId": 6,
+                "playerId": 4432665,
+                "projectedTotal": 0.0
+              },
+              {
+                "appliedStatTotal": 16.8,
+                "defaultPositionId": 3,
+                "fullName": "Drake London",
+                "lineupSlotId": 4,
+                "playerId": 4426502,
+                "projectedTotal": 14.18365543
+              },
+              {
+                "appliedStatTotal": 2.3,
+                "defaultPositionId": 3,
+                "fullName": "Josh Downs",
+                "lineupSlotId": 4,
+                "playerId": 4688813,
+                "projectedTotal": 8.1428778
+              },
+              {
+                "appliedStatTotal": 12.0,
+                "defaultPositionId": 3,
+                "fullName": "Jakobi Meyers",
+                "lineupSlotId": 23,
+                "playerId": 3916433,
+                "projectedTotal": 14.04502113
+              },
+              {
+                "appliedStatTotal": 4.0,
+                "defaultPositionId": 5,
+                "fullName": "Cameron Dicker",
+                "lineupSlotId": 17,
+                "playerId": 4362081,
+                "projectedTotal": 8.9616206
+              },
+              {
+                "appliedStatTotal": 3.0,
+                "defaultPositionId": 16,
+                "fullName": "Cowboys D/ST",
+                "lineupSlotId": 16,
+                "playerId": -16006,
+                "projectedTotal": 6.88461002
+              },
+              {
+                "appliedStatTotal": 5.4,
+                "defaultPositionId": 2,
+                "fullName": "Bam Knight",
+                "lineupSlotId": 2,
+                "playerId": 4427728,
+                "projectedTotal": 8.16084915
+              },
+              {
+                "appliedStatTotal": 16.3,
+                "defaultPositionId": 3,
+                "fullName": "Marvin Harrison Jr.",
+                "lineupSlotId": 20,
+                "playerId": 4432708,
+                "projectedTotal": 8.20681057
+              },
+              {
+                "appliedStatTotal": 1.7000000000000002,
+                "defaultPositionId": 3,
+                "fullName": "Brian Thomas Jr.",
+                "lineupSlotId": 20,
+                "playerId": 4432773,
+                "projectedTotal": 11.73363286
+              },
+              {
+                "appliedStatTotal": 6.9,
+                "defaultPositionId": 2,
+                "fullName": "Kimani Vidal",
+                "lineupSlotId": 2,
+                "playerId": 4430968,
+                "projectedTotal": 9.98821004
+              }
+            ],
+            "teamId": 18,
+            "totalPoints": 57.5
+          }
+        }
+      ],
+      "matchupPeriodId": 12,
+      "scoringPeriodId": 12
     }
   ]
 }
