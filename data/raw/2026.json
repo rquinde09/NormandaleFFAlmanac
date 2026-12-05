@@ -4507,10 +4507,10 @@
       2025
     ],
     "requestedMatchupPeriodId": 13,
-    "standingsUpdateDate": 1796371511473,
+    "standingsUpdateDate": 1796460338626,
     "teamsJoined": 14,
     "transactionScoringPeriod": 13,
-    "waiverLastExecutionDate": 1796371510021,
+    "waiverLastExecutionDate": 1796460338463,
     "waiverProcessStatus": {
       "2026-08-28T07:08:41.999+00:00": 3,
       "2026-08-31T07:09:32.025+00:00": 1,
@@ -4561,7 +4561,7 @@
   "teams": [
     {
       "abbrev": "J$",
-      "currentProjectedRank": 10,
+      "currentProjectedRank": 11,
       "divisionId": 0,
       "draftDayProjectedRank": 13,
       "eliminated": false,
@@ -4707,7 +4707,7 @@
     },
     {
       "abbrev": "BBL",
-      "currentProjectedRank": 11,
+      "currentProjectedRank": 10,
       "divisionId": 0,
       "draftDayProjectedRank": 4,
       "eliminated": false,
@@ -4777,14 +4777,14 @@
       },
       "transactionCounter": {
         "acquisitionBudgetSpent": 0,
-        "acquisitions": 52,
-        "drops": 54,
+        "acquisitions": 53,
+        "drops": 55,
         "matchupAcquisitionTotals": {
           "1": 1,
           "10": 4,
           "11": 4,
           "12": 4,
-          "13": 3,
+          "13": 4,
           "2": 3,
           "3": 4,
           "4": 6,
@@ -5208,12 +5208,12 @@
       },
       "transactionCounter": {
         "acquisitionBudgetSpent": 0,
-        "acquisitions": 39,
+        "acquisitions": 40,
         "drops": 41,
         "matchupAcquisitionTotals": {
           "10": 3,
           "11": 2,
-          "13": 2,
+          "13": 3,
           "2": 3,
           "3": 5,
           "4": 5,
@@ -5225,7 +5225,7 @@
         },
         "misc": 0,
         "moveToActive": 112,
-        "moveToIR": 6,
+        "moveToIR": 7,
         "paid": 0.0,
         "teamCharges": 0.0,
         "trades": 2
@@ -5368,7 +5368,7 @@
           "9": 6
         },
         "misc": 0,
-        "moveToActive": 90,
+        "moveToActive": 91,
         "moveToIR": 7,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -6210,14 +6210,14 @@
       },
       "transactionCounter": {
         "acquisitionBudgetSpent": 0,
-        "acquisitions": 45,
-        "drops": 47,
+        "acquisitions": 47,
+        "drops": 49,
         "matchupAcquisitionTotals": {
           "1": 2,
           "10": 4,
           "11": 7,
           "12": 5,
-          "13": 2,
+          "13": 4,
           "2": 2,
           "3": 5,
           "4": 3,
@@ -6228,7 +6228,7 @@
           "9": 3
         },
         "misc": 0,
-        "moveToActive": 119,
+        "moveToActive": 121,
         "moveToIR": 9,
         "paid": 0.0,
         "teamCharges": 0.0,
