@@ -3431,7 +3431,7 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "13": 35.48
+          "13": 99.54
         },
         "teamId": 19,
         "tiebreak": 0.0,
@@ -3448,7 +3448,7 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "13": 11.6
+          "13": 103.18
         },
         "teamId": 12,
         "tiebreak": 0.0,
@@ -3471,7 +3471,7 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "13": 20.1
+          "13": 89.9
         },
         "teamId": 16,
         "tiebreak": 0.0,
@@ -3488,7 +3488,7 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "13": 7.0
+          "13": 100.72
         },
         "teamId": 3,
         "tiebreak": 0.0,
@@ -3511,7 +3511,7 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "13": 43.74
+          "13": 109.56
         },
         "teamId": 17,
         "tiebreak": 0.0,
@@ -3528,7 +3528,7 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "13": 27.2
+          "13": 87.22
         },
         "teamId": 9,
         "tiebreak": 0.0,
@@ -3551,7 +3551,7 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "13": 16.5
+          "13": 77.62
         },
         "teamId": 2,
         "tiebreak": 0.0,
@@ -3568,7 +3568,7 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "13": 19.56
+          "13": 73.76
         },
         "teamId": 1,
         "tiebreak": 0.0,
@@ -3591,7 +3591,7 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "13": 25.84
+          "13": 112.5
         },
         "teamId": 20,
         "tiebreak": 0.0,
@@ -3608,7 +3608,7 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "13": 8.1
+          "13": 49.4
         },
         "teamId": 11,
         "tiebreak": 0.0,
@@ -3631,7 +3631,7 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "13": 33.1
+          "13": 90.2
         },
         "teamId": 18,
         "tiebreak": 0.0,
@@ -3648,7 +3648,7 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "13": 5.32
+          "13": 99.72
         },
         "teamId": 13,
         "tiebreak": 0.0,
@@ -3671,7 +3671,7 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "13": 8.9
+          "13": 151.28
         },
         "teamId": 8,
         "tiebreak": 0.0,
@@ -3688,7 +3688,7 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "13": 19.92
+          "13": 86.16
         },
         "teamId": 15,
         "tiebreak": 0.0,
@@ -4507,10 +4507,10 @@
       2025
     ],
     "requestedMatchupPeriodId": 13,
-    "standingsUpdateDate": 1796544594485,
+    "standingsUpdateDate": 1796633609143,
     "teamsJoined": 14,
     "transactionScoringPeriod": 13,
-    "waiverLastExecutionDate": 1796544594287,
+    "waiverLastExecutionDate": 1796633609054,
     "waiverProcessStatus": {
       "2026-08-28T07:08:41.999+00:00": 3,
       "2026-08-31T07:09:32.025+00:00": 1,
@@ -4561,7 +4561,7 @@
   "teams": [
     {
       "abbrev": "J$",
-      "currentProjectedRank": 11,
+      "currentProjectedRank": 10,
       "divisionId": 0,
       "draftDayProjectedRank": 13,
       "eliminated": false,
@@ -4707,7 +4707,7 @@
     },
     {
       "abbrev": "BBL",
-      "currentProjectedRank": 10,
+      "currentProjectedRank": 11,
       "divisionId": 0,
       "draftDayProjectedRank": 4,
       "eliminated": false,
@@ -4853,7 +4853,7 @@
     },
     {
       "abbrev": "LLA",
-      "currentProjectedRank": 2,
+      "currentProjectedRank": 1,
       "divisionId": 0,
       "draftDayProjectedRank": 9,
       "eliminated": false,
@@ -5850,7 +5850,7 @@
     },
     {
       "abbrev": "CMC",
-      "currentProjectedRank": 1,
+      "currentProjectedRank": 2,
       "divisionId": 0,
       "draftDayProjectedRank": 7,
       "eliminated": false,
@@ -6514,7 +6514,7 @@
           "9": 3
         },
         "misc": 0,
-        "moveToActive": 100,
+        "moveToActive": 101,
         "moveToIR": 5,
         "paid": 0.0,
         "teamCharges": 0.0,
