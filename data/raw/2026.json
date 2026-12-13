@@ -4634,10 +4634,10 @@
       2025
     ],
     "requestedMatchupPeriodId": 14,
-    "standingsUpdateDate": 1796979178526,
+    "standingsUpdateDate": 1797066852793,
     "teamsJoined": 14,
     "transactionScoringPeriod": 14,
-    "waiverLastExecutionDate": 1796979178428,
+    "waiverLastExecutionDate": 1797066852685,
     "waiverProcessStatus": {
       "2026-08-28T07:08:41.999+00:00": 3,
       "2026-08-31T07:09:32.025+00:00": 1,
@@ -5340,13 +5340,13 @@
       },
       "transactionCounter": {
         "acquisitionBudgetSpent": 0,
-        "acquisitions": 44,
-        "drops": 45,
+        "acquisitions": 47,
+        "drops": 48,
         "matchupAcquisitionTotals": {
           "10": 3,
           "11": 2,
           "13": 3,
-          "14": 4,
+          "14": 7,
           "2": 3,
           "3": 5,
           "4": 5,
@@ -5357,7 +5357,7 @@
           "9": 3
         },
         "misc": 0,
-        "moveToActive": 126,
+        "moveToActive": 129,
         "moveToIR": 7,
         "paid": 0.0,
         "teamCharges": 0.0,
