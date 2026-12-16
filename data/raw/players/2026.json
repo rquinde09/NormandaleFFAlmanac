@@ -3,263 +3,263 @@
     {
       "defaultPositionId": 16,
       "fullName": "Texans D/ST",
-      "games": "PPPPPPP-PPPPP",
+      "games": "PPPPPPP-PPPPPP",
       "playerId": -16034,
-      "points": 66.0,
-      "projected": 28.90139121
+      "points": 71.0,
+      "projected": 23.68413254
     },
     {
       "defaultPositionId": 16,
       "fullName": "Ravens D/ST",
-      "games": "PPPPPPPPPPPP-",
+      "games": "PPPPPPPPPPPP-P",
       "playerId": -16033,
-      "points": 53.0,
-      "projected": 25.71864941
+      "points": 65.0,
+      "projected": 20.04400616
     },
     {
       "defaultPositionId": 16,
       "fullName": "Jaguars D/ST",
-      "games": "PPPPPP-PPPPPP",
+      "games": "PPPPPP-PPPPPPP",
       "playerId": -16030,
-      "points": 78.0,
-      "projected": 33.05001542
+      "points": 88.0,
+      "projected": 27.76007304
     },
     {
       "defaultPositionId": 16,
       "fullName": "Panthers D/ST",
-      "games": "PPPP-PPPPPPPP",
+      "games": "PPPP-PPPPPPPPP",
       "playerId": -16029,
-      "points": 48.0,
-      "projected": 22.84380405
+      "points": 51.0,
+      "projected": 17.6437854
     },
     {
       "defaultPositionId": 16,
       "fullName": "Commanders D/ST",
-      "games": "PPPPPP-PPPPPP",
+      "games": "PPPPPP-PPPPPPP",
       "playerId": -16028,
-      "points": 69.0,
-      "projected": 23.80143473
+      "points": 72.0,
+      "projected": 23.02076535
     },
     {
       "defaultPositionId": 16,
       "fullName": "Buccaneers D/ST",
-      "games": "PPPPPPPPP-PPP",
+      "games": "PPPPPPPPP-PPPP",
       "playerId": -16027,
-      "points": 99.0,
-      "projected": 29.78824572
+      "points": 108.0,
+      "projected": 24.00865606
     },
     {
       "defaultPositionId": 16,
       "fullName": "Seahawks D/ST",
-      "games": "PPPPPPPPPP-PP",
+      "games": "PPPPPPPPPP-PPP",
       "playerId": -16026,
-      "points": 105.0,
-      "projected": 38.35277126
+      "points": 122.0,
+      "projected": 32.0858916
     },
     {
       "defaultPositionId": 16,
       "fullName": "49ers D/ST",
-      "games": "PPPPPPP-PPPPP",
+      "games": "PPPPPPP-PPPPPP",
       "playerId": -16025,
-      "points": 104.0,
-      "projected": 36.60692101
+      "points": 115.0,
+      "projected": 33.22362474
     },
     {
       "defaultPositionId": 16,
       "fullName": "Chargers D/ST",
-      "games": "PPPPPP-PPPPPP",
+      "games": "PPPPPP-PPPPPPP",
       "playerId": -16024,
-      "points": 41.0,
-      "projected": 16.7447972
+      "points": 51.0,
+      "projected": 16.15738844
     },
     {
       "defaultPositionId": 16,
       "fullName": "Steelers D/ST",
-      "games": "PPPPPPPP-PPPP",
+      "games": "PPPPPPPP-PPPPP",
       "playerId": -16023,
-      "points": 107.0,
-      "projected": 37.70076981
+      "points": 111.0,
+      "projected": 29.57525517
     },
     {
       "defaultPositionId": 16,
       "fullName": "Cardinals D/ST",
-      "games": "PPPPPPPPPPPPP",
+      "games": "PPPPPPPPPPPPP-",
       "playerId": -16022,
       "points": 39.0,
-      "projected": 20.95441973
+      "projected": 14.39643692
     },
     {
       "defaultPositionId": 16,
       "fullName": "Eagles D/ST",
-      "games": "PPPPPPPPP-PPP",
+      "games": "PPPPPPPPP-PPPP",
       "playerId": -16021,
-      "points": 43.0,
-      "projected": 18.79599909
+      "points": 46.0,
+      "projected": 14.63161584
     },
     {
       "defaultPositionId": 16,
       "fullName": "Jets D/ST",
-      "games": "PPPPPPPPPPPP-",
+      "games": "PPPPPPPPPPPP-P",
       "playerId": -16020,
-      "points": 65.0,
-      "projected": 26.87827502
+      "points": 69.0,
+      "projected": 24.58057435
     },
     {
       "defaultPositionId": 16,
       "fullName": "Giants D/ST",
-      "games": "PPPPPPP-PPPPP",
+      "games": "PPPPPPP-PPPPPP",
       "playerId": -16019,
-      "points": 66.0,
-      "projected": 28.1404174
+      "points": 64.0,
+      "projected": 18.9798597
     },
     {
       "defaultPositionId": 16,
       "fullName": "Saints D/ST",
-      "games": "PPPPPPP-PPPPP",
+      "games": "PPPPPPP-PPPPPP",
       "playerId": -16018,
-      "points": 48.0,
-      "projected": 26.6052478
+      "points": 40.0,
+      "projected": 19.79085036
     },
     {
       "defaultPositionId": 16,
       "fullName": "Patriots D/ST",
-      "games": "PPPPPPPPPP-PP",
+      "games": "PPPPPPPPPP-PPP",
       "playerId": -16017,
-      "points": 56.0,
-      "projected": 19.34903846
+      "points": 67.0,
+      "projected": 19.0997783
     },
     {
       "defaultPositionId": 16,
       "fullName": "Vikings D/ST",
-      "games": "PPPPP-PPPPPPP",
+      "games": "PPPPP-PPPPPPPP",
       "playerId": -16016,
-      "points": 129.0,
-      "projected": 30.07076636
+      "points": 142.0,
+      "projected": 24.08693166
     },
     {
       "defaultPositionId": 16,
       "fullName": "Dolphins D/ST",
-      "games": "PPPPP-PPPPPPP",
+      "games": "PPPPP-PPPPPPPP",
       "playerId": -16015,
-      "points": 43.0,
-      "projected": 20.99993591
+      "points": 45.0,
+      "projected": 18.78519292
     },
     {
       "defaultPositionId": 16,
       "fullName": "Rams D/ST",
-      "games": "PPPPPPPPPP-PP",
+      "games": "PPPPPPPPPP-PPP",
       "playerId": -16014,
       "points": 80.0,
-      "projected": 37.15404269
+      "projected": 30.11291893
     },
     {
       "defaultPositionId": 16,
       "fullName": "Raiders D/ST",
-      "games": "PPPPPPPPPPPP-",
+      "games": "PPPPPPPPPPPP-P",
       "playerId": -16013,
-      "points": 53.0,
-      "projected": 17.38271476
+      "points": 54.0,
+      "projected": 12.17059638
     },
     {
       "defaultPositionId": 16,
       "fullName": "Chiefs D/ST",
-      "games": "PPPP-PPPPPPPP",
+      "games": "PPPP-PPPPPPPPP",
       "playerId": -16012,
-      "points": 86.0,
-      "projected": 37.45756208
+      "points": 90.0,
+      "projected": 31.54394992
     },
     {
       "defaultPositionId": 16,
       "fullName": "Colts D/ST",
-      "games": "PPPPPPPPPPPP-",
+      "games": "PPPPPPPPPPPP-P",
       "playerId": -16011,
-      "points": 37.0,
-      "projected": 18.31789904
+      "points": 53.0,
+      "projected": 16.71680231
     },
     {
       "defaultPositionId": 16,
       "fullName": "Titans D/ST",
-      "games": "PPPPPPPP-PPPP",
+      "games": "PPPPPPPP-PPPPP",
       "playerId": -16010,
-      "points": 26.0,
-      "projected": 12.18198654
+      "points": 25.0,
+      "projected": 10.63349759
     },
     {
       "defaultPositionId": 16,
       "fullName": "Packers D/ST",
-      "games": "PPPPPPPPPP-PP",
+      "games": "PPPPPPPPPP-PPP",
       "playerId": -16009,
       "points": 83.0,
-      "projected": 23.00592258
+      "projected": 18.36115531
     },
     {
       "defaultPositionId": 16,
       "fullName": "Lions D/ST",
-      "games": "PPPPP-PPPPPPP",
+      "games": "PPPPP-PPPPPPPP",
       "playerId": -16008,
-      "points": 67.0,
-      "projected": 29.88218258
+      "points": 71.0,
+      "projected": 25.15769559
     },
     {
       "defaultPositionId": 16,
       "fullName": "Broncos D/ST",
-      "games": "PPPPPPPPP-PPP",
+      "games": "PPPPPPPPP-PPPP",
       "playerId": -16007,
-      "points": 86.0,
-      "projected": 35.63332635
+      "points": 89.0,
+      "projected": 31.18827784
     },
     {
       "defaultPositionId": 16,
       "fullName": "Cowboys D/ST",
-      "games": "PPPPPPPPPPPPP",
+      "games": "PPPPPPPPPPPPP-",
       "playerId": -16006,
       "points": 19.0,
-      "projected": 20.49998672
+      "projected": 13.11569583
     },
     {
       "defaultPositionId": 16,
       "fullName": "Browns D/ST",
-      "games": "PPPPPPPPPP-PP",
+      "games": "PPPPPPPPPP-PPP",
       "playerId": -16005,
-      "points": 77.0,
-      "projected": 33.86151023
+      "points": 85.0,
+      "projected": 27.4268385
     },
     {
       "defaultPositionId": 16,
       "fullName": "Bengals D/ST",
-      "games": "PPPPP-PPPPPPP",
+      "games": "PPPPP-PPPPPPPP",
       "playerId": -16004,
-      "points": 68.0,
-      "projected": 27.68120198
+      "points": 82.0,
+      "projected": 24.16971818
     },
     {
       "defaultPositionId": 16,
       "fullName": "Bears D/ST",
-      "games": "PPPPPPPPP-PPP",
+      "games": "PPPPPPPPP-PPPP",
       "playerId": -16003,
-      "points": 95.0,
-      "projected": 28.9997594
+      "points": 94.0,
+      "projected": 19.80966699
     },
     {
       "defaultPositionId": 16,
       "fullName": "Bills D/ST",
-      "games": "PPPPPP-PPPPPP",
+      "games": "PPPPPP-PPPPPPP",
       "playerId": -16002,
-      "points": 72.0,
-      "projected": 31.76832533
+      "points": 66.0,
+      "projected": 23.43206639
     },
     {
       "defaultPositionId": 16,
       "fullName": "Falcons D/ST",
-      "games": "PPPPPPPPPP-PP",
+      "games": "PPPPPPPPPP-PPP",
       "playerId": -16001,
       "points": 42.0,
-      "projected": 22.22672425
+      "projected": 15.85398922
     },
     {
       "defaultPositionId": 1,
       "fullName": "Aaron Rodgers",
-      "games": "PPPPPPPP-PP--",
+      "games": "PPPPPPPP-PP---",
       "playerId": 8439,
       "points": 148.74,
       "projected": 0.0
@@ -267,103 +267,103 @@
     {
       "defaultPositionId": 1,
       "fullName": "Matthew Stafford",
-      "games": "PPPPPPPPPP-PP",
+      "games": "PPPPPPPPPP-PPP",
       "playerId": 12483,
-      "points": 176.46,
-      "projected": 64.82920527
+      "points": 181.5,
+      "projected": 45.63470795
     },
     {
       "defaultPositionId": 1,
       "fullName": "Kirk Cousins",
-      "games": "PPPPPPPPPPPPP",
+      "games": "PPPPPPPPPPPPPP",
       "playerId": 14880,
-      "points": 226.0,
-      "projected": 77.34085947
+      "points": 230.54,
+      "projected": 56.96424938
     },
     {
       "defaultPositionId": 3,
       "fullName": "Keenan Allen",
-      "games": "PPPMPPPPPPPPP",
+      "games": "PPPMPPPPPPPPPP",
       "playerId": 15818,
-      "points": 125.2,
-      "projected": 43.86399028
+      "points": 131.1,
+      "projected": 29.32944686
     },
     {
       "defaultPositionId": 4,
       "fullName": "Travis Kelce",
-      "games": "PPPP-PPPPPPPP",
+      "games": "PPPP-PPPPPPPPP",
       "playerId": 15847,
-      "points": 147.2,
-      "projected": 56.10712412
+      "points": 170.2,
+      "projected": 47.28454012
     },
     {
       "defaultPositionId": 1,
       "fullName": "Geno Smith",
-      "games": "PPPPPPPPPPPP-",
+      "games": "PPPPPPPPPPPP-P",
       "playerId": 15864,
-      "points": 169.4,
-      "projected": 75.11346477
+      "points": 182.84,
+      "projected": 58.63480617
     },
     {
       "defaultPositionId": 3,
       "fullName": "Mike Evans",
-      "games": "PPPPPPM-MMPPP",
+      "games": "PPPPPPM-MMPPPP",
       "playerId": 16737,
-      "points": 127.2,
-      "projected": 75.18571503
+      "points": 130.0,
+      "projected": 56.19177644
     },
     {
       "defaultPositionId": 3,
       "fullName": "Davante Adams",
-      "games": "PPPPPPMMMM-MM",
+      "games": "PPPPPPMMMM-MMM",
       "playerId": 16800,
       "points": 102.0,
-      "projected": 54.98649124
+      "projected": 24.35873015
     },
     {
       "defaultPositionId": 5,
       "fullName": "Chris Boswell",
-      "games": "PPPPPPPP-PPPP",
+      "games": "PPPPPPPP-PPPPP",
       "playerId": 17372,
-      "points": 112.0,
-      "projected": 47.77610989
+      "points": 123.0,
+      "projected": 39.66558099
     },
     {
       "defaultPositionId": 5,
       "fullName": "Cairo Santos",
-      "games": "PPPPPPPPP-PPP",
+      "games": "PPPPPPPPP-PPPP",
       "playerId": 17427,
-      "points": 104.0,
-      "projected": 46.3163239
+      "points": 118.0,
+      "projected": 38.6962034
     },
     {
       "defaultPositionId": 5,
       "fullName": "Jason Myers",
-      "games": "PPPPPPPPPP-PP",
+      "games": "PPPPPPPPPP-PPP",
       "playerId": 2473037,
-      "points": 96.0,
-      "projected": 42.47642937
+      "points": 104.0,
+      "projected": 33.34717715
     },
     {
       "defaultPositionId": 4,
       "fullName": "Tyler Higbee",
-      "games": "PPPPPPPPPP-PP",
+      "games": "PPPPPPPPPP-PPP",
       "playerId": 2573401,
-      "points": 77.1,
-      "projected": 31.0600495
+      "points": 83.8,
+      "projected": 27.58400834
     },
     {
       "defaultPositionId": 4,
       "fullName": "Darren Waller",
-      "games": "PPPP-PPPPPPPP",
+      "games": "PPPP-PPPPPPPPM",
       "playerId": 2576925,
       "points": 103.0,
-      "projected": 35.1402852
+      "projected": 27.74426093
     },
     {
       "defaultPositionId": 1,
       "fullName": "Marcus Mariota",
-      "games": "MPPPMM-MMMMPP",
+      "games": "MPPPMM-MMMMPPM",
       "playerId": 2576980,
       "points": 53.7,
       "projected": 0.0
@@ -371,111 +371,111 @@
     {
       "defaultPositionId": 1,
       "fullName": "Dak Prescott",
-      "games": "PPPPPPPPPPPPP",
+      "games": "PPPPPPPPPPPPP-",
       "playerId": 2577417,
       "points": 271.12,
-      "projected": 75.58910179
+      "projected": 75.19205579
     },
     {
       "defaultPositionId": 1,
       "fullName": "Jacoby Brissett",
-      "games": "PPPPPPPP-PPP-",
+      "games": "PPPPPPPP-PPP-P",
       "playerId": 2578570,
-      "points": 151.14,
-      "projected": 54.52669582
+      "points": 172.66,
+      "projected": 45.64874394
     },
     {
       "defaultPositionId": 1,
       "fullName": "Jameis Winston",
-      "games": "MPPPPPP-PPPPP",
+      "games": "MPPPPPP-PPPPPP",
       "playerId": 2969939,
-      "points": 92.32,
-      "projected": 9.47273876
+      "points": 90.42,
+      "projected": 7.48681761
     },
     {
       "defaultPositionId": 5,
       "fullName": "Ka'imi Fairbairn",
-      "games": "PPPPPPP-PPPPP",
+      "games": "PPPPPPP-PPPPPP",
       "playerId": 2971573,
-      "points": 125.0,
-      "projected": 51.45366187
+      "points": 140.0,
+      "projected": 43.79830201
     },
     {
       "defaultPositionId": 3,
       "fullName": "Kalif Raymond",
-      "games": "PPPPPPPPP-PPP",
+      "games": "PPPPPPPPP-PPPP",
       "playerId": 2973405,
-      "points": 80.9,
-      "projected": 36.49938093
+      "points": 96.4,
+      "projected": 29.93783374
     },
     {
       "defaultPositionId": 3,
       "fullName": "Stefon Diggs",
-      "games": "PPPPMP-PPPPPP",
+      "games": "PPPPMP-PPPPPPP",
       "playerId": 2976212,
-      "points": 138.7,
-      "projected": 54.35799634
+      "points": 147.5,
+      "projected": 41.12167674
     },
     {
       "defaultPositionId": 3,
       "fullName": "Cooper Kupp",
-      "games": "PPPPPPPPPP-PP",
+      "games": "PPPPPPPPPP-PPP",
       "playerId": 2977187,
-      "points": 84.2,
-      "projected": 24.95849559
+      "points": 91.4,
+      "projected": 22.81615486
     },
     {
       "defaultPositionId": 5,
       "fullName": "Wil Lutz",
-      "games": "PPPPPPPPP-PPP",
+      "games": "PPPPPPPPP-PPPP",
       "playerId": 2985659,
-      "points": 96.0,
-      "projected": 43.82840964
+      "points": 106.0,
+      "projected": 36.27198309
     },
     {
       "defaultPositionId": 3,
       "fullName": "Mack Hollins",
-      "games": "PPPPMMMMPP-PP",
+      "games": "PPPPMMMMPP-PPP",
       "playerId": 2991662,
-      "points": 79.7,
-      "projected": 44.75020507
+      "points": 83.1,
+      "projected": 34.74624339
     },
     {
       "defaultPositionId": 4,
       "fullName": "George Kittle",
-      "games": "PPPPPPP-PPPPP",
+      "games": "PPPPPPP-PPPPPP",
       "playerId": 3040151,
-      "points": 174.4,
-      "projected": 69.53984221
+      "points": 185.4,
+      "projected": 55.05488505
     },
     {
       "defaultPositionId": 2,
       "fullName": "Aaron Jones Sr.",
-      "games": "PPPPP-PPPPPPP",
+      "games": "PPPPP-PPPPPPPP",
       "playerId": 3042519,
-      "points": 137.5,
-      "projected": 52.43465759
+      "points": 147.2,
+      "projected": 42.29028597
     },
     {
       "defaultPositionId": 2,
       "fullName": "Derrick Henry",
-      "games": "PPPPPPPPPPPP-",
+      "games": "PPPPPPPPPPPP-P",
       "playerId": 3043078,
-      "points": 189.98,
-      "projected": 76.7852769
+      "points": 198.58,
+      "projected": 59.78766629
     },
     {
       "defaultPositionId": 3,
       "fullName": "Demarcus Robinson",
-      "games": "PPMMMMM-PPMPP",
+      "games": "PPMMMMM-PPMPPP",
       "playerId": 3043116,
-      "points": 24.6,
-      "projected": 0.0
+      "points": 27.2,
+      "projected": 2.68654885
     },
     {
       "defaultPositionId": 2,
       "fullName": "James Conner",
-      "games": "MMMMMMMMMMMMM",
+      "games": "MMMMMMMMMMMMM-",
       "playerId": 3045147,
       "points": 0,
       "projected": 0.0
@@ -483,7 +483,7 @@
     {
       "defaultPositionId": 3,
       "fullName": "Kendrick Bourne",
-      "games": "PPPPPPPPMMMMM",
+      "games": "PPPPPPPPMMMMM-",
       "playerId": 3045523,
       "points": 52.3,
       "projected": 0.0
@@ -491,47 +491,47 @@
     {
       "defaultPositionId": 4,
       "fullName": "Hunter Henry",
-      "games": "PPPPPPPPPP-PP",
+      "games": "PPPPPPPPPP-PPP",
       "playerId": 3046439,
-      "points": 104.4,
-      "projected": 35.7356924
+      "points": 111.7,
+      "projected": 30.35593355
     },
     {
       "defaultPositionId": 1,
       "fullName": "Jared Goff",
-      "games": "PPPPP-PPPPPPP",
+      "games": "PPPPP-PPPPPPPP",
       "playerId": 3046779,
-      "points": 219.28,
-      "projected": 85.26878431
+      "points": 245.12,
+      "projected": 68.18659971
     },
     {
       "defaultPositionId": 5,
       "fullName": "Daniel Carlson",
-      "games": "PPPPPPP---PPP",
+      "games": "PPPPPPP---PPPP",
       "playerId": 3051909,
-      "points": 67.0,
-      "projected": 37.86948161
+      "points": 80.0,
+      "projected": 32.92849549
     },
     {
       "defaultPositionId": 1,
       "fullName": "Baker Mayfield",
-      "games": "PPPMMMPPP-PPP",
+      "games": "PPPMMMPPP-PPPP",
       "playerId": 3052587,
-      "points": 104.24,
-      "projected": 71.20372858
+      "points": 132.48,
+      "projected": 65.36424216
     },
     {
       "defaultPositionId": 2,
       "fullName": "Alvin Kamara",
-      "games": "MPPPPPP-PPPPP",
+      "games": "MPPPPPP-PPPPPP",
       "playerId": 3054850,
-      "points": 101.1,
-      "projected": 14.21318107
+      "points": 102.6,
+      "projected": 7.67026193
     },
     {
       "defaultPositionId": 5,
       "fullName": "Harrison Butker",
-      "games": "PPPP-PPPPPPPM",
+      "games": "PPPP-PPPPPPPMM",
       "playerId": 3055899,
       "points": 79.0,
       "projected": 0.0
@@ -539,39 +539,39 @@
     {
       "defaultPositionId": 2,
       "fullName": "Austin Ekeler",
-      "games": "---PPP-PPPPPP",
+      "games": "---PPP-PPPPPPP",
       "playerId": 3068267,
-      "points": 47.8,
-      "projected": 39.42058037
+      "points": 57.6,
+      "projected": 28.66257634
     },
     {
       "defaultPositionId": 4,
       "fullName": "Mike Gesicki",
-      "games": "PPPPP-PPPPPPP",
+      "games": "PPPPP-PPPPPPPP",
       "playerId": 3116164,
-      "points": 99.1,
-      "projected": 34.71066092
+      "points": 105.0,
+      "projected": 26.4561506
     },
     {
       "defaultPositionId": 3,
       "fullName": "Chris Godwin Jr.",
-      "games": "PPPPPPPPP-PPP",
+      "games": "PPPPPPPPP-PPPM",
       "playerId": 3116165,
       "points": 76.5,
-      "projected": 38.03084741
+      "projected": 33.89750568
     },
     {
       "defaultPositionId": 4,
       "fullName": "Mark Andrews",
-      "games": "PPPPPPPPPPPP-",
+      "games": "PPPPPPPPPPPP-P",
       "playerId": 3116365,
-      "points": 82.3,
-      "projected": 27.04714393
+      "points": 84.2,
+      "projected": 18.42288967
     },
     {
       "defaultPositionId": 2,
       "fullName": "Joe Mixon",
-      "games": "-------------",
+      "games": "--------------",
       "playerId": 3116385,
       "points": 0,
       "projected": null
@@ -579,15 +579,15 @@
     {
       "defaultPositionId": 2,
       "fullName": "Samaje Perine",
-      "games": "PPPPP-PPPPPPP",
+      "games": "PPPPP-PPPPPPPP",
       "playerId": 3116389,
-      "points": 84.6,
-      "projected": 45.31535935
+      "points": 87.7,
+      "projected": 33.58644601
     },
     {
       "defaultPositionId": 3,
       "fullName": "Tyreek Hill",
-      "games": "-------------",
+      "games": "--------------",
       "playerId": 3116406,
       "points": 0,
       "projected": null
@@ -595,31 +595,31 @@
     {
       "defaultPositionId": 2,
       "fullName": "Christian McCaffrey",
-      "games": "PPPPPPP-PPPPP",
+      "games": "PPPPPPP-PPPPPP",
       "playerId": 3117251,
-      "points": 271.1,
-      "projected": 102.87470076
+      "points": 284.7,
+      "projected": 84.637202
     },
     {
       "defaultPositionId": 4,
       "fullName": "Dalton Schultz",
-      "games": "PPPPPPP-PPPPP",
+      "games": "PPPPPPP-PPPPPP",
       "playerId": 3117256,
-      "points": 94.7,
-      "projected": 26.59531373
+      "points": 100.8,
+      "projected": 25.9283639
     },
     {
       "defaultPositionId": 4,
       "fullName": "Dallas Goedert",
-      "games": "PPMMPPPPP-PPM",
+      "games": "PPMMPPPPP-PPMM",
       "playerId": 3121023,
       "points": 80.7,
-      "projected": 37.03498976
+      "projected": 29.345374
     },
     {
       "defaultPositionId": 3,
       "fullName": "Terry McLaurin",
-      "games": "PPPMPP-MMMMMM",
+      "games": "PPPMPP-MMMMMMM",
       "playerId": 3121422,
       "points": 46.0,
       "projected": 0.0
@@ -627,47 +627,47 @@
     {
       "defaultPositionId": 5,
       "fullName": "Jason Sanders",
-      "games": "PPPPPPPPPPPP-",
+      "games": "PPPPPPPPPPPP-P",
       "playerId": 3124679,
-      "points": 122.0,
-      "projected": 54.33421094
+      "points": 140.0,
+      "projected": 50.79465469
     },
     {
       "defaultPositionId": 3,
       "fullName": "Deebo Samuel Sr.",
-      "games": "PPPPPMM-MPPPM",
+      "games": "PPPPPMM-MPPPMP",
       "playerId": 3126486,
-      "points": 110.9,
-      "projected": 65.09188046
+      "points": 125.1,
+      "projected": 56.18575545
     },
     {
       "defaultPositionId": 3,
       "fullName": "Courtland Sutton",
-      "games": "PPPPPPPPP-PPP",
+      "games": "PPPPPPPPP-PPPP",
       "playerId": 3128429,
-      "points": 65.0,
-      "projected": 33.01913
+      "points": 70.5,
+      "projected": 30.64719224
     },
     {
       "defaultPositionId": 1,
       "fullName": "Patrick Mahomes",
-      "games": "PPPP-PPPPPPPP",
+      "games": "PPPP-PPPPPPPPP",
       "playerId": 3139477,
-      "points": 222.72,
-      "projected": 94.79474993
+      "points": 236.64,
+      "projected": 73.93163625
     },
     {
       "defaultPositionId": 5,
       "fullName": "Chase McLaughlin",
-      "games": "PPPPPPPPP-PPP",
+      "games": "PPPPPPPPP-PPPP",
       "playerId": 3150744,
-      "points": 112.0,
-      "projected": 41.79191139
+      "points": 115.0,
+      "projected": 31.49672207
     },
     {
       "defaultPositionId": 3,
       "fullName": "Christian Kirk",
-      "games": "MMMMMMP-MMMMM",
+      "games": "MMMMMMP-MMMMMM",
       "playerId": 3895856,
       "points": 0,
       "projected": 0.0
@@ -675,39 +675,39 @@
     {
       "defaultPositionId": 1,
       "fullName": "Sam Darnold",
-      "games": "PMPPPPPPMM-PP",
+      "games": "PMPPPPPPMM-PPP",
       "playerId": 3912547,
-      "points": 113.64,
-      "projected": 60.51756882
+      "points": 143.0,
+      "projected": 54.7773061
     },
     {
       "defaultPositionId": 3,
       "fullName": "DJ Moore",
-      "games": "PPPPMM-PPPPPP",
+      "games": "PPPPMM-PPPPPPP",
       "playerId": 3915416,
-      "points": 113.0,
-      "projected": 61.62831541
+      "points": 133.0,
+      "projected": 52.58518983
     },
     {
       "defaultPositionId": 1,
       "fullName": "Joe Burrow",
-      "games": "PPPPP-PPPPPPP",
+      "games": "PPPPP-PPPPPPPP",
       "playerId": 3915511,
-      "points": 281.58,
-      "projected": 106.28519596
+      "points": 296.26,
+      "projected": 82.52568611
     },
     {
       "defaultPositionId": 2,
       "fullName": "Tony Pollard",
-      "games": "PPPPPPPP-PPPP",
+      "games": "PPPPPPPP-PPPPP",
       "playerId": 3916148,
-      "points": 177.3,
-      "projected": 91.15321001
+      "points": 202.1,
+      "projected": 75.13804762
     },
     {
       "defaultPositionId": 1,
       "fullName": "Lamar Jackson",
-      "games": "PPPPMMMPMMMM-",
+      "games": "PPPPMMMPMMMM-M",
       "playerId": 3916387,
       "points": 79.08,
       "projected": 0.0
@@ -715,23 +715,23 @@
     {
       "defaultPositionId": 3,
       "fullName": "Jakobi Meyers",
-      "games": "PPPPPP-PPPPPP",
+      "games": "PPPPPP-PPPPPPP",
       "playerId": 3916433,
-      "points": 123.8,
-      "projected": 52.33226756
+      "points": 147.6,
+      "projected": 43.1560484
     },
     {
       "defaultPositionId": 5,
       "fullName": "Tyler Bass",
-      "games": "PPPPPP-PPPPPP",
+      "games": "PPPPPP-PPPPPPP",
       "playerId": 3917232,
-      "points": 133.0,
-      "projected": 51.15217973
+      "points": 137.0,
+      "projected": 37.88026043
     },
     {
       "defaultPositionId": 1,
       "fullName": "Kyler Murray",
-      "games": "PMPPP-PPMMMMM",
+      "games": "PMPPP-PPMMMMMM",
       "playerId": 3917315,
       "points": 73.58,
       "projected": 0.0
@@ -739,7 +739,7 @@
     {
       "defaultPositionId": 1,
       "fullName": "Daniel Jones",
-      "games": "PPPPPPPPPPP-M",
+      "games": "PPPPPPPPPPP-MM",
       "playerId": 3917792,
       "points": 90.76,
       "projected": 0.0
@@ -747,15 +747,15 @@
     {
       "defaultPositionId": 1,
       "fullName": "Josh Allen",
-      "games": "PPPPPP-PPPPPP",
+      "games": "PPPPPP-PPPPPPP",
       "playerId": 3918298,
-      "points": 260.4,
-      "projected": 98.71946479
+      "points": 295.54,
+      "projected": 87.10399452
     },
     {
       "defaultPositionId": 1,
       "fullName": "Drew Lock",
-      "games": "PPPMPMMMPP-MM",
+      "games": "PPPMPMMMPP-MMM",
       "playerId": 3924327,
       "points": 62.38,
       "projected": 0.0
@@ -763,87 +763,87 @@
     {
       "defaultPositionId": 3,
       "fullName": "Calvin Ridley",
-      "games": "PPPPPPMP-PPPP",
+      "games": "PPPPPPMP-PPPPP",
       "playerId": 3925357,
       "points": 34.8,
-      "projected": 32.01132699
+      "projected": 15.00001826
     },
     {
       "defaultPositionId": 2,
       "fullName": "Saquon Barkley",
-      "games": "PPPPMMPPP-PPP",
+      "games": "PPPPMMPPP-PPPP",
       "playerId": 3929630,
-      "points": 96.7,
-      "projected": 53.8620419
+      "points": 102.8,
+      "projected": 40.22581793
     },
     {
       "defaultPositionId": 4,
       "fullName": "Juwan Johnson",
-      "games": "PPPPPPP-PPPMP",
+      "games": "PPPPPPP-PPPMPP",
       "playerId": 3929645,
-      "points": 85.0,
-      "projected": 22.4314536
+      "points": 98.0,
+      "projected": 28.14696502
     },
     {
       "defaultPositionId": 5,
       "fullName": "Brandon Aubrey",
-      "games": "PPPPPPPPPPPPP",
+      "games": "PPPPPPPPPPPPP-",
       "playerId": 3953687,
       "points": 115.0,
-      "projected": 38.87394522
+      "projected": 38.78713331
     },
     {
       "defaultPositionId": 3,
       "fullName": "Rashid Shaheed",
-      "games": "PPPPPPPMMP-PP",
+      "games": "PPPPPPPMMP-PPP",
       "playerId": 4032473,
-      "points": 48.2,
-      "projected": 30.94033579
+      "points": 51.9,
+      "projected": 24.37535172
     },
     {
       "defaultPositionId": 5,
       "fullName": "Eddy Pineiro",
-      "games": "PPPPPPP-PPPPP",
+      "games": "PPPPPPP-PPPPPP",
       "playerId": 4034949,
-      "points": 78.0,
-      "projected": 37.09512017
+      "points": 89.0,
+      "projected": 32.5540277
     },
     {
       "defaultPositionId": 2,
       "fullName": "David Montgomery",
-      "games": "PPPPPMM-MMPPP",
+      "games": "PPPPPMM-MMPPPM",
       "playerId": 4035538,
       "points": 75.7,
-      "projected": 54.27184413
+      "projected": 0.0
     },
     {
       "defaultPositionId": 3,
       "fullName": "Michael Pittman Jr.",
-      "games": "PMPPMMMM-MMPP",
+      "games": "PMPPMMMM-MMPPP",
       "playerId": 4035687,
-      "points": 22.5,
-      "projected": 25.22573874
+      "points": 24.2,
+      "projected": 15.96820842
     },
     {
       "defaultPositionId": 4,
       "fullName": "T.J. Hockenson",
-      "games": "PPPPP-PPPMPPP",
+      "games": "PPPPP-PPPMPPPP",
       "playerId": 4036133,
-      "points": 126.4,
-      "projected": 57.33458586
+      "points": 136.2,
+      "projected": 46.15372333
     },
     {
       "defaultPositionId": 1,
       "fullName": "Jordan Love",
-      "games": "PPPPPPPPPP-PP",
+      "games": "PPPPPPPPPP-PPP",
       "playerId": 4036378,
-      "points": 228.2,
-      "projected": 83.58111867
+      "points": 257.48,
+      "projected": 73.71453334
     },
     {
       "defaultPositionId": 2,
       "fullName": "Travis Homer",
-      "games": "-PPPPPPP-PPPP",
+      "games": "-PPPPPPP-PPPPP",
       "playerId": 4037457,
       "points": 1.5,
       "projected": 0.0
@@ -851,31 +851,31 @@
     {
       "defaultPositionId": 2,
       "fullName": "Justice Hill",
-      "games": "PPPPPPPPPPPP-",
+      "games": "PPPPPPPPPPPP-P",
       "playerId": 4038441,
-      "points": 102.0,
-      "projected": 49.34843481
+      "points": 114.9,
+      "projected": 34.24049451
     },
     {
       "defaultPositionId": 2,
       "fullName": "Rico Dowdle",
-      "games": "PPMMMPPP-PPPP",
+      "games": "PPMMMPPP-PPPPP",
       "playerId": 4038815,
-      "points": 64.1,
-      "projected": 40.78044992
+      "points": 68.6,
+      "projected": 32.51404964
     },
     {
       "defaultPositionId": 1,
       "fullName": "Justin Herbert",
-      "games": "PPPPPP-PPPPMP",
+      "games": "PPPPPP-PPPPMPP",
       "playerId": 4038941,
-      "points": 124.3,
-      "projected": 59.59841616
+      "points": 156.88,
+      "projected": 55.90762552
     },
     {
       "defaultPositionId": 1,
       "fullName": "Jalen Hurts",
-      "games": "PPPPPMMMM-MMM",
+      "games": "PPPPPMMMM-MMMM",
       "playerId": 4040715,
       "points": 80.02,
       "projected": 0.0
@@ -883,23 +883,23 @@
     {
       "defaultPositionId": 2,
       "fullName": "Devin Singletary",
-      "games": "PPMMMPP-PPPPP",
+      "games": "PPMMMPP-PPPPPP",
       "playerId": 4040761,
-      "points": 55.8,
-      "projected": 14.59336636
+      "points": 57.1,
+      "projected": 0.0
     },
     {
       "defaultPositionId": 2,
       "fullName": "Josh Jacobs",
-      "games": "MMMMMMPPPM-MP",
+      "games": "MMMMMMPPPM-MPP",
       "playerId": 4047365,
-      "points": 54.5,
-      "projected": 80.22454569
+      "points": 72.6,
+      "projected": 66.94239138
     },
     {
       "defaultPositionId": 3,
       "fullName": "A.J. Brown",
-      "games": "PMMMMPPMMP-MM",
+      "games": "PMMMMPPMMP-MMM",
       "playerId": 4047646,
       "points": 23.8,
       "projected": 0.0
@@ -907,55 +907,55 @@
     {
       "defaultPositionId": 3,
       "fullName": "DK Metcalf",
-      "games": "PPPPPPPP-PPPP",
+      "games": "PPPPPPPP-PPPPP",
       "playerId": 4047650,
-      "points": 117.0,
-      "projected": 55.9151303
+      "points": 129.1,
+      "projected": 46.94159522
     },
     {
       "defaultPositionId": 3,
       "fullName": "Tee Higgins",
-      "games": "PPPPP-PPPPPMM",
+      "games": "PPPPP-PPPPPMMP",
       "playerId": 4239993,
-      "points": 183.7,
-      "projected": 70.74078771
+      "points": 191.3,
+      "projected": 57.45466276
     },
     {
       "defaultPositionId": 2,
       "fullName": "Travis Etienne Jr.",
-      "games": "PPPMMMM-MPPPP",
+      "games": "PPPMMMM-MPPPPP",
       "playerId": 4239996,
-      "points": 70.2,
-      "projected": 59.13197611
+      "points": 85.1,
+      "projected": 55.97812853
     },
     {
       "defaultPositionId": 2,
       "fullName": "DeeJay Dallas",
-      "games": "PPPPP-PPPPPPP",
+      "games": "PPPPP-PPPPPPPP",
       "playerId": 4240631,
-      "points": 13.9,
-      "projected": 4.8283445
+      "points": 16.1,
+      "projected": 3.81719486
     },
     {
       "defaultPositionId": 3,
       "fullName": "CeeDee Lamb",
-      "games": "PPPPPPPPPPPPP",
+      "games": "PPPPPPPPPPPPP-",
       "playerId": 4241389,
       "points": 293.5,
-      "projected": 85.69393182
+      "projected": 85.14948683
     },
     {
       "defaultPositionId": 2,
       "fullName": "Chuba Hubbard",
-      "games": "PPPP-PPPPPPPP",
+      "games": "PPPP-PPPPPPPPP",
       "playerId": 4241416,
-      "points": 264.0,
-      "projected": 104.48145684
+      "points": 303.5,
+      "projected": 82.25055747
     },
     {
       "defaultPositionId": 2,
       "fullName": "Najee Harris",
-      "games": "MPPPPP-------",
+      "games": "MPPPPP--------",
       "playerId": 4241457,
       "points": 11.4,
       "projected": 0.0
@@ -963,15 +963,15 @@
     {
       "defaultPositionId": 3,
       "fullName": "Jerry Jeudy",
-      "games": "PPPPPPPPPP-PP",
+      "games": "PPPPPPPPPP-PPP",
       "playerId": 4241463,
-      "points": 75.4,
-      "projected": 26.94969048
+      "points": 78.9,
+      "projected": 21.64263954
     },
     {
       "defaultPositionId": 2,
       "fullName": "Brian Robinson Jr.",
-      "games": "PPPPPP-MMM-MM",
+      "games": "PPPPPP-MMM-MMM",
       "playerId": 4241474,
       "points": 53.1,
       "projected": 0.0
@@ -979,15 +979,15 @@
     {
       "defaultPositionId": 3,
       "fullName": "DeVonta Smith",
-      "games": "PPPMMPMMM-PPP",
+      "games": "PPPMMPMMM-PPPP",
       "playerId": 4241478,
       "points": 137.1,
-      "projected": 86.1516283
+      "projected": 59.85891909
     },
     {
       "defaultPositionId": 2,
       "fullName": "Elijah Mitchell",
-      "games": "------PPP-MM-",
+      "games": "------PPP-MM--",
       "playerId": 4241555,
       "points": 19.7,
       "projected": 0.0
@@ -995,87 +995,87 @@
     {
       "defaultPositionId": 2,
       "fullName": "J.K. Dobbins",
-      "games": "PPPPPPPPP-PM-",
+      "games": "PPPPPPPPP-PM-P",
       "playerId": 4241985,
-      "points": 62.5,
-      "projected": 0.0
+      "points": 73.2,
+      "projected": 20.97379642
     },
     {
       "defaultPositionId": 2,
       "fullName": "Jonathan Taylor",
-      "games": "PPPPPPPPPPPP-",
+      "games": "PPPPPPPPPPPP-P",
       "playerId": 4242335,
-      "points": 205.5,
-      "projected": 81.56520138
+      "points": 229.0,
+      "projected": 66.84567759
     },
     {
       "defaultPositionId": 4,
       "fullName": "Jake Ferguson",
-      "games": "PPPPPPPPPMMMM",
+      "games": "PPPPPPPPPMMMM-",
       "playerId": 4242355,
       "points": 54.6,
-      "projected": 19.34220092
+      "projected": 19.25542436
     },
     {
       "defaultPositionId": 4,
       "fullName": "Colby Parkinson",
-      "games": "PPPMPPPMPP-PP",
+      "games": "PPPMPPPMPP-PPP",
       "playerId": 4242557,
-      "points": 47.5,
-      "projected": 33.30888016
+      "points": 55.8,
+      "projected": 27.22413758
     },
     {
       "defaultPositionId": 3,
       "fullName": "Christian Watson",
-      "games": "PPPPPPPPPP-PP",
+      "games": "PPPPPPPPPP-PPP",
       "playerId": 4248528,
-      "points": 220.4,
-      "projected": 74.30517865
+      "points": 237.2,
+      "projected": 64.07526821
     },
     {
       "defaultPositionId": 5,
       "fullName": "Matt Gay",
-      "games": "PPPPPPPPPPPP-",
+      "games": "PPPPPPPPPPPP-P",
       "playerId": 4249087,
-      "points": 115.0,
-      "projected": 42.61448152
+      "points": 128.0,
+      "projected": 38.92810309
     },
     {
       "defaultPositionId": 3,
       "fullName": "Nico Collins",
-      "games": "PMMPPPP-PPPPP",
+      "games": "PMMPPPP-PPPPPP",
       "playerId": 4258173,
-      "points": 151.5,
-      "projected": 70.59307828
+      "points": 166.8,
+      "projected": 53.33352479
     },
     {
       "defaultPositionId": 5,
       "fullName": "Andre Szmyt",
-      "games": "PPPPPPPPPP-PP",
+      "games": "PPPPPPPPPP-PPP",
       "playerId": 4258620,
-      "points": 106.0,
-      "projected": 46.40238691
+      "points": 117.0,
+      "projected": 37.35126622
     },
     {
       "defaultPositionId": 2,
       "fullName": "D'Andre Swift",
-      "games": "PPPPPPPPP-PPP",
+      "games": "PPPPPPPPP-PPPM",
       "playerId": 4259545,
       "points": 198.4,
-      "projected": 72.18421153
+      "projected": 57.59193723
     },
     {
       "defaultPositionId": 3,
       "fullName": "Justin Jefferson",
-      "games": "PPPMP-PPPPPPP",
+      "games": "PPPMP-PPPPPPPP",
       "playerId": 4262921,
-      "points": 181.6,
-      "projected": 98.35390795
+      "points": 196.9,
+      "projected": 80.05358757
     },
     {
       "defaultPositionId": 3,
       "fullName": "Alec Pierce",
-      "games": "PPMMMMMMMMMM-",
+      "games": "PPMMMMMMMMMM-M",
       "playerId": 4360078,
       "points": 12.2,
       "projected": 0.0
@@ -1083,15 +1083,15 @@
     {
       "defaultPositionId": 5,
       "fullName": "Evan McPherson",
-      "games": "PPPPP-PPPPPPP",
+      "games": "PPPPP-PPPPPPPP",
       "playerId": 4360234,
-      "points": 107.0,
-      "projected": 39.31254497
+      "points": 123.0,
+      "projected": 34.39037911
     },
     {
       "defaultPositionId": 2,
       "fullName": "Dameon Pierce",
-      "games": "----PPPMM-MMM",
+      "games": "----PPPMM-MMMM",
       "playerId": 4360238,
       "points": 30.0,
       "projected": 0.0
@@ -1099,63 +1099,71 @@
     {
       "defaultPositionId": 4,
       "fullName": "Kyle Pitts Sr.",
-      "games": "PPPPPPPPPP-PP",
+      "games": "PPPPPPPPPP-PPP",
       "playerId": 4360248,
-      "points": 90.3,
-      "projected": 38.34313328
+      "points": 97.1,
+      "projected": 32.9401417
     },
     {
       "defaultPositionId": 1,
       "fullName": "Trevor Lawrence",
-      "games": "PPPPPP-PPPPPP",
+      "games": "PPPPPP-PPPPPPP",
       "playerId": 4360310,
-      "points": 213.68,
-      "projected": 91.27449232
+      "points": 220.88,
+      "projected": 71.86748446
     },
     {
       "defaultPositionId": 3,
       "fullName": "Brandon Aiyuk",
-      "games": "MMMMMMM-MMM--",
+      "games": "MMMMMMM-MMM---",
       "playerId": 4360438,
       "points": 0,
-      "projected": null
+      "projected": 24.61701161
     },
     {
       "defaultPositionId": 2,
       "fullName": "Jordan Mason",
-      "games": "PMMMM-PPPPPPP",
+      "games": "PMMMM-PPPPPPPP",
       "playerId": 4360569,
-      "points": 62.5,
-      "projected": 49.56183276
+      "points": 73.5,
+      "projected": 37.0275569
     },
     {
       "defaultPositionId": 4,
       "fullName": "Chig Okonkwo",
-      "games": "PMMPPP-PPPPPP",
+      "games": "PMMPPP-PPPPPPP",
       "playerId": 4360635,
-      "points": 71.9,
-      "projected": 43.24822448
+      "points": 76.1,
+      "projected": 35.37136176
     },
     {
       "defaultPositionId": 1,
       "fullName": "Tyler Shough",
-      "games": "PPPPPPP-PPPPM",
+      "games": "PPPPPPP-PPPPMM",
       "playerId": 4360689,
       "points": 183.12,
-      "projected": 0.0
+      "projected": 32.45650657
+    },
+    {
+      "defaultPositionId": 1,
+      "fullName": "Joe Milton III",
+      "games": "-----MMMP-PPPP",
+      "playerId": 4360698,
+      "points": 62.0,
+      "projected": 51.85562135
     },
     {
       "defaultPositionId": 3,
       "fullName": "Simi Fehoko",
-      "games": "PPPPPPPPPPPPP",
+      "games": "PPPPPPPPPPPPP-",
       "playerId": 4360739,
       "points": 24.2,
-      "projected": 23.82195734
+      "projected": 24.99133685
     },
     {
       "defaultPositionId": 3,
       "fullName": "Michael Wilson",
-      "games": "PPPPPPPPPMMMM",
+      "games": "PPPPPPPPPMMMM-",
       "playerId": 4360761,
       "points": 120.68,
       "projected": 0.0
@@ -1163,95 +1171,95 @@
     {
       "defaultPositionId": 3,
       "fullName": "Rashod Bateman",
-      "games": "PPPPPPPPPPPP-",
+      "games": "PPPPPPPPPPPP-M",
       "playerId": 4360939,
       "points": 77.3,
-      "projected": 24.30940072
+      "projected": 19.75884799
     },
     {
       "defaultPositionId": 4,
       "fullName": "Isaiah Likely",
-      "games": "PPPPPPP-PPPPP",
+      "games": "PPPPPPP-PPPPPP",
       "playerId": 4361050,
-      "points": 183.7,
-      "projected": 61.84454024
+      "points": 203.3,
+      "projected": 54.70655074
     },
     {
       "defaultPositionId": 4,
       "fullName": "Trey McBride",
-      "games": "PPPPPPPPPPPPP",
+      "games": "PPPPPPPPPPPPP-",
       "playerId": 4361307,
       "points": 218.4,
-      "projected": 56.95566082
+      "projected": 59.5058469
     },
     {
       "defaultPositionId": 3,
       "fullName": "Chris Olave",
-      "games": "PPPPPPP-PPPPP",
+      "games": "PPPPPPP-PPPPPP",
       "playerId": 4361370,
-      "points": 188.4,
-      "projected": 67.98576197
+      "points": 216.0,
+      "projected": 62.4166593
     },
     {
       "defaultPositionId": 4,
       "fullName": "Pat Freiermuth",
-      "games": "PPPPPPPP-PPPP",
+      "games": "PPPPPPPP-PPPPP",
       "playerId": 4361411,
-      "points": 113.4,
-      "projected": 36.92229166
+      "points": 122.6,
+      "projected": 31.29811837
     },
     {
       "defaultPositionId": 3,
       "fullName": "Romeo Doubs",
-      "games": "PPPPPPMMMM-MP",
+      "games": "PPPPPPMMMM-MPP",
       "playerId": 4361432,
-      "points": 62.0,
-      "projected": 46.80815164
+      "points": 71.4,
+      "projected": 41.64558196
     },
     {
       "defaultPositionId": 2,
       "fullName": "Isiah Pacheco",
-      "games": "MMMMM-MMMMMMM",
+      "games": "MMMMM-MMMMMMMP",
       "playerId": 4361529,
-      "points": 0,
-      "projected": 13.49376102
+      "points": 8.7,
+      "projected": 8.22888846
     },
     {
       "defaultPositionId": 2,
       "fullName": "Javonte Williams",
-      "games": "PPPPPPPPPPPPP",
+      "games": "PPPPPPPPPPPPP-",
       "playerId": 4361579,
       "points": 232.3,
-      "projected": 68.46294736
+      "projected": 68.7353356
     },
     {
       "defaultPositionId": 1,
       "fullName": "Brock Purdy",
-      "games": "PPPPPPP-PPPMP",
+      "games": "PPPPPPP-PPPMPP",
       "playerId": 4361741,
-      "points": 254.48,
-      "projected": 112.37983342
+      "points": 273.96,
+      "projected": 89.99326546
     },
     {
       "defaultPositionId": 5,
       "fullName": "Cameron Dicker",
-      "games": "PPPPPP-PPPPPP",
+      "games": "PPPPPP-PPPPPPP",
       "playerId": 4362081,
-      "points": 98.0,
-      "projected": 46.86171053
+      "points": 103.0,
+      "projected": 33.46691752
     },
     {
       "defaultPositionId": 2,
       "fullName": "Chase Brown",
-      "games": "PPPPP-PPPPPPP",
+      "games": "PPPPP-PPPPPPPP",
       "playerId": 4362238,
-      "points": 152.6,
-      "projected": 68.22584516
+      "points": 173.6,
+      "projected": 59.39222943
     },
     {
       "defaultPositionId": 3,
       "fullName": "Jayden Reed",
-      "games": "PPMMMMMMMM-MM",
+      "games": "PPMMMMMMMM-MMM",
       "playerId": 4362249,
       "points": 6.4,
       "projected": 0.0
@@ -1259,55 +1267,55 @@
     {
       "defaultPositionId": 2,
       "fullName": "Chris Rodriguez Jr.",
-      "games": "PPPPPP-PPPPPP",
+      "games": "PPPPPP-PPPPPPM",
       "playerId": 4362619,
       "points": 85.0,
-      "projected": 25.56894191
+      "projected": 0.0
     },
     {
       "defaultPositionId": 3,
       "fullName": "Ja'Marr Chase",
-      "games": "PPPPP-PPPPPPP",
+      "games": "PPPPP-PPPPPPPP",
       "playerId": 4362628,
-      "points": 233.6,
-      "projected": 107.89318349
+      "points": 248.6,
+      "projected": 82.41964632
     },
     {
       "defaultPositionId": 5,
       "fullName": "Chad Ryland",
-      "games": "PPPPPPPPPPPPP",
+      "games": "PPPPPPPPPPPPP-",
       "playerId": 4363538,
       "points": 114.0,
-      "projected": 32.41765803
+      "projected": 32.73953911
     },
     {
       "defaultPositionId": 3,
       "fullName": "Tank Dell",
-      "games": "MMMMMMP-PPPPP",
+      "games": "MMMMMMP-PPPPPP",
       "playerId": 4366031,
-      "points": 53.7,
-      "projected": 40.54540205
+      "points": 59.7,
+      "projected": 27.56818855
     },
     {
       "defaultPositionId": 4,
       "fullName": "Greg Dulcich",
-      "games": "PPPPP-PPPPPPP",
+      "games": "PPPPP-PPPPPPPP",
       "playerId": 4367209,
-      "points": 78.0,
-      "projected": 36.81363436
+      "points": 85.4,
+      "projected": 27.69864762
     },
     {
       "defaultPositionId": 3,
       "fullName": "Andrei Iosivas",
-      "games": "PPMMM-MMMMMPP",
+      "games": "PPMMM-MMMMMPPP",
       "playerId": 4368003,
       "points": 19.5,
-      "projected": 28.33455147
+      "projected": 11.82638383
     },
     {
       "defaultPositionId": 2,
       "fullName": "Kenny Gainwell",
-      "games": "PPPPPPPPP-PPM",
+      "games": "PPPPPPPPP-PPMM",
       "playerId": 4371733,
       "points": 79.8,
       "projected": 0.0
@@ -1315,127 +1323,127 @@
     {
       "defaultPositionId": 3,
       "fullName": "Jaylen Waddle",
-      "games": "PPPPPPPPP-PPP",
+      "games": "PPPPPPPPP-PPPP",
       "playerId": 4372016,
-      "points": 112.0,
-      "projected": 47.9198575
+      "points": 121.7,
+      "projected": 34.78842854
     },
     {
       "defaultPositionId": 2,
       "fullName": "Tyler Allgeier",
-      "games": "PPPPPPPPPPPPP",
+      "games": "PPPPPPPPPPPPP-",
       "playerId": 4373626,
       "points": 132.8,
-      "projected": 30.93954057
+      "projected": 33.11984324
     },
     {
       "defaultPositionId": 3,
       "fullName": "Khalil Shakir",
-      "games": "PPPPPP-PPPPPP",
+      "games": "PPPPPP-PPPPPPP",
       "playerId": 4373678,
-      "points": 125.3,
-      "projected": 52.25633868
+      "points": 146.6,
+      "projected": 46.60036785
     },
     {
       "defaultPositionId": 3,
       "fullName": "Amon-Ra St. Brown",
-      "games": "PPPPP-PPPPPPP",
+      "games": "PPPPP-PPPPPPPP",
       "playerId": 4374302,
-      "points": 231.8,
-      "projected": 91.93942994
+      "points": 257.0,
+      "projected": 73.92565551
     },
     {
       "defaultPositionId": 2,
       "fullName": "James Cook III",
-      "games": "PPPPPP-PPPPPP",
+      "games": "PPPPPP-PPPPPPP",
       "playerId": 4379399,
-      "points": 221.1,
-      "projected": 87.699449
+      "points": 247.8,
+      "projected": 70.66143863
     },
     {
       "defaultPositionId": 3,
       "fullName": "Jalen Nailor",
-      "games": "PPPPMPPPPPPP-",
+      "games": "PPPPMPPPPPPP-P",
       "playerId": 4382466,
-      "points": 35.7,
-      "projected": 25.68606449
+      "points": 37.4,
+      "projected": 18.83507303
     },
     {
       "defaultPositionId": 3,
       "fullName": "Dohnte Meyers",
-      "games": "PPPPP-PPPPPPP",
+      "games": "PPPPP-PPPPPPPP",
       "playerId": 4384852,
-      "points": 58.7,
-      "projected": 10.00265792
+      "points": 60.3,
+      "projected": 10.70298853
     },
     {
       "defaultPositionId": 4,
       "fullName": "Dalton Kincaid",
-      "games": "PPPPPP-PPPMPP",
+      "games": "PPPPPP-PPPMPPP",
       "playerId": 4385690,
-      "points": 110.1,
-      "projected": 38.49488029
+      "points": 117.9,
+      "projected": 31.48192276
     },
     {
       "defaultPositionId": 1,
       "fullName": "Bo Nix",
-      "games": "PPPPPPPPP-PPP",
+      "games": "PPPPPPPPP-PPPP",
       "playerId": 4426338,
-      "points": 166.18,
-      "projected": 85.72726031
+      "points": 183.34,
+      "projected": 67.3178054
     },
     {
       "defaultPositionId": 1,
       "fullName": "Jayden Daniels",
-      "games": "PPMMPP-PPPPPP",
+      "games": "PPMMPP-PPPPPPP",
       "playerId": 4426348,
-      "points": 160.52,
-      "projected": 91.86885363
+      "points": 175.18,
+      "projected": 68.15674439
     },
     {
       "defaultPositionId": 3,
       "fullName": "George Pickens",
-      "games": "PPPPPPPPMPPPP",
+      "games": "PPPPPPPPMPPPP-",
       "playerId": 4426354,
       "points": 188.6,
-      "projected": 59.0190844
+      "projected": 58.66116586
     },
     {
       "defaultPositionId": 2,
       "fullName": "Zach Charbonnet",
-      "games": "MMMMMMMPPP-PP",
+      "games": "MMMMMMMPPP-PPP",
       "playerId": 4426385,
-      "points": 61.4,
-      "projected": 78.58820032
+      "points": 78.3,
+      "projected": 72.50423282
     },
     {
       "defaultPositionId": 2,
       "fullName": "Roschon Johnson",
-      "games": "PPPPPPPPP-PMP",
+      "games": "PPPPPPPPP-PMPP",
       "playerId": 4426386,
       "points": 31.9,
-      "projected": 2.31795499
+      "projected": 0.05651471
     },
     {
       "defaultPositionId": 3,
       "fullName": "Jameson Williams",
-      "games": "PPPPP-PPPPPPP",
+      "games": "PPPPP-PPPPPPPP",
       "playerId": 4426388,
-      "points": 151.4,
-      "projected": 62.26093814
+      "points": 182.9,
+      "projected": 51.92926126
     },
     {
       "defaultPositionId": 3,
       "fullName": "Drake London",
-      "games": "PPPPPPPPPP-PP",
+      "games": "PPPPPPPPPP-PPP",
       "playerId": 4426502,
-      "points": 178.1,
-      "projected": 73.58110823
+      "points": 204.7,
+      "projected": 63.56140377
     },
     {
       "defaultPositionId": 3,
       "fullName": "Puka Nacua",
-      "games": "PMMPPPPPPM-MM",
+      "games": "PMMPPPPPPM-MMM",
       "playerId": 4426515,
       "points": 173.6,
       "projected": 0.0
@@ -1443,23 +1451,23 @@
     {
       "defaultPositionId": 3,
       "fullName": "DeMario Douglas",
-      "games": "PPPPPPPPPP-PP",
+      "games": "PPPPPPPPPP-PPP",
       "playerId": 4427095,
-      "points": 114.4,
-      "projected": 42.08909566
+      "points": 122.5,
+      "projected": 32.46251047
     },
     {
       "defaultPositionId": 2,
       "fullName": "Breece Hall",
-      "games": "PPPMMMMMPPPP-",
+      "games": "PPPMMMMMPPPP-P",
       "playerId": 4427366,
-      "points": 90.3,
-      "projected": 65.80259347
+      "points": 98.9,
+      "projected": 51.43004555
     },
     {
       "defaultPositionId": 2,
       "fullName": "Bam Knight",
-      "games": "PPPPPPPPMPPPM",
+      "games": "PPPPPPPPMPPPM-",
       "playerId": 4427728,
       "points": 37.9,
       "projected": 0.0
@@ -1467,15 +1475,15 @@
     {
       "defaultPositionId": 3,
       "fullName": "Rashee Rice",
-      "games": "PPPP-MMPPPPPP",
+      "games": "PPPP-MMPPPPPPP",
       "playerId": 4428331,
-      "points": 103.8,
-      "projected": 53.78467344
+      "points": 109.3,
+      "projected": 39.06287
     },
     {
       "defaultPositionId": 2,
       "fullName": "Tyjae Spears",
-      "games": "PPPPPPMM-PMMM",
+      "games": "PPPPPPMM-PMMMM",
       "playerId": 4428557,
       "points": 30.9,
       "projected": 0.0
@@ -1483,15 +1491,15 @@
     {
       "defaultPositionId": 3,
       "fullName": "Tre Tucker",
-      "games": "PPPPPPPPPPPP-",
+      "games": "PPPPPPPPPPPP-P",
       "playerId": 4428718,
-      "points": 121.6,
-      "projected": 39.09107986
+      "points": 141.3,
+      "projected": 32.1298795
     },
     {
       "defaultPositionId": 3,
       "fullName": "Dontayvion Wicks",
-      "games": "PPPPPPMMM-MMM",
+      "games": "PPPPPPMMM-MMMM",
       "playerId": 4428850,
       "points": 53.4,
       "projected": 0.0
@@ -1499,23 +1507,23 @@
     {
       "defaultPositionId": 2,
       "fullName": "Tank Bigsby",
-      "games": "PPPPMMMMM-MMM",
+      "games": "PPPPMMMMM-MMMP",
       "playerId": 4429013,
-      "points": 17.1,
-      "projected": 14.39413575
+      "points": 17.6,
+      "projected": 6.06068175
     },
     {
       "defaultPositionId": 3,
       "fullName": "Kayshon Boutte",
-      "games": "PPPPPPP-PPPMM",
+      "games": "PPPPPPP-PPPMMM",
       "playerId": 4429022,
       "points": 74.9,
-      "projected": 22.5526325
+      "projected": 12.80765777
     },
     {
       "defaultPositionId": 2,
       "fullName": "MarShawn Lloyd",
-      "games": "PPPPPPPPMP-PM",
+      "games": "PPPPPPPPMP-PMM",
       "playerId": 4429023,
       "points": 61.3,
       "projected": 0.0
@@ -1523,47 +1531,47 @@
     {
       "defaultPositionId": 3,
       "fullName": "Quentin Johnston",
-      "games": "PPPPMP-PPPPPP",
+      "games": "PPPPMP-PPPPPPP",
       "playerId": 4429025,
-      "points": 56.5,
-      "projected": 28.58753635
+      "points": 81.1,
+      "projected": 31.62821508
     },
     {
       "defaultPositionId": 2,
       "fullName": "Woody Marks",
-      "games": "PPPPPPP-PPMPP",
+      "games": "PPPPPPP-PPMPPP",
       "playerId": 4429059,
-      "points": 95.1,
-      "projected": 44.12692739
+      "points": 103.6,
+      "projected": 42.17011897
     },
     {
       "defaultPositionId": 1,
       "fullName": "Anthony Richardson Sr.",
-      "games": "PMMMMMMPMMPP-",
+      "games": "PMMMMMMPMMPP-P",
       "playerId": 4429084,
-      "points": 18.34,
-      "projected": 77.52017706
+      "points": 44.84,
+      "projected": 63.1794187
     },
     {
       "defaultPositionId": 4,
       "fullName": "Michael Mayer",
-      "games": "PPPPPPPPPPPP-",
+      "games": "PPPPPPPPPPPP-P",
       "playerId": 4429086,
-      "points": 105.3,
-      "projected": 29.33316023
+      "points": 111.0,
+      "projected": 25.86958558
     },
     {
       "defaultPositionId": 2,
       "fullName": "Blake Corum",
-      "games": "PPPPPPPPPP-PP",
+      "games": "PPPPPPPPPP-PPP",
       "playerId": 4429096,
-      "points": 157.0,
-      "projected": 87.25192929
+      "points": 169.1,
+      "projected": 59.85770963
     },
     {
       "defaultPositionId": 2,
       "fullName": "De'Von Achane",
-      "games": "PPPMM-MMMMMMM",
+      "games": "PPPMM-MMMMMMMM",
       "playerId": 4429160,
       "points": 24.6,
       "projected": 0.0
@@ -1571,31 +1579,31 @@
     {
       "defaultPositionId": 3,
       "fullName": "Jordan Addison",
-      "games": "PPPPM-PPPMMMP",
+      "games": "PPPPM-PPPMMMPP",
       "playerId": 4429205,
-      "points": 60.0,
-      "projected": 48.2159973
+      "points": 70.0,
+      "projected": 36.04991987
     },
     {
       "defaultPositionId": 3,
       "fullName": "Zay Flowers",
-      "games": "PMPPPPPPPPPP-",
+      "games": "PMPPPPPPPPPP-P",
       "playerId": 4429615,
-      "points": 177.3,
-      "projected": 68.49186822
+      "points": 196.1,
+      "projected": 57.42424523
     },
     {
       "defaultPositionId": 2,
       "fullName": "Jahmyr Gibbs",
-      "games": "PPPPP-PPPPPPP",
+      "games": "PPPPP-PPPPPPPM",
       "playerId": 4429795,
       "points": 352.9,
-      "projected": 130.35138825
+      "projected": 98.96705843
     },
     {
       "defaultPositionId": 2,
       "fullName": "George Holani",
-      "games": "PPPPPPPPPP-MM",
+      "games": "PPPPPPPPPP-MMM",
       "playerId": 4429835,
       "points": 36.5,
       "projected": 0.0
@@ -1603,71 +1611,71 @@
     {
       "defaultPositionId": 4,
       "fullName": "Sam LaPorta",
-      "games": "PPPPP-PPPPPPP",
+      "games": "PPPPP-PPPPPPPP",
       "playerId": 4430027,
-      "points": 124.6,
-      "projected": 50.50633308
+      "points": 130.4,
+      "projected": 40.07186564
     },
     {
       "defaultPositionId": 4,
       "fullName": "Brenton Strange",
-      "games": "PPPPPP-PPPPPM",
+      "games": "PPPPPP-PPPPPMP",
       "playerId": 4430539,
       "points": 95.9,
-      "projected": 38.79571605
+      "projected": 28.11603356
     },
     {
       "defaultPositionId": 2,
       "fullName": "Kyren Williams",
-      "games": "PPPPPPPPPP-PP",
+      "games": "PPPPPPPPPP-PPP",
       "playerId": 4430737,
-      "points": 183.3,
-      "projected": 58.49654642
+      "points": 186.8,
+      "projected": 45.02584743
     },
     {
       "defaultPositionId": 2,
       "fullName": "Bijan Robinson",
-      "games": "PPPPPPPPPP-PP",
+      "games": "PPPPPPPPPP-PPP",
       "playerId": 4430807,
-      "points": 239.2,
-      "projected": 96.89204277
+      "points": 253.6,
+      "projected": 86.21399572
     },
     {
       "defaultPositionId": 3,
       "fullName": "Jalen McMillan",
-      "games": "MPPMMMMMM-MMP",
+      "games": "MPPMMMMMM-MMPP",
       "playerId": 4430834,
-      "points": 0,
-      "projected": 19.57969554
+      "points": 11.2,
+      "projected": 14.48058556
     },
     {
       "defaultPositionId": 2,
       "fullName": "Sean Tucker",
-      "games": "MPPPPMPPP-PPP",
+      "games": "MPPPPMPPP-PPPP",
       "playerId": 4430871,
-      "points": 21.9,
-      "projected": 0.17689252
+      "points": 24.3,
+      "projected": 13.09589321
     },
     {
       "defaultPositionId": 3,
       "fullName": "Jaxon Smith-Njigba",
-      "games": "PPPPPPPPPP-PP",
+      "games": "PPPPPPPPPP-PPP",
       "playerId": 4430878,
-      "points": 295.16,
-      "projected": 98.15647556
+      "points": 337.26,
+      "projected": 82.70437835
     },
     {
       "defaultPositionId": 2,
       "fullName": "Kimani Vidal",
-      "games": "PPPPPP-PPPPPM",
+      "games": "PPPPPP-PPPPPMM",
       "playerId": 4430968,
       "points": 61.5,
-      "projected": 20.41804982
+      "projected": 18.15561416
     },
     {
       "defaultPositionId": 3,
       "fullName": "Chimere Dike",
-      "games": "PPPPPPPP-PPPM",
+      "games": "PPPPPPPP-PPPMM",
       "playerId": 4431268,
       "points": 51.7,
       "projected": 0.0
@@ -1675,23 +1683,23 @@
     {
       "defaultPositionId": 3,
       "fullName": "Rome Odunze",
-      "games": "PPPPPPPPP-PPP",
+      "games": "PPPPPPPPP-PPPP",
       "playerId": 4431299,
-      "points": 153.9,
-      "projected": 61.5696272
+      "points": 164.2,
+      "projected": 50.83378305
     },
     {
       "defaultPositionId": 2,
       "fullName": "Corey Kiner",
-      "games": "PPPPPPPPPP-PP",
+      "games": "PPPPPPPPPP-PPP",
       "playerId": 4431431,
-      "points": 38.9,
-      "projected": 20.53074012
+      "points": 40.0,
+      "projected": 12.27328772
     },
     {
       "defaultPositionId": 1,
       "fullName": "Drake Maye",
-      "games": "PPPPPPPPPP-MM",
+      "games": "PPPPPPPPPP-MMM",
       "playerId": 4431452,
       "points": 182.2,
       "projected": 0.0
@@ -1699,71 +1707,71 @@
     {
       "defaultPositionId": 4,
       "fullName": "Tyler Warren",
-      "games": "PPPPPMMPPPPP-",
+      "games": "PPPPPMMPPPPP-P",
       "playerId": 4431459,
-      "points": 102.0,
-      "projected": 42.89434687
+      "points": 108.4,
+      "projected": 36.06348254
     },
     {
       "defaultPositionId": 3,
       "fullName": "Roman Wilson",
-      "games": "PPPPPMMM-MPPP",
+      "games": "PPPPPMMM-MPPPP",
       "playerId": 4431492,
-      "points": 60.9,
-      "projected": 13.38865582
+      "points": 63.9,
+      "projected": 8.4372607
     },
     {
       "defaultPositionId": 2,
       "fullName": "Will Shipley",
-      "games": "PPPPPMMMM-PPP",
+      "games": "PPPPPMMMM-PPPP",
       "playerId": 4431545,
       "points": 28.4,
-      "projected": 14.34143333
+      "projected": 10.51643743
     },
     {
       "defaultPositionId": 1,
       "fullName": "Caleb Williams",
-      "games": "PPMMMPPPP-PPP",
+      "games": "PPMMMPPPP-PPPP",
       "playerId": 4431611,
-      "points": 171.14,
-      "projected": 87.6152514
+      "points": 188.02,
+      "projected": 68.04313058
     },
     {
       "defaultPositionId": 1,
       "fullName": "C.J. Stroud",
-      "games": "PPPPPPP-PPPPP",
+      "games": "PPPPPPP-PPPPPP",
       "playerId": 4432577,
-      "points": 241.3,
-      "projected": 97.36310207
+      "points": 254.56,
+      "projected": 75.1166241
     },
     {
       "defaultPositionId": 3,
       "fullName": "Parker Washington",
-      "games": "PPPPPP-PPPPMM",
+      "games": "PPPPPP-PPPPMMM",
       "playerId": 4432620,
       "points": 156.1,
-      "projected": 78.47007367
+      "projected": 61.75163836
     },
     {
       "defaultPositionId": 4,
       "fullName": "Brock Bowers",
-      "games": "MMPPPPPPPPMM-",
+      "games": "MMPPPPPPPPMM-P",
       "playerId": 4432665,
-      "points": 149.8,
-      "projected": 75.02404115
+      "points": 158.3,
+      "projected": 57.71106136
     },
     {
       "defaultPositionId": 3,
       "fullName": "Marvin Harrison Jr.",
-      "games": "PPPPMPP-PMMPP",
+      "games": "PPPPMPP-PMMPPP",
       "playerId": 4432708,
-      "points": 62.6,
-      "projected": 44.1112035
+      "points": 71.4,
+      "projected": 39.56943472
     },
     {
       "defaultPositionId": 2,
       "fullName": "TreVeyon Henderson",
-      "games": "MPPPPPPMMM-MM",
+      "games": "MPPPPPPMMM-MMM",
       "playerId": 4432710,
       "points": 33.8,
       "projected": 0.0
@@ -1771,87 +1779,87 @@
     {
       "defaultPositionId": 1,
       "fullName": "Shedeur Sanders",
-      "games": "MMPPMMMPPM-PP",
+      "games": "MMPPMMMPPM-PPP",
       "playerId": 4432762,
-      "points": 44.62,
-      "projected": 76.7510972
+      "points": 60.32,
+      "projected": 64.32870698
     },
     {
       "defaultPositionId": 3,
       "fullName": "Brian Thomas Jr.",
-      "games": "PPPPPP-PPPPPP",
+      "games": "PPPPPP-PPPPPPP",
       "playerId": 4432773,
-      "points": 50.1,
-      "projected": 19.93800387
+      "points": 52.1,
+      "projected": 19.70910924
     },
     {
       "defaultPositionId": 1,
       "fullName": "J.J. McCarthy",
-      "games": "MMMMPPP-PPPPP",
+      "games": "MMMMPPP-PPPPPP",
       "playerId": 4433970,
-      "points": 91.96,
-      "projected": 80.82492121
+      "points": 104.1,
+      "projected": 65.13704392
     },
     {
       "defaultPositionId": 2,
       "fullName": "Kenneth Walker III",
-      "games": "PPPP-PPPPMMMP",
+      "games": "PPPP-PPPPMMMPP",
       "playerId": 4567048,
-      "points": 215.4,
-      "projected": 116.31923116
+      "points": 225.9,
+      "projected": 90.32962283
     },
     {
       "defaultPositionId": 5,
       "fullName": "Will Reichard",
-      "games": "PPPPP-PPPPPPP",
+      "games": "PPPPP-PPPPPPPP",
       "playerId": 4567104,
-      "points": 121.0,
-      "projected": 50.80676717
+      "points": 127.0,
+      "projected": 40.3321548
     },
     {
       "defaultPositionId": 3,
       "fullName": "Emeka Egbuka",
-      "games": "PPPPPPMMP-PPP",
+      "games": "PPPPPPMMP-PPPP",
       "playerId": 4567750,
-      "points": 112.9,
-      "projected": 57.08481866
+      "points": 121.8,
+      "projected": 45.47448465
     },
     {
       "defaultPositionId": 5,
       "fullName": "Ryan Fitzgerald",
-      "games": "PPPP-PPPPPPPP",
+      "games": "PPPP-PPPPPPPPP",
       "playerId": 4568263,
-      "points": 95.0,
-      "projected": 36.45935987
+      "points": 106.0,
+      "projected": 30.68324124
     },
     {
       "defaultPositionId": 2,
       "fullName": "RJ Harvey",
-      "games": "PMPPPPPMM-MMP",
+      "games": "PMPPPPPMM-MMPP",
       "playerId": 4568490,
-      "points": 85.0,
-      "projected": 54.93825215
+      "points": 100.1,
+      "projected": 45.82735799
     },
     {
       "defaultPositionId": 2,
       "fullName": "Rhamondre Stevenson",
-      "games": "PPPPPPPPPP-PP",
+      "games": "PPPPPPPPPP-PPP",
       "playerId": 4569173,
-      "points": 172.8,
-      "projected": 83.7918678
+      "points": 180.3,
+      "projected": 62.59330297
     },
     {
       "defaultPositionId": 3,
       "fullName": "Devaughn Vele",
-      "games": "PPPPPPP-PPPPP",
+      "games": "PPPPPPP-PPPPPP",
       "playerId": 4569559,
-      "points": 131.2,
-      "projected": 41.62819267
+      "points": 137.3,
+      "projected": 33.11437385
     },
     {
       "defaultPositionId": 3,
       "fullName": "Wan'Dale Robinson",
-      "games": "PPPPPPPP-PMMM",
+      "games": "PPPPPPPP-PMMMM",
       "playerId": 4569587,
       "points": 81.3,
       "projected": 0.0
@@ -1859,7 +1867,7 @@
     {
       "defaultPositionId": 3,
       "fullName": "Malik Washington",
-      "games": "PPPPP-PPPPPPM",
+      "games": "PPPPP-PPPPPPMM",
       "playerId": 4569603,
       "points": 99.56,
       "projected": 0.0
@@ -1867,31 +1875,31 @@
     {
       "defaultPositionId": 3,
       "fullName": "Garrett Wilson",
-      "games": "PPPPPPPPMPPP-",
+      "games": "PPPPPPPPMPPP-P",
       "playerId": 4569618,
-      "points": 147.6,
-      "projected": 66.84115281
+      "points": 157.2,
+      "projected": 49.83658577
     },
     {
       "defaultPositionId": 2,
       "fullName": "Audric Estime",
-      "games": "MM---PMMPPMPP",
+      "games": "MM---PMMPPMPPP",
       "playerId": 4569682,
-      "points": 37.4,
-      "projected": 33.27773529
+      "points": 38.2,
+      "projected": 23.09043838
     },
     {
       "defaultPositionId": 2,
       "fullName": "Jaylen Warren",
-      "games": "PPPPPPPP-PPPP",
+      "games": "PPPPPPPP-PPPPP",
       "playerId": 4569987,
-      "points": 172.1,
-      "projected": 73.98456701
+      "points": 181.5,
+      "projected": 64.76738478
     },
     {
       "defaultPositionId": 4,
       "fullName": "Terrance Ferguson",
-      "games": "PPPMMMMMMM-MM",
+      "games": "PPPMMMMMMM-MMM",
       "playerId": 4570037,
       "points": 19.3,
       "projected": 0.0
@@ -1899,23 +1907,23 @@
     {
       "defaultPositionId": 5,
       "fullName": "Spencer Shrader",
-      "games": "PPPPPPPPPPPP-",
+      "games": "PPPPPPPPPPPP-P",
       "playerId": 4571557,
-      "points": 127.0,
-      "projected": 49.85537997
+      "points": 134.0,
+      "projected": 42.57325625
     },
     {
       "defaultPositionId": 4,
       "fullName": "Tucker Kraft",
-      "games": "PPPPPPPPPP-PP",
+      "games": "PPPPPPPPPP-PPP",
       "playerId": 4572680,
-      "points": 100.4,
-      "projected": 40.47578695
+      "points": 109.1,
+      "projected": 0.0
     },
     {
       "defaultPositionId": 5,
       "fullName": "Harrison Mevis",
-      "games": "PPPPP--------",
+      "games": "PPPPP---------",
       "playerId": 4574716,
       "points": 28.0,
       "projected": 0.0
@@ -1923,175 +1931,175 @@
     {
       "defaultPositionId": 2,
       "fullName": "Jacory Croskey-Merritt",
-      "games": "PPPPPM-MMMPPP",
+      "games": "PPPPPM-MMMPPPP",
       "playerId": 4575131,
-      "points": 88.2,
-      "projected": 55.50610299
+      "points": 102.6,
+      "projected": 46.62981287
     },
     {
       "defaultPositionId": 4,
       "fullName": "AJ Barner",
-      "games": "PPPPPPPPPP-PP",
+      "games": "PPPPPPPPPP-PPP",
       "playerId": 4576297,
-      "points": 89.9,
-      "projected": 41.37578929
+      "points": 91.9,
+      "projected": 31.60650864
     },
     {
       "defaultPositionId": 4,
       "fullName": "Oronde Gadsden",
-      "games": "PPPPPP-PPPPPP",
+      "games": "PPPPPP-PPPPPPP",
       "playerId": 4595342,
-      "points": 44.1,
-      "projected": 9.39993199
+      "points": 54.4,
+      "projected": 8.07279592
     },
     {
       "defaultPositionId": 3,
       "fullName": "Malik Nabers",
-      "games": "PPPPPPP-PPPPP",
+      "games": "PPPPPPP-PPPPPP",
       "playerId": 4595348,
-      "points": 172.1,
-      "projected": 75.85070382
+      "points": 185.7,
+      "projected": 60.22316749
     },
     {
       "defaultPositionId": 2,
       "fullName": "Keaton Mitchell",
-      "games": "PPPPPP-PPPPMP",
+      "games": "PPPPPP-PPPPMPP",
       "playerId": 4596334,
       "points": 53.9,
-      "projected": 28.00904465
+      "projected": 10.66640235
     },
     {
       "defaultPositionId": 2,
       "fullName": "Bucky Irving",
-      "games": "PPPPPPPPP-PPP",
+      "games": "PPPPPPPPP-PPPP",
       "playerId": 4596448,
-      "points": 228.6,
-      "projected": 102.04299606
+      "points": 238.4,
+      "projected": 80.98295289
     },
     {
       "defaultPositionId": 3,
       "fullName": "Adonai Mitchell",
-      "games": "PPMMMMPPPPPP-",
+      "games": "PPMMMMPPPPPP-P",
       "playerId": 4597500,
-      "points": 77.9,
-      "projected": 50.36767302
+      "points": 85.0,
+      "projected": 37.56941343
     },
     {
       "defaultPositionId": 2,
       "fullName": "Kendre Miller",
-      "games": "PMPPPPP-----P",
+      "games": "PMPPPPP-----P-",
       "playerId": 4599739,
       "points": 40.4,
-      "projected": 10.90686478
+      "projected": 10.96823516
     },
     {
       "defaultPositionId": 3,
       "fullName": "Pat Bryant",
-      "games": "PPPPMMMMP-PPP",
+      "games": "PPPPMMMMP-PPPP",
       "playerId": 4600981,
-      "points": 93.4,
-      "projected": 48.69687525
+      "points": 111.3,
+      "projected": 44.34198855
     },
     {
       "defaultPositionId": 2,
       "fullName": "Raheim Sanders",
-      "games": "PPPPPMMMMM-PP",
+      "games": "PPPPPMMMMM-PPP",
       "playerId": 4601080,
-      "points": 24.0,
-      "projected": 2.29191979
+      "points": 46.7,
+      "projected": 4.51784838
     },
     {
       "defaultPositionId": 3,
       "fullName": "Jack Bech",
-      "games": "PPPMMMMPPPPP-",
+      "games": "PPPMMMMPPPPP-P",
       "playerId": 4603186,
-      "points": 44.8,
-      "projected": 22.90550329
+      "points": 52.2,
+      "projected": 15.16563064
     },
     {
       "defaultPositionId": 2,
       "fullName": "Kyle Monangai",
-      "games": "PPPPMMMMM-PPP",
+      "games": "PPPPMMMMM-PPPP",
       "playerId": 4608686,
-      "points": 84.8,
-      "projected": 46.7663491
+      "points": 101.0,
+      "projected": 39.23206851
     },
     {
       "defaultPositionId": 3,
       "fullName": "Ladd McConkey",
-      "games": "PPPPMP-PMMPPP",
+      "games": "PPPPMP-PMMPPPP",
       "playerId": 4612826,
-      "points": 95.3,
-      "projected": 56.33959813
+      "points": 113.3,
+      "projected": 50.61111282
     },
     {
       "defaultPositionId": 3,
       "fullName": "Keon Coleman",
-      "games": "PPPPPP-PPPPPM",
+      "games": "PPPPPP-PPPPPMP",
       "playerId": 4635008,
-      "points": 77.2,
-      "projected": 0.0
+      "points": 79.7,
+      "projected": 18.74631549
     },
     {
       "defaultPositionId": 2,
       "fullName": "Jonathon Brooks",
-      "games": "PPMM-MMMMMMMP",
+      "games": "PPMM-MMMMMMMPP",
       "playerId": 4678008,
-      "points": 12.1,
-      "projected": 25.14154008
+      "points": 27.0,
+      "projected": 21.67553743
     },
     {
       "defaultPositionId": 3,
       "fullName": "Malachi Fields",
-      "games": "PPPPPPP-PPPPP",
+      "games": "PPPPPPP-PPPPPP",
       "playerId": 4682648,
       "points": 95.9,
-      "projected": 52.31529626
+      "projected": 36.7288498
     },
     {
       "defaultPositionId": 2,
       "fullName": "Jaylen Wright",
-      "games": "PPMPP-PPMPPPP",
+      "games": "PPMPP-PPMPPPPP",
       "playerId": 4682745,
-      "points": 12.1,
-      "projected": 22.59195717
+      "points": 26.8,
+      "projected": 16.446476
     },
     {
       "defaultPositionId": 3,
       "fullName": "Xavier Worthy",
-      "games": "PPPP-PPPPPPPP",
+      "games": "PPPP-PPPPPPPPP",
       "playerId": 4683062,
       "points": 87.1,
-      "projected": 31.06875926
+      "projected": 21.76808149
     },
     {
       "defaultPositionId": 2,
       "fullName": "Braelon Allen",
-      "games": "PPPPPPPPPPPP-",
+      "games": "PPPPPPPPPPPP-P",
       "playerId": 4685247,
-      "points": 128.4,
-      "projected": 48.03758343
+      "points": 136.7,
+      "projected": 40.13097755
     },
     {
       "defaultPositionId": 3,
       "fullName": "Germie Bernard",
-      "games": "PPPPPPPP-PPPP",
+      "games": "PPPPPPPP-PPPPP",
       "playerId": 4685261,
-      "points": 85.9,
-      "projected": 34.01695853
+      "points": 91.5,
+      "projected": 28.36487214
     },
     {
       "defaultPositionId": 3,
       "fullName": "Luther Burden III",
-      "games": "PPPPPPPPP-PPP",
+      "games": "PPPPPPPPP-PPPP",
       "playerId": 4685278,
-      "points": 155.6,
-      "projected": 60.32608173
+      "points": 169.7,
+      "projected": 49.30927296
     },
     {
       "defaultPositionId": 2,
       "fullName": "Jaydon Blue",
-      "games": "-----M-PP-PP-",
+      "games": "-----M-PP-PP--",
       "playerId": 4685279,
       "points": -0.1,
       "projected": 0.0
@@ -2099,39 +2107,39 @@
     {
       "defaultPositionId": 2,
       "fullName": "Omarion Hampton",
-      "games": "PPPPPP-PPPPPP",
+      "games": "PPPPPP-PPPPPPP",
       "playerId": 4685382,
-      "points": 120.8,
-      "projected": 59.08173353
+      "points": 133.7,
+      "projected": 45.02381002
     },
     {
       "defaultPositionId": 3,
       "fullName": "Travis Hunter",
-      "games": "PPPPPP-PPPPPP",
+      "games": "PPPPPP-PPPPPPP",
       "playerId": 4685415,
       "points": 31.2,
-      "projected": 17.37615109
+      "projected": 11.68699097
     },
     {
       "defaultPositionId": 3,
       "fullName": "Tetairoa McMillan",
-      "games": "PPPP-PPPPPPPP",
+      "games": "PPPP-PPPPPPPPP",
       "playerId": 4685472,
-      "points": 186.2,
-      "projected": 71.7219448
+      "points": 204.3,
+      "projected": 57.29011351
     },
     {
       "defaultPositionId": 4,
       "fullName": "Sam Roush",
-      "games": "PPPPPPPPP-PPP",
+      "games": "PPPPPPPPP-PPPP",
       "playerId": 4685504,
-      "points": 21.6,
-      "projected": 14.67470931
+      "points": 25.4,
+      "projected": 12.45436867
     },
     {
       "defaultPositionId": 2,
       "fullName": "Jadarian Price",
-      "games": "PPPPMMMPPP-PM",
+      "games": "PPPPMMMPPP-PMM",
       "playerId": 4685512,
       "points": 47.3,
       "projected": 0.0
@@ -2139,71 +2147,71 @@
     {
       "defaultPositionId": 2,
       "fullName": "Quinshon Judkins",
-      "games": "PPPPPMPPPP-PP",
+      "games": "PPPPPMPPPP-PPM",
       "playerId": 4685702,
       "points": 127.2,
-      "projected": 65.76130273
+      "projected": 54.21261512
     },
     {
       "defaultPositionId": 1,
       "fullName": "Bryce Young",
-      "games": "PPPP-PPPPPPPP",
+      "games": "PPPP-PPPPPPPPP",
       "playerId": 4685720,
-      "points": 211.0,
-      "projected": 80.7307688
+      "points": 239.18,
+      "projected": 64.80810728
     },
     {
       "defaultPositionId": 5,
       "fullName": "Cam Little",
-      "games": "PPPPPP-PPPPPP",
+      "games": "PPPPPP-PPPPPPP",
       "playerId": 4686361,
-      "points": 129.0,
-      "projected": 54.61587739
+      "points": 138.0,
+      "projected": 42.70673928
     },
     {
       "defaultPositionId": 3,
       "fullName": "Xavier Hutchinson",
-      "games": "PPPPPPP-PPPPP",
+      "games": "PPPPPPP-PPPPPP",
       "playerId": 4686422,
-      "points": 99.8,
-      "projected": 42.60847075
+      "points": 116.5,
+      "projected": 35.99726616
     },
     {
       "defaultPositionId": 2,
       "fullName": "Seth McGowan",
-      "games": "PPPPPPPPPPPM-",
+      "games": "PPPPPPPPPPPM-M",
       "playerId": 4686468,
       "points": 48.2,
-      "projected": 11.93710816
+      "projected": 13.7912242
     },
     {
       "defaultPositionId": 2,
       "fullName": "Mike Washington Jr.",
-      "games": "PPPPPPPPPPPP-",
+      "games": "PPPPPPPPPPPP-P",
       "playerId": 4686658,
-      "points": 47.4,
-      "projected": 33.90212812
+      "points": 53.2,
+      "projected": 23.36160701
     },
     {
       "defaultPositionId": 1,
       "fullName": "Cam Ward",
-      "games": "PPPPPPPP-PPPP",
+      "games": "PPPPPPPP-PPPPP",
       "playerId": 4688380,
-      "points": 192.4,
-      "projected": 84.99835698
+      "points": 213.94,
+      "projected": 70.29215521
     },
     {
       "defaultPositionId": 3,
       "fullName": "Josh Downs",
-      "games": "PPPPPPPPPPPPP",
+      "games": "PPPPPPPPPPPPPP",
       "playerId": 4688813,
-      "points": 119.2,
-      "projected": 57.05292158
+      "points": 122.9,
+      "projected": 39.7631183
     },
     {
       "defaultPositionId": 1,
       "fullName": "Jaxson Dart",
-      "games": "PPMMMMM-MMMMM",
+      "games": "PPMMMMM-MMMMMM",
       "playerId": 4689114,
       "points": 27.4,
       "projected": 0.0
@@ -2211,71 +2219,71 @@
     {
       "defaultPositionId": 5,
       "fullName": "Jake Bates",
-      "games": "PPPPP-PPPPPPP",
+      "games": "PPPPP-PPPPPPPP",
       "playerId": 4689936,
-      "points": 109.0,
-      "projected": 49.51127317
+      "points": 118.0,
+      "projected": 37.10390909
     },
     {
       "defaultPositionId": 3,
       "fullName": "Jalen Coker",
-      "games": "PPPM-PPPPPPPP",
+      "games": "PPPM-PPPPPPPPP",
       "playerId": 4695883,
-      "points": 125.2,
-      "projected": 53.75037018
+      "points": 142.2,
+      "projected": 49.72341997
     },
     {
       "defaultPositionId": 2,
       "fullName": "Kaelon Black",
-      "games": "PPPPPPP-PPPPP",
+      "games": "PPPPPPP-PPPPPP",
       "playerId": 4696044,
-      "points": 59.5,
-      "projected": 30.16707378
+      "points": 72.5,
+      "projected": 23.82363578
     },
     {
       "defaultPositionId": 2,
       "fullName": "Cam Skattebo",
-      "games": "PPPPPPP-MPPPM",
+      "games": "PPPPPPP-MPPPMP",
       "playerId": 4696981,
-      "points": 110.7,
-      "projected": 54.65090606
+      "points": 116.9,
+      "projected": 43.39484774
     },
     {
       "defaultPositionId": 5,
       "fullName": "Tyler Loop",
-      "games": "PPPPPPPPMMMM-",
+      "games": "PPPPPPPPMMMM-M",
       "playerId": 4697745,
       "points": 66.0,
-      "projected": 0.0
+      "projected": 29.49749235
     },
     {
       "defaultPositionId": 2,
       "fullName": "Rachaad White",
-      "games": "PPPMPP-PPPPPP",
+      "games": "PPPMPP-PPPPPPP",
       "playerId": 4697815,
-      "points": 78.5,
-      "projected": 11.93305861
+      "points": 82.0,
+      "projected": 12.91629148
     },
     {
       "defaultPositionId": 3,
       "fullName": "Matthew Golden",
-      "games": "PPPPPPPPPP-PP",
+      "games": "PPPPPPPPPP-PPP",
       "playerId": 4701936,
-      "points": 206.4,
-      "projected": 86.05231614
+      "points": 231.8,
+      "projected": 69.49145072
     },
     {
       "defaultPositionId": 2,
       "fullName": "Jonah Coleman",
-      "games": "PPMMMMPPP-PPP",
+      "games": "PPMMMMPPP-PPPP",
       "playerId": 4702555,
-      "points": 129.3,
-      "projected": 83.05927707
+      "points": 140.2,
+      "projected": 65.22412762
     },
     {
       "defaultPositionId": 3,
       "fullName": "De'Zhaun Stribling",
-      "games": "PMMMMMM-MMMMM",
+      "games": "PMMMMMM-MMMMMM",
       "playerId": 4710714,
       "points": 0,
       "projected": 0.0
@@ -2283,23 +2291,23 @@
     {
       "defaultPositionId": 3,
       "fullName": "Konata Mumpfield",
-      "games": "PPPPPPPPPP-PP",
+      "games": "PPPPPPPPPP-PPP",
       "playerId": 4710855,
-      "points": 61.5,
-      "projected": 33.73825557
+      "points": 71.2,
+      "projected": 31.56987435
     },
     {
       "defaultPositionId": 2,
       "fullName": "Ollie Gordon II",
-      "games": "PPPPP-PPPPPPP",
+      "games": "PPPPP-PPPPPPPM",
       "playerId": 4711533,
       "points": 127.7,
-      "projected": 67.56438964
+      "projected": 53.52728694
     },
     {
       "defaultPositionId": 2,
       "fullName": "Jaleel McLaughlin",
-      "games": "-PPPPPPPMM--M",
+      "games": "-PPPPPPPMM--MM",
       "playerId": 4722893,
       "points": 18.6,
       "projected": 0.0
@@ -2307,47 +2315,47 @@
     {
       "defaultPositionId": 4,
       "fullName": "Colston Loveland",
-      "games": "PPPPPPPPP-PPM",
+      "games": "PPPPPPPPP-PPMM",
       "playerId": 4723086,
       "points": 94.7,
-      "projected": 29.09259426
+      "projected": 28.65527338
     },
     {
       "defaultPositionId": 3,
       "fullName": "Omar Cooper Jr.",
-      "games": "PMMMMPPPPPMM-",
+      "games": "PMMMMPPPPPMM-P",
       "playerId": 4723820,
-      "points": 62.6,
-      "projected": 41.16180622
+      "points": 67.5,
+      "projected": 33.14695853
     },
     {
       "defaultPositionId": 4,
       "fullName": "Mason Taylor",
-      "games": "PPMMPPPPPPPP-",
+      "games": "PPMMPPPPPPPP-P",
       "playerId": 4808766,
-      "points": 65.2,
-      "projected": 32.41937011
+      "points": 74.6,
+      "projected": 27.1982989
     },
     {
       "defaultPositionId": 2,
       "fullName": "Kaleb Johnson",
-      "games": "PPPPPPMMPP-PP",
+      "games": "PPPPPPMMPP-PPP",
       "playerId": 4819231,
       "points": 32.8,
-      "projected": 3.86208691
+      "projected": 2.40446018
     },
     {
       "defaultPositionId": 3,
       "fullName": "Denzel Boston",
-      "games": "PPPPPPPPPP-MP",
+      "games": "PPPPPPPPPP-MPP",
       "playerId": 4832800,
-      "points": 108.2,
-      "projected": 53.4879404
+      "points": 111.4,
+      "projected": 43.68774016
     },
     {
       "defaultPositionId": 2,
       "fullName": "Demond Claiborne",
-      "games": "MPPPP-MMMMMMM",
+      "games": "MPPPP-MMMMMMMM",
       "playerId": 4832846,
       "points": 4.1,
       "projected": 0.0
@@ -2355,205 +2363,213 @@
     {
       "defaultPositionId": 2,
       "fullName": "Emmett Johnson",
-      "games": "PPPP-PPPPPPPP",
+      "games": "PPPP-PPPPPPPPP",
       "playerId": 4832955,
-      "points": 145.8,
-      "projected": 33.62059365
+      "points": 146.2,
+      "projected": 24.6204205
     },
     {
       "defaultPositionId": 1,
       "fullName": "Fernando Mendoza",
-      "games": "PPMMPMMMMPPP-",
+      "games": "PPMMPMMMMPPP-P",
       "playerId": 4837248,
-      "points": 50.98,
-      "projected": 81.56179429
+      "points": 61.32,
+      "projected": 66.63331644
     },
     {
       "defaultPositionId": 3,
       "fullName": "Reggie Virgil",
-      "games": "MMMMPPPPPPPPP",
+      "games": "MMMMPPPPPPPPP-",
       "playerId": 4869132,
       "points": 33.8,
-      "projected": 34.65683272
+      "projected": 31.54775902
     },
     {
       "defaultPositionId": 5,
       "fullName": "Trey Smack",
-      "games": "PPPPPPPPPP-PP",
+      "games": "PPPPPPPPPP-PPP",
       "playerId": 4869461,
-      "points": 99.0,
-      "projected": 45.47609726
+      "points": 105.0,
+      "projected": 36.98703095
     },
     {
       "defaultPositionId": 3,
       "fullName": "Caleb Douglas",
-      "games": "PPMMM-PPPPPPP",
+      "games": "PPMMM-PPPPPPPP",
       "playerId": 4869645,
-      "points": 94.6,
-      "projected": 55.07605139
+      "points": 107.0,
+      "projected": 43.6464012
     },
     {
       "defaultPositionId": 3,
       "fullName": "Chris Bell",
-      "games": "PPPPP-PPPMPPP",
+      "games": "PPPPP-PPPMPPPP",
       "playerId": 4869961,
-      "points": 46.3,
-      "projected": 32.38715904
+      "points": 52.4,
+      "projected": 27.79180769
     },
     {
       "defaultPositionId": 3,
       "fullName": "KC Concepcion",
-      "games": "PPPPPPPPPP-PP",
+      "games": "PPPPPPPPPP-PPP",
       "playerId": 4870653,
-      "points": 128.8,
-      "projected": 56.71293931
+      "points": 145.7,
+      "projected": 47.77133332
     },
     {
       "defaultPositionId": 3,
       "fullName": "Makai Lemon",
-      "games": "PPPPPPPPP-PPP",
+      "games": "PPPPPPPPP-PPPP",
       "playerId": 4870795,
-      "points": 96.2,
-      "projected": 37.12109821
+      "points": 104.9,
+      "projected": 30.85462014
     },
     {
       "defaultPositionId": 2,
       "fullName": "Jeremiyah Love",
-      "games": "PPPPPMMPMMMMM",
+      "games": "PPPPPMMPMMMMM-",
       "playerId": 4870808,
       "points": 53.4,
-      "projected": 47.96620494
+      "projected": 47.49008677
     },
     {
       "defaultPositionId": 3,
       "fullName": "Ja'Kobi Lane",
-      "games": "PMMMMPPPPPPP-",
+      "games": "PMMMMPPPPPPP-P",
       "playerId": 4870847,
-      "points": 27.0,
-      "projected": 14.97339835
+      "points": 38.0,
+      "projected": 12.60269928
     },
     {
       "defaultPositionId": 3,
       "fullName": "Carnell Tate",
-      "games": "PPPPPPPM-MPPP",
+      "games": "PPPPPPPM-MPPPP",
       "playerId": 4871023,
-      "points": 143.9,
-      "projected": 74.80581576
+      "points": 167.1,
+      "projected": 66.96787481
     },
     {
       "defaultPositionId": 3,
       "fullName": "Josh Cameron",
-      "games": "PPPPPP-PPPPPP",
+      "games": "PPPPPP-PPPPPPP",
       "playerId": 4879194,
-      "points": 70.7,
-      "projected": 29.43554772
+      "points": 80.6,
+      "projected": 22.56631232
     },
     {
       "defaultPositionId": 3,
       "fullName": "Jordyn Tyson",
-      "games": "MMMMMMM-PPPPP",
+      "games": "MMMMMMM-PPPPPP",
       "playerId": 4880281,
-      "points": 38.6,
-      "projected": 38.00643449
+      "points": 50.2,
+      "projected": 35.2222213
     },
     {
       "defaultPositionId": 2,
       "fullName": "Bhayshul Tuten",
-      "games": "PPPPPP-PPPPMM",
+      "games": "PPPPPP-PPPPMMP",
       "playerId": 4882093,
-      "points": 155.8,
-      "projected": 78.47730853
+      "points": 169.7,
+      "projected": 65.45853112
     },
     {
       "defaultPositionId": 3,
       "fullName": "Elic Ayomanor",
-      "games": "PPPPPPPP-PPPP",
+      "games": "PPPPPPPP-PPPPP",
       "playerId": 4883647,
-      "points": 79.9,
-      "projected": 42.18437924
+      "points": 87.8,
+      "projected": 29.59295693
     },
     {
       "defaultPositionId": 2,
       "fullName": "Emanuel Wilson",
-      "games": "PPPPPPPPMM-MP",
+      "games": "PPPPPPPPMM-MPP",
       "playerId": 4887558,
-      "points": 86.0,
-      "projected": 36.76280751
+      "points": 93.2,
+      "projected": 28.15442718
     },
     {
       "defaultPositionId": 2,
       "fullName": "Ashton Jeanty",
-      "games": "PPPPPPPPPPPP-",
+      "games": "PPPPPPPPPPPP-P",
       "playerId": 4890973,
-      "points": 191.4,
-      "projected": 78.28328907
+      "points": 203.9,
+      "projected": 64.94711681
+    },
+    {
+      "defaultPositionId": 2,
+      "fullName": "Sione Vaki",
+      "games": "PPPPP-PPPPPPPP",
+      "playerId": 4912274,
+      "points": 50.3,
+      "projected": 11.00266318
     },
     {
       "defaultPositionId": 5,
       "fullName": "Drew Stevens",
-      "games": "PPPPPP-PPPPPP",
+      "games": "PPPPPP-PPPPPPP",
       "playerId": 5081335,
-      "points": 116.0,
-      "projected": 49.1666271
+      "points": 126.0,
+      "projected": 40.65618351
     },
     {
       "defaultPositionId": 2,
       "fullName": "Dylan Sampson",
-      "games": "PMMMMMPPPP-PP",
+      "games": "PMMMMMPPPP-PPP",
       "playerId": 5081397,
-      "points": 55.3,
-      "projected": 43.10870384
+      "points": 71.4,
+      "projected": 34.82998638
     },
     {
       "defaultPositionId": 3,
       "fullName": "Antonio Williams",
-      "games": "PPPPPP-PPPPPM",
+      "games": "PPPPPP-PPPPPMM",
       "playerId": 5081432,
       "points": 101.0,
-      "projected": 28.76823439
+      "projected": 26.52693134
     },
     {
       "defaultPositionId": 5,
       "fullName": "Dominic Zvada",
-      "games": "PPPPPPP-PPPPP",
+      "games": "PPPPPPP-PPPPPP",
       "playerId": 5082424,
-      "points": 106.0,
-      "projected": 46.96835642
+      "points": 109.0,
+      "projected": 36.38452036
     },
     {
       "defaultPositionId": 4,
       "fullName": "Harold Fannin Jr.",
-      "games": "PPPPPPPPPP-PP",
+      "games": "PPPPPPPPPP-PPP",
       "playerId": 5083076,
-      "points": 140.4,
-      "projected": 52.94320897
+      "points": 156.9,
+      "projected": 46.33918691
     },
     {
       "defaultPositionId": 4,
       "fullName": "Kenyon Sadiq",
-      "games": "PPPPPPPPPPPP-",
+      "games": "PPPPPPPPPPPP-P",
       "playerId": 5083315,
-      "points": 65.0,
-      "projected": 24.65432504
+      "points": 69.4,
+      "projected": 17.47673741
     },
     {
       "defaultPositionId": 3,
       "fullName": "Ryan Flournoy",
-      "games": "PPPPPPPPPPPPP",
+      "games": "PPPPPPPPPPPPP-",
       "playerId": 5083754,
       "points": 112.3,
-      "projected": 31.65409059
+      "projected": 31.4774196
     },
     {
       "defaultPositionId": 3,
       "fullName": "Ted Hurst III",
-      "games": "PPPPPPPPP-PPP",
+      "games": "PPPPPPPPP-PPPP",
       "playerId": 5220680,
-      "points": 69.7,
-      "projected": 33.2326479
+      "points": 95.2,
+      "projected": 35.30472897
     }
   ],
   "seasonId": 2026,
-  "throughScoringPeriod": 13,
+  "throughScoringPeriod": 14,
   "weekly": true
 }

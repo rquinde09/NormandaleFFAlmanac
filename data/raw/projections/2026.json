@@ -2,1222 +2,6 @@
   "seasonId": 2026,
   "weeks": [
     {
-      "matchupPeriodId": 14,
-      "scoringPeriodId": 14,
-      "teams": [
-        {
-          "players": [
-            {
-              "defaultPositionId": 16,
-              "lineupSlotId": 16,
-              "playerId": -16025,
-              "projectedTotal": 5.76
-            },
-            {
-              "defaultPositionId": 5,
-              "lineupSlotId": 17,
-              "playerId": 2971573,
-              "projectedTotal": 10.09
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 2,
-              "playerId": 4426385,
-              "projectedTotal": 17.48
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 4,
-              "playerId": 4428331,
-              "projectedTotal": 10.38
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 4,
-              "playerId": 4429615,
-              "projectedTotal": 14.02
-            },
-            {
-              "defaultPositionId": 1,
-              "lineupSlotId": 0,
-              "playerId": 4431611,
-              "projectedTotal": 18.88
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 20,
-              "playerId": 4569559,
-              "projectedTotal": 8.54
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 2,
-              "playerId": 4702555,
-              "projectedTotal": 16.54
-            },
-            {
-              "defaultPositionId": 4,
-              "lineupSlotId": 20,
-              "playerId": 4723086,
-              "projectedTotal": 0.0
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 20,
-              "playerId": 4723820,
-              "projectedTotal": 8.02
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 20,
-              "playerId": 4832955,
-              "projectedTotal": 6.56
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 20,
-              "playerId": 4870795,
-              "projectedTotal": 7.85
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 21,
-              "playerId": 4870808,
-              "projectedTotal": 0.0
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 23,
-              "playerId": 4890973,
-              "projectedTotal": 16.45
-            }
-          ],
-          "teamId": 1
-        },
-        {
-          "players": [
-            {
-              "defaultPositionId": 16,
-              "lineupSlotId": 20,
-              "playerId": -16009,
-              "projectedTotal": 3.94
-            },
-            {
-              "defaultPositionId": 16,
-              "lineupSlotId": 16,
-              "playerId": -16005,
-              "projectedTotal": 7.14
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 4,
-              "playerId": 15818,
-              "projectedTotal": 8.39
-            },
-            {
-              "defaultPositionId": 4,
-              "lineupSlotId": 20,
-              "playerId": 3121023,
-              "projectedTotal": 0.0
-            },
-            {
-              "defaultPositionId": 5,
-              "lineupSlotId": 17,
-              "playerId": 3917232,
-              "projectedTotal": 10.07
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 21,
-              "playerId": 4361529,
-              "projectedTotal": 10.4
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 4,
-              "playerId": 4429205,
-              "projectedTotal": 9.72
-            },
-            {
-              "defaultPositionId": 4,
-              "lineupSlotId": 20,
-              "playerId": 4430539,
-              "projectedTotal": 7.73
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 2,
-              "playerId": 4430807,
-              "projectedTotal": 17.99
-            },
-            {
-              "defaultPositionId": 1,
-              "lineupSlotId": 0,
-              "playerId": 4432577,
-              "projectedTotal": 18.89
-            },
-            {
-              "defaultPositionId": 4,
-              "lineupSlotId": 6,
-              "playerId": 4576297,
-              "projectedTotal": 8.55
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 2,
-              "playerId": 4596448,
-              "projectedTotal": 20.28
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 20,
-              "playerId": 4682745,
-              "projectedTotal": 11.86
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 23,
-              "playerId": 4685382,
-              "projectedTotal": 15.9
-            }
-          ],
-          "teamId": 2
-        },
-        {
-          "players": [
-            {
-              "defaultPositionId": 16,
-              "lineupSlotId": 16,
-              "playerId": -16026,
-              "projectedTotal": 8.02
-            },
-            {
-              "defaultPositionId": 5,
-              "lineupSlotId": 17,
-              "playerId": 2985659,
-              "projectedTotal": 8.62
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 20,
-              "playerId": 4241389,
-              "projectedTotal": 0.0
-            },
-            {
-              "defaultPositionId": 4,
-              "lineupSlotId": 20,
-              "playerId": 4361307,
-              "projectedTotal": 0.0
-            },
-            {
-              "defaultPositionId": 4,
-              "lineupSlotId": 6,
-              "playerId": 4361411,
-              "projectedTotal": 6.63
-            },
-            {
-              "defaultPositionId": 1,
-              "lineupSlotId": 0,
-              "playerId": 4361741,
-              "projectedTotal": 19.97
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 2,
-              "playerId": 4429059,
-              "projectedTotal": 10.14
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 2,
-              "playerId": 4568490,
-              "projectedTotal": 11.05
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 4,
-              "playerId": 4569618,
-              "projectedTotal": 13.01
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 4,
-              "playerId": 4685278,
-              "projectedTotal": 12.77
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 20,
-              "playerId": 4685702,
-              "projectedTotal": 0.0
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 20,
-              "playerId": 4696044,
-              "projectedTotal": 5.27
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 23,
-              "playerId": 4912274,
-              "projectedTotal": 16.78
-            }
-          ],
-          "teamId": 3
-        },
-        {
-          "players": [
-            {
-              "defaultPositionId": 16,
-              "lineupSlotId": 16,
-              "playerId": -16023,
-              "projectedTotal": 6.03
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 21,
-              "playerId": 16800,
-              "projectedTotal": 0.0
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 20,
-              "playerId": 2977187,
-              "projectedTotal": 5.04
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 20,
-              "playerId": 2991662,
-              "projectedTotal": 8.84
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 23,
-              "playerId": 3068267,
-              "projectedTotal": 7.52
-            },
-            {
-              "defaultPositionId": 1,
-              "lineupSlotId": 0,
-              "playerId": 3918298,
-              "projectedTotal": 19.26
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 2,
-              "playerId": 3929630,
-              "projectedTotal": 13.32
-            },
-            {
-              "defaultPositionId": 4,
-              "lineupSlotId": 20,
-              "playerId": 3929645,
-              "projectedTotal": 4.59
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 4,
-              "playerId": 4262921,
-              "projectedTotal": 19.79
-            },
-            {
-              "defaultPositionId": 4,
-              "lineupSlotId": 6,
-              "playerId": 4360248,
-              "projectedTotal": 7.12
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 2,
-              "playerId": 4569987,
-              "projectedTotal": 12.92
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 20,
-              "playerId": 4683062,
-              "projectedTotal": 5.96
-            },
-            {
-              "defaultPositionId": 5,
-              "lineupSlotId": 17,
-              "playerId": 4689936,
-              "projectedTotal": 11.08
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 4,
-              "playerId": 4701936,
-              "projectedTotal": 16.66
-            }
-          ],
-          "teamId": 8
-        },
-        {
-          "players": [
-            {
-              "defaultPositionId": 16,
-              "lineupSlotId": 16,
-              "playerId": -16013,
-              "projectedTotal": 6.17
-            },
-            {
-              "defaultPositionId": 1,
-              "lineupSlotId": 20,
-              "playerId": 12483,
-              "projectedTotal": 12.67
-            },
-            {
-              "defaultPositionId": 1,
-              "lineupSlotId": 0,
-              "playerId": 3046779,
-              "projectedTotal": 22.13
-            },
-            {
-              "defaultPositionId": 4,
-              "lineupSlotId": 6,
-              "playerId": 3117256,
-              "projectedTotal": 5.33
-            },
-            {
-              "defaultPositionId": 5,
-              "lineupSlotId": 17,
-              "playerId": 3124679,
-              "projectedTotal": 10.7
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 21,
-              "playerId": 3126486,
-              "projectedTotal": 12.28
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 2,
-              "playerId": 4239996,
-              "projectedTotal": 12.34
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 20,
-              "playerId": 4361579,
-              "projectedTotal": 0.0
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 4,
-              "playerId": 4362628,
-              "projectedTotal": 20.37
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 20,
-              "playerId": 4426354,
-              "projectedTotal": 0.0
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 4,
-              "playerId": 4426388,
-              "projectedTotal": 14.58
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 23,
-              "playerId": 4429096,
-              "projectedTotal": 17.2
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 2,
-              "playerId": 4569173,
-              "projectedTotal": 16.5
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 20,
-              "playerId": 4575131,
-              "projectedTotal": 10.25
-            }
-          ],
-          "teamId": 9
-        },
-        {
-          "players": [
-            {
-              "defaultPositionId": 16,
-              "lineupSlotId": 16,
-              "playerId": -16002,
-              "projectedTotal": 5.65
-            },
-            {
-              "defaultPositionId": 5,
-              "lineupSlotId": 20,
-              "playerId": 3953687,
-              "projectedTotal": 0.0
-            },
-            {
-              "defaultPositionId": 1,
-              "lineupSlotId": 20,
-              "playerId": 4036378,
-              "projectedTotal": 15.75
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 2,
-              "playerId": 4038815,
-              "projectedTotal": 7.08
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 4,
-              "playerId": 4239993,
-              "projectedTotal": 13.3
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 20,
-              "playerId": 4241463,
-              "projectedTotal": 6.1
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 23,
-              "playerId": 4360569,
-              "projectedTotal": 10.16
-            },
-            {
-              "defaultPositionId": 1,
-              "lineupSlotId": 0,
-              "playerId": 4360698,
-              "projectedTotal": 17.53
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 2,
-              "playerId": 4427366,
-              "projectedTotal": 12.63
-            },
-            {
-              "defaultPositionId": 4,
-              "lineupSlotId": 6,
-              "playerId": 4430027,
-              "projectedTotal": 12.39
-            },
-            {
-              "defaultPositionId": 5,
-              "lineupSlotId": 17,
-              "playerId": 4571557,
-              "projectedTotal": 10.13
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 4,
-              "playerId": 4710855,
-              "projectedTotal": 9.19
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 20,
-              "playerId": 4711533,
-              "projectedTotal": 0.0
-            }
-          ],
-          "teamId": 11
-        },
-        {
-          "players": [
-            {
-              "defaultPositionId": 16,
-              "lineupSlotId": 16,
-              "playerId": -16016,
-              "projectedTotal": 7.49
-            },
-            {
-              "defaultPositionId": 1,
-              "lineupSlotId": 0,
-              "playerId": 14880,
-              "projectedTotal": 15.88
-            },
-            {
-              "defaultPositionId": 4,
-              "lineupSlotId": 6,
-              "playerId": 15847,
-              "projectedTotal": 10.89
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 4,
-              "playerId": 16737,
-              "projectedTotal": 14.42
-            },
-            {
-              "defaultPositionId": 1,
-              "lineupSlotId": 20,
-              "playerId": 2577417,
-              "projectedTotal": 0.0
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 20,
-              "playerId": 3128429,
-              "projectedTotal": 6.63
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 20,
-              "playerId": 3915416,
-              "projectedTotal": 12.09
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 2,
-              "playerId": 4241416,
-              "projectedTotal": 22.57
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 23,
-              "playerId": 4248528,
-              "projectedTotal": 14.35
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 20,
-              "playerId": 4362619,
-              "projectedTotal": 0.0
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 4,
-              "playerId": 4373678,
-              "projectedTotal": 10.24
-            },
-            {
-              "defaultPositionId": 5,
-              "lineupSlotId": 17,
-              "playerId": 4568263,
-              "projectedTotal": 7.64
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 2,
-              "playerId": 4569682,
-              "projectedTotal": 7.01
-            }
-          ],
-          "teamId": 12
-        },
-        {
-          "players": [
-            {
-              "defaultPositionId": 16,
-              "lineupSlotId": 20,
-              "playerId": -16014,
-              "projectedTotal": 3.7
-            },
-            {
-              "defaultPositionId": 16,
-              "lineupSlotId": 16,
-              "playerId": -16003,
-              "projectedTotal": 8.24
-            },
-            {
-              "defaultPositionId": 4,
-              "lineupSlotId": 6,
-              "playerId": 3040151,
-              "projectedTotal": 13.44
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 2,
-              "playerId": 3043078,
-              "projectedTotal": 16.53
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 2,
-              "playerId": 4242335,
-              "projectedTotal": 17.13
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 20,
-              "playerId": 4373626,
-              "projectedTotal": 0.0
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 21,
-              "playerId": 4432620,
-              "projectedTotal": 0.0
-            },
-            {
-              "defaultPositionId": 1,
-              "lineupSlotId": 20,
-              "playerId": 4433970,
-              "projectedTotal": 12.58
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 4,
-              "playerId": 4567750,
-              "projectedTotal": 11.58
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 4,
-              "playerId": 4685472,
-              "projectedTotal": 14.89
-            },
-            {
-              "defaultPositionId": 1,
-              "lineupSlotId": 0,
-              "playerId": 4685720,
-              "projectedTotal": 17.68
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 23,
-              "playerId": 4695883,
-              "projectedTotal": 11.17
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 20,
-              "playerId": 4887558,
-              "projectedTotal": 8.03
-            },
-            {
-              "defaultPositionId": 5,
-              "lineupSlotId": 17,
-              "playerId": 5081335,
-              "projectedTotal": 9.8
-            }
-          ],
-          "teamId": 13
-        },
-        {
-          "players": [
-            {
-              "defaultPositionId": 16,
-              "lineupSlotId": 16,
-              "playerId": -16034,
-              "projectedTotal": 5.42
-            },
-            {
-              "defaultPositionId": 1,
-              "lineupSlotId": 0,
-              "playerId": 4360310,
-              "projectedTotal": 15.39
-            },
-            {
-              "defaultPositionId": 4,
-              "lineupSlotId": 6,
-              "playerId": 4360635,
-              "projectedTotal": 8.41
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 2,
-              "playerId": 4362238,
-              "projectedTotal": 12.36
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 20,
-              "playerId": 4372016,
-              "projectedTotal": 9.65
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 2,
-              "playerId": 4379399,
-              "projectedTotal": 17.5
-            },
-            {
-              "defaultPositionId": 4,
-              "lineupSlotId": 23,
-              "playerId": 4385690,
-              "projectedTotal": 7.55
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 4,
-              "playerId": 4612826,
-              "projectedTotal": 11.94
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 20,
-              "playerId": 4685261,
-              "projectedTotal": 6.05
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 4,
-              "playerId": 4869645,
-              "projectedTotal": 10.26
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 20,
-              "playerId": 4883647,
-              "projectedTotal": 8.43
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 20,
-              "playerId": 5081397,
-              "projectedTotal": 13.36
-            },
-            {
-              "defaultPositionId": 5,
-              "lineupSlotId": 17,
-              "playerId": 5082424,
-              "projectedTotal": 8.52
-            }
-          ],
-          "teamId": 15
-        },
-        {
-          "players": [
-            {
-              "defaultPositionId": 16,
-              "lineupSlotId": 16,
-              "playerId": -16030,
-              "projectedTotal": 6.81
-            },
-            {
-              "defaultPositionId": 16,
-              "lineupSlotId": 20,
-              "playerId": -16012,
-              "projectedTotal": 5.34
-            },
-            {
-              "defaultPositionId": 16,
-              "lineupSlotId": 20,
-              "playerId": -16004,
-              "projectedTotal": 3.36
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 2,
-              "playerId": 3117251,
-              "projectedTotal": 18.68
-            },
-            {
-              "defaultPositionId": 1,
-              "lineupSlotId": 0,
-              "playerId": 3139477,
-              "projectedTotal": 17.31
-            },
-            {
-              "defaultPositionId": 4,
-              "lineupSlotId": 6,
-              "playerId": 4036133,
-              "projectedTotal": 11.57
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 20,
-              "playerId": 4047650,
-              "projectedTotal": 9.9
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 4,
-              "playerId": 4241478,
-              "projectedTotal": 17.9
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 4,
-              "playerId": 4258173,
-              "projectedTotal": 14.12
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 20,
-              "playerId": 4259545,
-              "projectedTotal": 0.0
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 21,
-              "playerId": 4432710,
-              "projectedTotal": 0.0
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 2,
-              "playerId": 4601080,
-              "projectedTotal": 8.77
-            },
-            {
-              "defaultPositionId": 5,
-              "lineupSlotId": 17,
-              "playerId": 4686361,
-              "projectedTotal": 10.41
-            },
-            {
-              "defaultPositionId": 4,
-              "lineupSlotId": 23,
-              "playerId": 5083076,
-              "projectedTotal": 11.14
-            }
-          ],
-          "teamId": 16
-        },
-        {
-          "players": [
-            {
-              "defaultPositionId": 16,
-              "lineupSlotId": 16,
-              "playerId": -16008,
-              "projectedTotal": 5.48
-            },
-            {
-              "defaultPositionId": 1,
-              "lineupSlotId": 20,
-              "playerId": 3052587,
-              "projectedTotal": 14.77
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 2,
-              "playerId": 3916148,
-              "projectedTotal": 16.99
-            },
-            {
-              "defaultPositionId": 1,
-              "lineupSlotId": 21,
-              "playerId": 3916387,
-              "projectedTotal": 0.0
-            },
-            {
-              "defaultPositionId": 5,
-              "lineupSlotId": 17,
-              "playerId": 4360234,
-              "projectedTotal": 7.39
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 4,
-              "playerId": 4361370,
-              "projectedTotal": 13.99
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 20,
-              "playerId": 4429795,
-              "projectedTotal": 0.0
-            },
-            {
-              "defaultPositionId": 1,
-              "lineupSlotId": 0,
-              "playerId": 4432762,
-              "projectedTotal": 16.8
-            },
-            {
-              "defaultPositionId": 4,
-              "lineupSlotId": 6,
-              "playerId": 4572680,
-              "projectedTotal": 7.76
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 4,
-              "playerId": 4595348,
-              "projectedTotal": 13.81
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 2,
-              "playerId": 4685247,
-              "projectedTotal": 9.14
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 20,
-              "playerId": 4870653,
-              "projectedTotal": 12.02
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 23,
-              "playerId": 4871023,
-              "projectedTotal": 15.1
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 20,
-              "playerId": 4880281,
-              "projectedTotal": 7.81
-            }
-          ],
-          "teamId": 17
-        },
-        {
-          "players": [
-            {
-              "defaultPositionId": 16,
-              "lineupSlotId": 16,
-              "playerId": -16033,
-              "projectedTotal": 5.43
-            },
-            {
-              "defaultPositionId": 5,
-              "lineupSlotId": 17,
-              "playerId": 17427,
-              "projectedTotal": 9.47
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 20,
-              "playerId": 3916433,
-              "projectedTotal": 12.54
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 2,
-              "playerId": 4047365,
-              "projectedTotal": 15.57
-            },
-            {
-              "defaultPositionId": 1,
-              "lineupSlotId": 0,
-              "playerId": 4426348,
-              "projectedTotal": 17.79
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 4,
-              "playerId": 4426502,
-              "projectedTotal": 13.45
-            },
-            {
-              "defaultPositionId": 4,
-              "lineupSlotId": 6,
-              "playerId": 4432665,
-              "projectedTotal": 15.71
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 20,
-              "playerId": 4432708,
-              "projectedTotal": 9.47
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 2,
-              "playerId": 4596334,
-              "projectedTotal": 9.2
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 20,
-              "playerId": 4597500,
-              "projectedTotal": 9.78
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 23,
-              "playerId": 4688813,
-              "projectedTotal": 10.94
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 4,
-              "playerId": 4832800,
-              "projectedTotal": 11.19
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 20,
-              "playerId": 4882093,
-              "projectedTotal": 12.32
-            }
-          ],
-          "teamId": 18
-        },
-        {
-          "players": [
-            {
-              "defaultPositionId": 16,
-              "lineupSlotId": 16,
-              "playerId": -16007,
-              "projectedTotal": 5.73
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 4,
-              "playerId": 2976212,
-              "projectedTotal": 10.53
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 20,
-              "playerId": 3116389,
-              "projectedTotal": 7.86
-            },
-            {
-              "defaultPositionId": 5,
-              "lineupSlotId": 17,
-              "playerId": 3150744,
-              "projectedTotal": 8.41
-            },
-            {
-              "defaultPositionId": 1,
-              "lineupSlotId": 0,
-              "playerId": 3915511,
-              "projectedTotal": 18.57
-            },
-            {
-              "defaultPositionId": 4,
-              "lineupSlotId": 6,
-              "playerId": 4361050,
-              "projectedTotal": 11.3
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 4,
-              "playerId": 4374302,
-              "projectedTotal": 22.21
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 20,
-              "playerId": 4427095,
-              "projectedTotal": 8.32
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 2,
-              "playerId": 4567048,
-              "projectedTotal": 21.98
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 23,
-              "playerId": 4608686,
-              "projectedTotal": 17.5
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 20,
-              "playerId": 4635008,
-              "projectedTotal": 0.0
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 20,
-              "playerId": 4686658,
-              "projectedTotal": 7.32
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 2,
-              "playerId": 4696981,
-              "projectedTotal": 8.47
-            }
-          ],
-          "teamId": 19
-        },
-        {
-          "players": [
-            {
-              "defaultPositionId": 16,
-              "lineupSlotId": 16,
-              "playerId": -16027,
-              "projectedTotal": 6.08
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 2,
-              "playerId": 3042519,
-              "projectedTotal": 10.71
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 20,
-              "playerId": 3116385,
-              "projectedTotal": null
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 20,
-              "playerId": 4038441,
-              "projectedTotal": 10.25
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 21,
-              "playerId": 4047646,
-              "projectedTotal": 0.0
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 20,
-              "playerId": 4241985,
-              "projectedTotal": 3.44
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 2,
-              "playerId": 4430737,
-              "projectedTotal": 12.18
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 4,
-              "playerId": 4430878,
-              "projectedTotal": 19.81
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 4,
-              "playerId": 4431299,
-              "projectedTotal": 13.07
-            },
-            {
-              "defaultPositionId": 4,
-              "lineupSlotId": 6,
-              "playerId": 4431459,
-              "projectedTotal": 8.87
-            },
-            {
-              "defaultPositionId": 5,
-              "lineupSlotId": 17,
-              "playerId": 4567104,
-              "projectedTotal": 10.04
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 23,
-              "playerId": 4600981,
-              "projectedTotal": 9.8
-            },
-            {
-              "defaultPositionId": 1,
-              "lineupSlotId": 0,
-              "playerId": 4688380,
-              "projectedTotal": 16.4
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 20,
-              "playerId": 5081432,
-              "projectedTotal": 0.0
-            }
-          ],
-          "teamId": 20
-        }
-      ]
-    },
-    {
       "matchupPeriodId": 15,
       "scoringPeriodId": 15,
       "teams": [
@@ -1227,53 +11,53 @@
               "defaultPositionId": 16,
               "lineupSlotId": 16,
               "playerId": -16025,
-              "projectedTotal": 8.84
+              "projectedTotal": 8.89
             },
             {
               "defaultPositionId": 5,
               "lineupSlotId": 17,
               "playerId": 2971573,
-              "projectedTotal": 10.45
+              "projectedTotal": 10.28
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4426385,
-              "projectedTotal": 19.82
+              "projectedTotal": 19.76
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4428331,
-              "projectedTotal": 9.64
+              "projectedTotal": 9.55
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4429615,
-              "projectedTotal": 13.88
+              "projectedTotal": 13.95
             },
             {
               "defaultPositionId": 1,
               "lineupSlotId": 0,
               "playerId": 4431611,
-              "projectedTotal": 16.09
+              "projectedTotal": 16.78
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 4569559,
-              "projectedTotal": 7.68
+              "projectedTotal": 7.78
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4702555,
-              "projectedTotal": 17.7
+              "projectedTotal": 18.25
             },
             {
               "defaultPositionId": 4,
-              "lineupSlotId": 6,
+              "lineupSlotId": 21,
               "playerId": 4723086,
               "projectedTotal": 0.0
             },
@@ -1281,31 +65,31 @@
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 4723820,
-              "projectedTotal": 8.7
+              "projectedTotal": 8.8
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 20,
               "playerId": 4832955,
-              "projectedTotal": 6.15
+              "projectedTotal": 6.1
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 4870795,
-              "projectedTotal": 7.22
+              "projectedTotal": 7.14
             },
             {
               "defaultPositionId": 2,
-              "lineupSlotId": 21,
+              "lineupSlotId": 20,
               "playerId": 4870808,
-              "projectedTotal": 11.04
+              "projectedTotal": 11.01
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 23,
               "playerId": 4890973,
-              "projectedTotal": 15.25
+              "projectedTotal": 15.12
             }
           ],
           "teamId": 1
@@ -1316,85 +100,73 @@
               "defaultPositionId": 16,
               "lineupSlotId": 16,
               "playerId": -16009,
-              "projectedTotal": 7.36
-            },
-            {
-              "defaultPositionId": 16,
-              "lineupSlotId": 20,
-              "playerId": -16005,
-              "projectedTotal": 7.41
+              "projectedTotal": 6.94
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 15818,
-              "projectedTotal": 7.67
+              "projectedTotal": 7.54
             },
             {
               "defaultPositionId": 4,
               "lineupSlotId": 20,
               "playerId": 3121023,
-              "projectedTotal": 6.96
+              "projectedTotal": 6.9
             },
             {
               "defaultPositionId": 5,
               "lineupSlotId": 17,
               "playerId": 3917232,
-              "projectedTotal": 9.04
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 21,
-              "playerId": 4361529,
-              "projectedTotal": 1.86
+              "projectedTotal": 9.46
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4429205,
-              "projectedTotal": 9.18
+              "projectedTotal": 9.14
             },
             {
               "defaultPositionId": 4,
               "lineupSlotId": 20,
               "playerId": 4430539,
-              "projectedTotal": 7.46
+              "projectedTotal": 6.72
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4430807,
-              "projectedTotal": 19.22
+              "projectedTotal": 19.42
             },
             {
               "defaultPositionId": 1,
               "lineupSlotId": 0,
               "playerId": 4432577,
-              "projectedTotal": 15.94
+              "projectedTotal": 15.32
             },
             {
               "defaultPositionId": 4,
               "lineupSlotId": 6,
               "playerId": 4576297,
-              "projectedTotal": 8.3
+              "projectedTotal": 8.23
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4596448,
-              "projectedTotal": 22.22
+              "projectedTotal": 21.71
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 20,
               "playerId": 4682745,
-              "projectedTotal": 4.05
+              "projectedTotal": 4.19
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 23,
               "playerId": 4685382,
-              "projectedTotal": 11.37
+              "projectedTotal": 11.0
             }
           ],
           "teamId": 2
@@ -1405,79 +177,73 @@
               "defaultPositionId": 16,
               "lineupSlotId": 16,
               "playerId": -16026,
-              "projectedTotal": 9.28
+              "projectedTotal": 9.3
             },
             {
               "defaultPositionId": 5,
               "lineupSlotId": 17,
               "playerId": 2985659,
-              "projectedTotal": 9.25
+              "projectedTotal": 9.42
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4241389,
-              "projectedTotal": 20.25
+              "projectedTotal": 20.36
             },
             {
               "defaultPositionId": 4,
               "lineupSlotId": 6,
               "playerId": 4361307,
-              "projectedTotal": 15.2
+              "projectedTotal": 15.24
             },
             {
               "defaultPositionId": 4,
               "lineupSlotId": 20,
               "playerId": 4361411,
-              "projectedTotal": 7.38
+              "projectedTotal": 7.62
             },
             {
               "defaultPositionId": 1,
               "lineupSlotId": 0,
               "playerId": 4361741,
-              "projectedTotal": 23.61
+              "projectedTotal": 22.98
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 20,
               "playerId": 4429059,
-              "projectedTotal": 9.34
+              "projectedTotal": 9.05
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4568490,
-              "projectedTotal": 11.98
+              "projectedTotal": 12.07
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4569618,
-              "projectedTotal": 13.12
+              "projectedTotal": 13.26
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 23,
               "playerId": 4685278,
-              "projectedTotal": 12.1
+              "projectedTotal": 12.34
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4685702,
-              "projectedTotal": 13.42
+              "projectedTotal": 14.1
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 20,
               "playerId": 4696044,
-              "projectedTotal": 6.08
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 20,
-              "playerId": 4912274,
-              "projectedTotal": 2.52
+              "projectedTotal": 5.99
             }
           ],
           "teamId": 3
@@ -1488,7 +254,7 @@
               "defaultPositionId": 16,
               "lineupSlotId": 16,
               "playerId": -16023,
-              "projectedTotal": 7.5
+              "projectedTotal": 7.42
             },
             {
               "defaultPositionId": 3,
@@ -1500,73 +266,73 @@
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 2977187,
-              "projectedTotal": 5.9
+              "projectedTotal": 5.86
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 2991662,
-              "projectedTotal": 7.81
+              "projectedTotal": 7.78
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 23,
               "playerId": 3068267,
-              "projectedTotal": 7.65
+              "projectedTotal": 7.77
             },
             {
               "defaultPositionId": 1,
               "lineupSlotId": 0,
               "playerId": 3918298,
-              "projectedTotal": 19.79
+              "projectedTotal": 21.48
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 3929630,
-              "projectedTotal": 8.55
+              "projectedTotal": 8.3
             },
             {
               "defaultPositionId": 4,
               "lineupSlotId": 20,
               "playerId": 3929645,
-              "projectedTotal": 6.6
+              "projectedTotal": 6.68
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4262921,
-              "projectedTotal": 20.41
+              "projectedTotal": 20.3
             },
             {
               "defaultPositionId": 4,
               "lineupSlotId": 6,
               "playerId": 4360248,
-              "projectedTotal": 7.97
+              "projectedTotal": 7.85
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4569987,
-              "projectedTotal": 14.52
+              "projectedTotal": 15.55
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 4683062,
-              "projectedTotal": 5.39
+              "projectedTotal": 5.33
             },
             {
               "defaultPositionId": 5,
               "lineupSlotId": 17,
               "playerId": 4689936,
-              "projectedTotal": 8.78
+              "projectedTotal": 8.59
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4701936,
-              "projectedTotal": 17.9
+              "projectedTotal": 18.02
             }
           ],
           "teamId": 8
@@ -1577,85 +343,85 @@
               "defaultPositionId": 16,
               "lineupSlotId": 16,
               "playerId": -16013,
-              "projectedTotal": 3.58
+              "projectedTotal": 3.4
             },
             {
               "defaultPositionId": 1,
               "lineupSlotId": 0,
               "playerId": 12483,
-              "projectedTotal": 15.69
+              "projectedTotal": 15.63
             },
             {
               "defaultPositionId": 1,
               "lineupSlotId": 20,
               "playerId": 3046779,
-              "projectedTotal": 15.54
+              "projectedTotal": 15.02
             },
             {
               "defaultPositionId": 4,
               "lineupSlotId": 6,
               "playerId": 3117256,
-              "projectedTotal": 6.01
+              "projectedTotal": 5.96
             },
             {
               "defaultPositionId": 5,
               "lineupSlotId": 17,
               "playerId": 3124679,
-              "projectedTotal": 13.09
+              "projectedTotal": 13.2
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 21,
               "playerId": 3126486,
-              "projectedTotal": 14.56
+              "projectedTotal": 14.33
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 20,
               "playerId": 4239996,
-              "projectedTotal": 12.43
+              "projectedTotal": 12.66
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4361579,
-              "projectedTotal": 15.3
+              "projectedTotal": 15.51
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4362628,
-              "projectedTotal": 21.41
+              "projectedTotal": 21.54
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4426354,
-              "projectedTotal": 13.91
+              "projectedTotal": 13.99
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 4426388,
-              "projectedTotal": 12.42
+              "projectedTotal": 12.25
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4429096,
-              "projectedTotal": 19.58
+              "projectedTotal": 19.46
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 20,
               "playerId": 4569173,
-              "projectedTotal": 13.44
+              "projectedTotal": 13.47
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 23,
               "playerId": 4575131,
-              "projectedTotal": 13.3
+              "projectedTotal": 13.61
             }
           ],
           "teamId": 9
@@ -1666,67 +432,67 @@
               "defaultPositionId": 16,
               "lineupSlotId": 16,
               "playerId": -16002,
-              "projectedTotal": 5.46
+              "projectedTotal": 5.29
             },
             {
               "defaultPositionId": 5,
               "lineupSlotId": 17,
               "playerId": 3953687,
-              "projectedTotal": 8.96
+              "projectedTotal": 9.03
             },
             {
               "defaultPositionId": 1,
               "lineupSlotId": 0,
               "playerId": 4036378,
-              "projectedTotal": 20.25
+              "projectedTotal": 20.3
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 20,
               "playerId": 4038815,
-              "projectedTotal": 7.98
+              "projectedTotal": 7.79
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4239993,
-              "projectedTotal": 14.93
+              "projectedTotal": 15.02
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 23,
               "playerId": 4241463,
-              "projectedTotal": 5.34
+              "projectedTotal": 5.45
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 20,
               "playerId": 4360569,
-              "projectedTotal": 8.95
+              "projectedTotal": 9.0
             },
             {
               "defaultPositionId": 1,
               "lineupSlotId": 20,
               "playerId": 4360698,
-              "projectedTotal": 11.27
+              "projectedTotal": 10.84
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4427366,
-              "projectedTotal": 13.64
+              "projectedTotal": 13.81
             },
             {
               "defaultPositionId": 4,
               "lineupSlotId": 6,
               "playerId": 4430027,
-              "projectedTotal": 9.65
+              "projectedTotal": 9.55
             },
             {
               "defaultPositionId": 5,
               "lineupSlotId": 20,
               "playerId": 4571557,
-              "projectedTotal": 11.44
+              "projectedTotal": 11.54
             },
             {
               "defaultPositionId": 3,
@@ -1738,7 +504,7 @@
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4711533,
-              "projectedTotal": 13.06
+              "projectedTotal": 13.58
             }
           ],
           "teamId": 11
@@ -1749,55 +515,55 @@
               "defaultPositionId": 16,
               "lineupSlotId": 16,
               "playerId": -16016,
-              "projectedTotal": 4.63
+              "projectedTotal": 5.08
             },
             {
               "defaultPositionId": 1,
               "lineupSlotId": 0,
               "playerId": 14880,
-              "projectedTotal": 14.38
+              "projectedTotal": 14.36
             },
             {
               "defaultPositionId": 4,
               "lineupSlotId": 6,
               "playerId": 15847,
-              "projectedTotal": 11.67
+              "projectedTotal": 11.58
             },
             {
               "defaultPositionId": 3,
-              "lineupSlotId": 4,
+              "lineupSlotId": 20,
               "playerId": 16737,
-              "projectedTotal": 14.64
+              "projectedTotal": 14.39
             },
             {
               "defaultPositionId": 1,
               "lineupSlotId": 20,
               "playerId": 2577417,
-              "projectedTotal": 16.32
+              "projectedTotal": 16.6
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 3128429,
-              "projectedTotal": 8.08
+              "projectedTotal": 8.17
             },
             {
               "defaultPositionId": 3,
-              "lineupSlotId": 20,
+              "lineupSlotId": 4,
               "playerId": 3915416,
-              "projectedTotal": 12.63
+              "projectedTotal": 12.98
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4241416,
-              "projectedTotal": 21.92
+              "projectedTotal": 21.95
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 23,
               "playerId": 4248528,
-              "projectedTotal": 16.51
+              "projectedTotal": 16.62
             },
             {
               "defaultPositionId": 2,
@@ -1809,19 +575,19 @@
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4373678,
-              "projectedTotal": 11.19
+              "projectedTotal": 11.5
             },
             {
               "defaultPositionId": 5,
               "lineupSlotId": 17,
               "playerId": 4568263,
-              "projectedTotal": 7.84
+              "projectedTotal": 7.86
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4569682,
-              "projectedTotal": 5.01
+              "projectedTotal": 5.13
             }
           ],
           "teamId": 12
@@ -1832,85 +598,85 @@
               "defaultPositionId": 16,
               "lineupSlotId": 20,
               "playerId": -16014,
-              "projectedTotal": 5.53
+              "projectedTotal": 5.41
             },
             {
               "defaultPositionId": 16,
               "lineupSlotId": 16,
               "playerId": -16003,
-              "projectedTotal": 4.67
+              "projectedTotal": 4.14
             },
             {
               "defaultPositionId": 4,
               "lineupSlotId": 6,
               "playerId": 3040151,
-              "projectedTotal": 14.3
+              "projectedTotal": 14.09
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 3043078,
-              "projectedTotal": 12.51
+              "projectedTotal": 13.37
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4242335,
-              "projectedTotal": 19.29
+              "projectedTotal": 19.57
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 20,
               "playerId": 4373626,
-              "projectedTotal": 9.73
+              "projectedTotal": 9.68
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 21,
               "playerId": 4432620,
-              "projectedTotal": 15.06
+              "projectedTotal": 14.74
             },
             {
               "defaultPositionId": 1,
               "lineupSlotId": 20,
               "playerId": 4433970,
-              "projectedTotal": 13.9
+              "projectedTotal": 14.11
             },
             {
               "defaultPositionId": 3,
-              "lineupSlotId": 4,
+              "lineupSlotId": 23,
               "playerId": 4567750,
-              "projectedTotal": 12.05
+              "projectedTotal": 11.85
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4685472,
-              "projectedTotal": 14.6
+              "projectedTotal": 14.65
             },
             {
               "defaultPositionId": 1,
               "lineupSlotId": 0,
               "playerId": 4685720,
-              "projectedTotal": 16.92
+              "projectedTotal": 16.99
             },
             {
               "defaultPositionId": 3,
-              "lineupSlotId": 23,
+              "lineupSlotId": 4,
               "playerId": 4695883,
-              "projectedTotal": 12.67
+              "projectedTotal": 12.72
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 20,
               "playerId": 4887558,
-              "projectedTotal": 7.62
+              "projectedTotal": 7.6
             },
             {
               "defaultPositionId": 5,
               "lineupSlotId": 17,
               "playerId": 5081335,
-              "projectedTotal": 10.75
+              "projectedTotal": 10.83
             }
           ],
           "teamId": 13
@@ -1921,79 +687,79 @@
               "defaultPositionId": 16,
               "lineupSlotId": 16,
               "playerId": -16034,
-              "projectedTotal": 4.63
+              "projectedTotal": 4.79
             },
             {
               "defaultPositionId": 1,
               "lineupSlotId": 0,
               "playerId": 4360310,
-              "projectedTotal": 16.88
+              "projectedTotal": 16.43
             },
             {
               "defaultPositionId": 4,
               "lineupSlotId": 6,
               "playerId": 4360635,
-              "projectedTotal": 9.14
+              "projectedTotal": 9.23
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4362238,
-              "projectedTotal": 15.28
+              "projectedTotal": 15.39
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 4372016,
-              "projectedTotal": 9.15
+              "projectedTotal": 9.24
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4379399,
-              "projectedTotal": 16.92
+              "projectedTotal": 17.84
             },
             {
               "defaultPositionId": 4,
               "lineupSlotId": 23,
               "playerId": 4385690,
-              "projectedTotal": 7.6
+              "projectedTotal": 7.77
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4612826,
-              "projectedTotal": 13.26
+              "projectedTotal": 12.99
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 4685261,
-              "projectedTotal": 6.81
+              "projectedTotal": 6.89
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4869645,
-              "projectedTotal": 10.64
+              "projectedTotal": 10.89
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 4883647,
-              "projectedTotal": 7.49
+              "projectedTotal": 7.46
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 20,
               "playerId": 5081397,
-              "projectedTotal": 8.64
+              "projectedTotal": 8.81
             },
             {
               "defaultPositionId": 5,
               "lineupSlotId": 17,
               "playerId": 5082424,
-              "projectedTotal": 8.68
+              "projectedTotal": 8.73
             }
           ],
           "teamId": 15
@@ -2004,61 +770,61 @@
               "defaultPositionId": 16,
               "lineupSlotId": 20,
               "playerId": -16030,
-              "projectedTotal": 6.1
+              "projectedTotal": 6.41
             },
             {
               "defaultPositionId": 16,
               "lineupSlotId": 16,
               "playerId": -16012,
-              "projectedTotal": 8.36
+              "projectedTotal": 8.34
             },
             {
               "defaultPositionId": 16,
               "lineupSlotId": 20,
               "playerId": -16004,
-              "projectedTotal": 4.87
+              "projectedTotal": 4.85
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 3117251,
-              "projectedTotal": 21.77
+              "projectedTotal": 21.43
             },
             {
               "defaultPositionId": 1,
               "lineupSlotId": 0,
               "playerId": 3139477,
-              "projectedTotal": 18.66
+              "projectedTotal": 18.19
             },
             {
               "defaultPositionId": 4,
               "lineupSlotId": 6,
               "playerId": 4036133,
-              "projectedTotal": 11.73
+              "projectedTotal": 11.66
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 4047650,
-              "projectedTotal": 11.22
+              "projectedTotal": 11.43
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4241478,
-              "projectedTotal": 14.22
+              "projectedTotal": 14.05
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4258173,
-              "projectedTotal": 12.4
+              "projectedTotal": 12.25
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4259545,
-              "projectedTotal": 13.94
+              "projectedTotal": 14.21
             },
             {
               "defaultPositionId": 2,
@@ -2070,19 +836,19 @@
               "defaultPositionId": 2,
               "lineupSlotId": 20,
               "playerId": 4601080,
-              "projectedTotal": 1.12
+              "projectedTotal": 1.19
             },
             {
               "defaultPositionId": 5,
               "lineupSlotId": 17,
               "playerId": 4686361,
-              "projectedTotal": 10.43
+              "projectedTotal": 10.2
             },
             {
               "defaultPositionId": 4,
               "lineupSlotId": 23,
               "playerId": 5083076,
-              "projectedTotal": 11.46
+              "projectedTotal": 11.66
             }
           ],
           "teamId": 16
@@ -2093,19 +859,19 @@
               "defaultPositionId": 16,
               "lineupSlotId": 20,
               "playerId": -16008,
-              "projectedTotal": 6.17
+              "projectedTotal": 6.0
             },
             {
               "defaultPositionId": 1,
-              "lineupSlotId": 20,
+              "lineupSlotId": 0,
               "playerId": 3052587,
-              "projectedTotal": 17.4
+              "projectedTotal": 18.04
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 3916148,
-              "projectedTotal": 20.23
+              "projectedTotal": 19.95
             },
             {
               "defaultPositionId": 1,
@@ -2117,61 +883,55 @@
               "defaultPositionId": 5,
               "lineupSlotId": 17,
               "playerId": 4360234,
-              "projectedTotal": 8.68
+              "projectedTotal": 8.77
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4361370,
-              "projectedTotal": 14.48
+              "projectedTotal": 14.66
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4429795,
-              "projectedTotal": 22.72
+              "projectedTotal": 22.18
             },
             {
               "defaultPositionId": 1,
-              "lineupSlotId": 0,
-              "playerId": 4432762,
-              "projectedTotal": 15.61
-            },
-            {
-              "defaultPositionId": 4,
               "lineupSlotId": 20,
-              "playerId": 4572680,
-              "projectedTotal": 0.0
+              "playerId": 4432762,
+              "projectedTotal": 16.42
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4595348,
-              "projectedTotal": 13.56
+              "projectedTotal": 13.72
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 20,
               "playerId": 4685247,
-              "projectedTotal": 10.84
+              "projectedTotal": 11.01
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 4870653,
-              "projectedTotal": 11.8
+              "projectedTotal": 12.06
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 23,
               "playerId": 4871023,
-              "projectedTotal": 16.88
+              "projectedTotal": 16.83
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 4880281,
-              "projectedTotal": 8.12
+              "projectedTotal": 8.23
             }
           ],
           "teamId": 17
@@ -2182,79 +942,79 @@
               "defaultPositionId": 16,
               "lineupSlotId": 16,
               "playerId": -16033,
-              "projectedTotal": 5.35
+              "projectedTotal": 5.32
             },
             {
               "defaultPositionId": 5,
               "lineupSlotId": 17,
               "playerId": 17427,
-              "projectedTotal": 9.23
+              "projectedTotal": 9.44
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 3916433,
-              "projectedTotal": 10.0
+              "projectedTotal": 10.26
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4047365,
-              "projectedTotal": 17.76
+              "projectedTotal": 17.71
             },
             {
               "defaultPositionId": 1,
               "lineupSlotId": 0,
               "playerId": 4426348,
-              "projectedTotal": 18.7
+              "projectedTotal": 18.89
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4426502,
-              "projectedTotal": 15.41
+              "projectedTotal": 15.15
             },
             {
               "defaultPositionId": 4,
               "lineupSlotId": 6,
               "playerId": 4432665,
-              "projectedTotal": 13.46
+              "projectedTotal": 13.42
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 23,
               "playerId": 4432708,
-              "projectedTotal": 9.11
+              "projectedTotal": 9.0
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 20,
               "playerId": 4596334,
-              "projectedTotal": 2.72
+              "projectedTotal": 2.68
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 4597500,
-              "projectedTotal": 9.95
+              "projectedTotal": 10.06
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 4688813,
-              "projectedTotal": 9.84
+              "projectedTotal": 9.74
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 4832800,
-              "projectedTotal": 10.79
+              "projectedTotal": 11.03
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4882093,
-              "projectedTotal": 15.16
+              "projectedTotal": 15.15
             }
           ],
           "teamId": 18
@@ -2265,79 +1025,79 @@
               "defaultPositionId": 16,
               "lineupSlotId": 16,
               "playerId": -16007,
-              "projectedTotal": 7.67
+              "projectedTotal": 7.64
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 2976212,
-              "projectedTotal": 10.96
+              "projectedTotal": 11.12
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 20,
               "playerId": 3116389,
-              "projectedTotal": 8.62
+              "projectedTotal": 8.73
             },
             {
               "defaultPositionId": 5,
               "lineupSlotId": 17,
               "playerId": 3150744,
-              "projectedTotal": 8.38
+              "projectedTotal": 8.41
             },
             {
               "defaultPositionId": 1,
               "lineupSlotId": 0,
               "playerId": 3915511,
-              "projectedTotal": 21.56
+              "projectedTotal": 21.88
             },
             {
               "defaultPositionId": 4,
               "lineupSlotId": 6,
               "playerId": 4361050,
-              "projectedTotal": 12.38
+              "projectedTotal": 12.52
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4374302,
-              "projectedTotal": 17.76
+              "projectedTotal": 17.56
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 4427095,
-              "projectedTotal": 7.36
+              "projectedTotal": 7.33
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4567048,
-              "projectedTotal": 23.02
+              "projectedTotal": 22.58
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 23,
               "playerId": 4608686,
-              "projectedTotal": 9.42
+              "projectedTotal": 9.6
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 4635008,
-              "projectedTotal": 4.15
+              "projectedTotal": 4.61
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 20,
               "playerId": 4686658,
-              "projectedTotal": 5.41
+              "projectedTotal": 5.31
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4696981,
-              "projectedTotal": 9.91
+              "projectedTotal": 9.92
             }
           ],
           "teamId": 19
@@ -2354,7 +1114,7 @@
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 3042519,
-              "projectedTotal": 10.33
+              "projectedTotal": 10.36
             },
             {
               "defaultPositionId": 2,
@@ -2366,61 +1126,55 @@
               "defaultPositionId": 2,
               "lineupSlotId": 20,
               "playerId": 4038441,
-              "projectedTotal": 8.41
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 21,
-              "playerId": 4047646,
-              "projectedTotal": 0.0
+              "projectedTotal": 8.14
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 20,
               "playerId": 4241985,
-              "projectedTotal": 4.33
+              "projectedTotal": 4.78
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4430737,
-              "projectedTotal": 14.4
+              "projectedTotal": 14.34
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4430878,
-              "projectedTotal": 21.19
+              "projectedTotal": 21.04
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4431299,
-              "projectedTotal": 12.55
+              "projectedTotal": 12.79
             },
             {
               "defaultPositionId": 4,
               "lineupSlotId": 6,
               "playerId": 4431459,
-              "projectedTotal": 10.2
+              "projectedTotal": 10.23
             },
             {
               "defaultPositionId": 5,
               "lineupSlotId": 17,
               "playerId": 4567104,
-              "projectedTotal": 10.24
+              "projectedTotal": 10.25
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 23,
               "playerId": 4600981,
-              "projectedTotal": 11.6
+              "projectedTotal": 11.7
             },
             {
               "defaultPositionId": 1,
               "lineupSlotId": 0,
               "playerId": 4688380,
-              "projectedTotal": 18.37
+              "projectedTotal": 18.09
             },
             {
               "defaultPositionId": 3,
@@ -2443,67 +1197,67 @@
               "defaultPositionId": 16,
               "lineupSlotId": 16,
               "playerId": -16025,
-              "projectedTotal": 4.53
+              "projectedTotal": 4.8
             },
             {
               "defaultPositionId": 5,
               "lineupSlotId": 17,
               "playerId": 2971573,
-              "projectedTotal": 10.92
+              "projectedTotal": 10.88
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4426385,
-              "projectedTotal": 16.34
+              "projectedTotal": 16.59
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4428331,
-              "projectedTotal": 9.59
+              "projectedTotal": 9.45
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4429615,
-              "projectedTotal": 14.24
+              "projectedTotal": 14.36
             },
             {
               "defaultPositionId": 1,
               "lineupSlotId": 0,
               "playerId": 4431611,
-              "projectedTotal": 17.82
+              "projectedTotal": 18.61
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 4569559,
-              "projectedTotal": 8.3
+              "projectedTotal": 8.39
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4702555,
-              "projectedTotal": 14.81
+              "projectedTotal": 15.23
             },
             {
               "defaultPositionId": 4,
-              "lineupSlotId": 6,
+              "lineupSlotId": 21,
               "playerId": 4723086,
-              "projectedTotal": 9.63
+              "projectedTotal": 9.79
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 4723820,
-              "projectedTotal": 8.64
+              "projectedTotal": 8.53
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 20,
               "playerId": 4832955,
-              "projectedTotal": 5.86
+              "projectedTotal": 5.78
             },
             {
               "defaultPositionId": 3,
@@ -2513,15 +1267,15 @@
             },
             {
               "defaultPositionId": 2,
-              "lineupSlotId": 21,
+              "lineupSlotId": 20,
               "playerId": 4870808,
-              "projectedTotal": 12.18
+              "projectedTotal": 12.22
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 23,
               "playerId": 4890973,
-              "projectedTotal": 18.49
+              "projectedTotal": 18.65
             }
           ],
           "teamId": 1
@@ -2532,85 +1286,73 @@
               "defaultPositionId": 16,
               "lineupSlotId": 16,
               "playerId": -16009,
-              "projectedTotal": 3.76
-            },
-            {
-              "defaultPositionId": 16,
-              "lineupSlotId": 20,
-              "playerId": -16005,
-              "projectedTotal": 7.01
+              "projectedTotal": 3.7
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 15818,
-              "projectedTotal": 6.8
+              "projectedTotal": 6.76
             },
             {
               "defaultPositionId": 4,
               "lineupSlotId": 20,
               "playerId": 3121023,
-              "projectedTotal": 7.39
+              "projectedTotal": 7.38
             },
             {
               "defaultPositionId": 5,
               "lineupSlotId": 17,
               "playerId": 3917232,
-              "projectedTotal": 8.55
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 21,
-              "playerId": 4361529,
-              "projectedTotal": 2.19
+              "projectedTotal": 8.82
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4429205,
-              "projectedTotal": 9.08
+              "projectedTotal": 8.91
             },
             {
               "defaultPositionId": 4,
               "lineupSlotId": 20,
               "playerId": 4430539,
-              "projectedTotal": 8.66
+              "projectedTotal": 7.76
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4430807,
-              "projectedTotal": 19.82
+              "projectedTotal": 20.96
             },
             {
               "defaultPositionId": 1,
               "lineupSlotId": 0,
               "playerId": 4432577,
-              "projectedTotal": 19.19
+              "projectedTotal": 19.01
             },
             {
               "defaultPositionId": 4,
               "lineupSlotId": 6,
               "playerId": 4576297,
-              "projectedTotal": 7.41
+              "projectedTotal": 7.45
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4596448,
-              "projectedTotal": 21.65
+              "projectedTotal": 21.28
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 20,
               "playerId": 4682745,
-              "projectedTotal": 4.36
+              "projectedTotal": 4.25
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 23,
               "playerId": 4685382,
-              "projectedTotal": 12.63
+              "projectedTotal": 12.72
             }
           ],
           "teamId": 2
@@ -2621,79 +1363,73 @@
               "defaultPositionId": 16,
               "lineupSlotId": 16,
               "playerId": -16026,
-              "projectedTotal": 7.56
+              "projectedTotal": 7.58
             },
             {
               "defaultPositionId": 5,
               "lineupSlotId": 17,
               "playerId": 2985659,
-              "projectedTotal": 8.72
+              "projectedTotal": 8.9
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4241389,
-              "projectedTotal": 21.19
+              "projectedTotal": 21.01
             },
             {
               "defaultPositionId": 4,
               "lineupSlotId": 6,
               "playerId": 4361307,
-              "projectedTotal": 14.81
+              "projectedTotal": 14.9
             },
             {
               "defaultPositionId": 4,
               "lineupSlotId": 20,
               "playerId": 4361411,
-              "projectedTotal": 7.65
+              "projectedTotal": 7.88
             },
             {
               "defaultPositionId": 1,
               "lineupSlotId": 0,
               "playerId": 4361741,
-              "projectedTotal": 19.17
+              "projectedTotal": 19.12
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 20,
               "playerId": 4429059,
-              "projectedTotal": 10.7
+              "projectedTotal": 10.65
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4568490,
-              "projectedTotal": 10.9
+              "projectedTotal": 11.08
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4569618,
-              "projectedTotal": 13.02
+              "projectedTotal": 12.84
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 23,
               "playerId": 4685278,
-              "projectedTotal": 12.48
+              "projectedTotal": 12.72
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4685702,
-              "projectedTotal": 12.82
+              "projectedTotal": 13.14
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 20,
               "playerId": 4696044,
-              "projectedTotal": 5.02
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 20,
-              "playerId": 4912274,
-              "projectedTotal": 2.91
+              "projectedTotal": 5.05
             }
           ],
           "teamId": 3
@@ -2704,85 +1440,85 @@
               "defaultPositionId": 16,
               "lineupSlotId": 16,
               "playerId": -16023,
-              "projectedTotal": 7.36
+              "projectedTotal": 7.06
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 21,
               "playerId": 16800,
-              "projectedTotal": 11.76
+              "projectedTotal": 0.0
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 2977187,
-              "projectedTotal": 5.44
+              "projectedTotal": 5.45
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 2991662,
-              "projectedTotal": 9.37
+              "projectedTotal": 9.32
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 23,
               "playerId": 3068267,
-              "projectedTotal": 6.47
+              "projectedTotal": 6.34
             },
             {
               "defaultPositionId": 1,
               "lineupSlotId": 0,
               "playerId": 3918298,
-              "projectedTotal": 18.13
+              "projectedTotal": 19.21
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 3929630,
-              "projectedTotal": 11.0
+              "projectedTotal": 11.03
             },
             {
               "defaultPositionId": 4,
               "lineupSlotId": 20,
               "playerId": 3929645,
-              "projectedTotal": 7.04
+              "projectedTotal": 7.1
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4262921,
-              "projectedTotal": 20.14
+              "projectedTotal": 19.76
             },
             {
               "defaultPositionId": 4,
               "lineupSlotId": 6,
               "playerId": 4360248,
-              "projectedTotal": 7.86
+              "projectedTotal": 7.96
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4569987,
-              "projectedTotal": 15.8
+              "projectedTotal": 16.94
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 4683062,
-              "projectedTotal": 5.32
+              "projectedTotal": 5.23
             },
             {
               "defaultPositionId": 5,
               "lineupSlotId": 17,
               "playerId": 4689936,
-              "projectedTotal": 9.8
+              "projectedTotal": 10.06
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4701936,
-              "projectedTotal": 16.44
+              "projectedTotal": 16.68
             }
           ],
           "teamId": 8
@@ -2793,85 +1529,85 @@
               "defaultPositionId": 16,
               "lineupSlotId": 16,
               "playerId": -16013,
-              "projectedTotal": 3.01
+              "projectedTotal": 2.87
             },
             {
               "defaultPositionId": 1,
               "lineupSlotId": 20,
               "playerId": 12483,
-              "projectedTotal": 9.27
+              "projectedTotal": 8.97
             },
             {
               "defaultPositionId": 1,
               "lineupSlotId": 0,
               "playerId": 3046779,
-              "projectedTotal": 18.13
+              "projectedTotal": 18.85
             },
             {
               "defaultPositionId": 4,
               "lineupSlotId": 6,
               "playerId": 3117256,
-              "projectedTotal": 6.45
+              "projectedTotal": 6.43
             },
             {
               "defaultPositionId": 5,
               "lineupSlotId": 17,
               "playerId": 3124679,
-              "projectedTotal": 13.13
+              "projectedTotal": 12.98
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 21,
               "playerId": 3126486,
-              "projectedTotal": 12.92
+              "projectedTotal": 12.88
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4239996,
-              "projectedTotal": 15.0
+              "projectedTotal": 15.21
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 23,
               "playerId": 4361579,
-              "projectedTotal": 16.65
+              "projectedTotal": 16.07
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4362628,
-              "projectedTotal": 20.42
+              "projectedTotal": 20.32
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4426354,
-              "projectedTotal": 14.57
+              "projectedTotal": 14.44
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 4426388,
-              "projectedTotal": 13.31
+              "projectedTotal": 13.54
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 20,
               "playerId": 4429096,
-              "projectedTotal": 12.51
+              "projectedTotal": 12.32
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4569173,
-              "projectedTotal": 16.93
+              "projectedTotal": 16.94
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 20,
               "playerId": 4575131,
-              "projectedTotal": 9.82
+              "projectedTotal": 9.48
             }
           ],
           "teamId": 9
@@ -2882,79 +1618,79 @@
               "defaultPositionId": 16,
               "lineupSlotId": 16,
               "playerId": -16002,
-              "projectedTotal": 5.51
+              "projectedTotal": 5.2
             },
             {
               "defaultPositionId": 5,
               "lineupSlotId": 17,
               "playerId": 3953687,
-              "projectedTotal": 9.71
+              "projectedTotal": 9.56
             },
             {
               "defaultPositionId": 1,
               "lineupSlotId": 0,
               "playerId": 4036378,
-              "projectedTotal": 16.21
+              "projectedTotal": 16.62
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 20,
               "playerId": 4038815,
-              "projectedTotal": 8.72
+              "projectedTotal": 8.46
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4239993,
-              "projectedTotal": 14.24
+              "projectedTotal": 14.16
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 23,
               "playerId": 4241463,
-              "projectedTotal": 5.52
+              "projectedTotal": 5.58
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 20,
               "playerId": 4360569,
-              "projectedTotal": 9.22
+              "projectedTotal": 8.96
             },
             {
               "defaultPositionId": 1,
               "lineupSlotId": 20,
               "playerId": 4360698,
-              "projectedTotal": 14.03
+              "projectedTotal": 14.04
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4427366,
-              "projectedTotal": 13.51
+              "projectedTotal": 13.3
             },
             {
               "defaultPositionId": 4,
               "lineupSlotId": 6,
               "playerId": 4430027,
-              "projectedTotal": 10.22
+              "projectedTotal": 10.35
             },
             {
               "defaultPositionId": 5,
               "lineupSlotId": 20,
               "playerId": 4571557,
-              "projectedTotal": 10.73
+              "projectedTotal": 10.75
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4710855,
-              "projectedTotal": 6.02
+              "projectedTotal": 8.39
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4711533,
-              "projectedTotal": 14.39
+              "projectedTotal": 13.98
             }
           ],
           "teamId": 11
@@ -2965,55 +1701,55 @@
               "defaultPositionId": 16,
               "lineupSlotId": 16,
               "playerId": -16016,
-              "projectedTotal": 6.78
+              "projectedTotal": 6.98
             },
             {
               "defaultPositionId": 1,
               "lineupSlotId": 0,
               "playerId": 14880,
-              "projectedTotal": 14.75
+              "projectedTotal": 14.12
             },
             {
               "defaultPositionId": 4,
               "lineupSlotId": 6,
               "playerId": 15847,
-              "projectedTotal": 11.67
+              "projectedTotal": 11.53
             },
             {
               "defaultPositionId": 3,
-              "lineupSlotId": 4,
+              "lineupSlotId": 20,
               "playerId": 16737,
-              "projectedTotal": 13.12
+              "projectedTotal": 13.06
             },
             {
               "defaultPositionId": 1,
               "lineupSlotId": 20,
               "playerId": 2577417,
-              "projectedTotal": 18.5
+              "projectedTotal": 17.98
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 3128429,
-              "projectedTotal": 7.09
+              "projectedTotal": 7.27
             },
             {
               "defaultPositionId": 3,
-              "lineupSlotId": 20,
+              "lineupSlotId": 4,
               "playerId": 3915416,
-              "projectedTotal": 12.24
+              "projectedTotal": 12.45
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4241416,
-              "projectedTotal": 17.66
+              "projectedTotal": 18.17
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 23,
               "playerId": 4248528,
-              "projectedTotal": 15.15
+              "projectedTotal": 15.38
             },
             {
               "defaultPositionId": 2,
@@ -3025,19 +1761,19 @@
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4373678,
-              "projectedTotal": 10.83
+              "projectedTotal": 11.03
             },
             {
               "defaultPositionId": 5,
               "lineupSlotId": 17,
               "playerId": 4568263,
-              "projectedTotal": 6.93
+              "projectedTotal": 7.05
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4569682,
-              "projectedTotal": 6.36
+              "projectedTotal": 6.47
             }
           ],
           "teamId": 12
@@ -3048,85 +1784,85 @@
               "defaultPositionId": 16,
               "lineupSlotId": 20,
               "playerId": -16014,
-              "projectedTotal": 7.3
+              "projectedTotal": 7.0
             },
             {
               "defaultPositionId": 16,
               "lineupSlotId": 16,
               "playerId": -16003,
-              "projectedTotal": 6.05
+              "projectedTotal": 5.9
             },
             {
               "defaultPositionId": 4,
               "lineupSlotId": 6,
               "playerId": 3040151,
-              "projectedTotal": 13.0
+              "projectedTotal": 12.94
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 3043078,
-              "projectedTotal": 15.35
+              "projectedTotal": 15.95
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4242335,
-              "projectedTotal": 17.18
+              "projectedTotal": 17.26
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 20,
               "playerId": 4373626,
-              "projectedTotal": 7.81
+              "projectedTotal": 7.83
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 21,
               "playerId": 4432620,
-              "projectedTotal": 17.54
+              "projectedTotal": 16.95
             },
             {
               "defaultPositionId": 1,
               "lineupSlotId": 20,
               "playerId": 4433970,
-              "projectedTotal": 14.75
+              "projectedTotal": 14.79
             },
             {
               "defaultPositionId": 3,
-              "lineupSlotId": 4,
+              "lineupSlotId": 23,
               "playerId": 4567750,
-              "projectedTotal": 11.72
+              "projectedTotal": 11.55
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4685472,
-              "projectedTotal": 13.53
+              "projectedTotal": 13.58
             },
             {
               "defaultPositionId": 1,
               "lineupSlotId": 0,
               "playerId": 4685720,
-              "projectedTotal": 14.17
+              "projectedTotal": 14.52
             },
             {
               "defaultPositionId": 3,
-              "lineupSlotId": 23,
+              "lineupSlotId": 4,
               "playerId": 4695883,
-              "projectedTotal": 11.73
+              "projectedTotal": 11.78
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 20,
               "playerId": 4887558,
-              "projectedTotal": 6.41
+              "projectedTotal": 6.5
             },
             {
               "defaultPositionId": 5,
               "lineupSlotId": 17,
               "playerId": 5081335,
-              "projectedTotal": 9.47
+              "projectedTotal": 9.3
             }
           ],
           "teamId": 13
@@ -3137,79 +1873,79 @@
               "defaultPositionId": 16,
               "lineupSlotId": 16,
               "playerId": -16034,
-              "projectedTotal": 8.91
+              "projectedTotal": 8.84
             },
             {
               "defaultPositionId": 1,
               "lineupSlotId": 0,
               "playerId": 4360310,
-              "projectedTotal": 21.74
+              "projectedTotal": 20.94
             },
             {
               "defaultPositionId": 4,
               "lineupSlotId": 6,
               "playerId": 4360635,
-              "projectedTotal": 8.09
+              "projectedTotal": 7.92
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4362238,
-              "projectedTotal": 15.16
+              "projectedTotal": 15.04
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 4372016,
-              "projectedTotal": 8.12
+              "projectedTotal": 8.32
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4379399,
-              "projectedTotal": 15.28
+              "projectedTotal": 15.8
             },
             {
               "defaultPositionId": 4,
               "lineupSlotId": 23,
               "playerId": 4385690,
-              "projectedTotal": 7.4
+              "projectedTotal": 7.51
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4612826,
-              "projectedTotal": 13.52
+              "projectedTotal": 13.45
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 4685261,
-              "projectedTotal": 7.06
+              "projectedTotal": 7.13
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4869645,
-              "projectedTotal": 11.45
+              "projectedTotal": 11.27
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 4883647,
-              "projectedTotal": 7.94
+              "projectedTotal": 8.04
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 20,
               "playerId": 5081397,
-              "projectedTotal": 8.63
+              "projectedTotal": 8.71
             },
             {
               "defaultPositionId": 5,
               "lineupSlotId": 17,
               "playerId": 5082424,
-              "projectedTotal": 8.71
+              "projectedTotal": 8.72
             }
           ],
           "teamId": 15
@@ -3220,61 +1956,61 @@
               "defaultPositionId": 16,
               "lineupSlotId": 20,
               "playerId": -16030,
-              "projectedTotal": 4.43
+              "projectedTotal": 4.58
             },
             {
               "defaultPositionId": 16,
               "lineupSlotId": 16,
               "playerId": -16012,
-              "projectedTotal": 3.37
+              "projectedTotal": 3.5
             },
             {
               "defaultPositionId": 16,
               "lineupSlotId": 20,
               "playerId": -16004,
-              "projectedTotal": 5.73
+              "projectedTotal": 5.72
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 3117251,
-              "projectedTotal": 18.51
+              "projectedTotal": 18.54
             },
             {
               "defaultPositionId": 1,
               "lineupSlotId": 0,
               "playerId": 3139477,
-              "projectedTotal": 16.99
+              "projectedTotal": 16.38
             },
             {
               "defaultPositionId": 4,
               "lineupSlotId": 6,
               "playerId": 4036133,
-              "projectedTotal": 11.58
+              "projectedTotal": 11.4
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 4047650,
-              "projectedTotal": 11.62
+              "projectedTotal": 11.81
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4241478,
-              "projectedTotal": 15.11
+              "projectedTotal": 15.1
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4258173,
-              "projectedTotal": 13.25
+              "projectedTotal": 13.2
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4259545,
-              "projectedTotal": 15.42
+              "projectedTotal": 15.93
             },
             {
               "defaultPositionId": 2,
@@ -3286,19 +2022,19 @@
               "defaultPositionId": 2,
               "lineupSlotId": 20,
               "playerId": 4601080,
-              "projectedTotal": 1.04
+              "projectedTotal": 1.07
             },
             {
               "defaultPositionId": 5,
               "lineupSlotId": 17,
               "playerId": 4686361,
-              "projectedTotal": 11.56
+              "projectedTotal": 11.28
             },
             {
               "defaultPositionId": 4,
               "lineupSlotId": 23,
               "playerId": 5083076,
-              "projectedTotal": 11.77
+              "projectedTotal": 11.88
             }
           ],
           "teamId": 16
@@ -3309,19 +2045,19 @@
               "defaultPositionId": 16,
               "lineupSlotId": 20,
               "playerId": -16008,
-              "projectedTotal": 7.8
+              "projectedTotal": 7.88
             },
             {
               "defaultPositionId": 1,
-              "lineupSlotId": 20,
+              "lineupSlotId": 0,
               "playerId": 3052587,
-              "projectedTotal": 16.05
+              "projectedTotal": 16.76
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 3916148,
-              "projectedTotal": 21.03
+              "projectedTotal": 21.42
             },
             {
               "defaultPositionId": 1,
@@ -3333,61 +2069,55 @@
               "defaultPositionId": 5,
               "lineupSlotId": 17,
               "playerId": 4360234,
-              "projectedTotal": 8.33
+              "projectedTotal": 8.25
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4361370,
-              "projectedTotal": 15.66
+              "projectedTotal": 15.82
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4429795,
-              "projectedTotal": 26.22
+              "projectedTotal": 27.01
             },
             {
               "defaultPositionId": 1,
-              "lineupSlotId": 0,
-              "playerId": 4432762,
-              "projectedTotal": 16.05
-            },
-            {
-              "defaultPositionId": 4,
               "lineupSlotId": 20,
-              "playerId": 4572680,
-              "projectedTotal": 0.0
+              "playerId": 4432762,
+              "projectedTotal": 16.46
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4595348,
-              "projectedTotal": 14.66
+              "projectedTotal": 14.76
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 20,
               "playerId": 4685247,
-              "projectedTotal": 10.67
+              "projectedTotal": 10.45
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 4870653,
-              "projectedTotal": 12.1
+              "projectedTotal": 12.24
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 23,
               "playerId": 4871023,
-              "projectedTotal": 17.81
+              "projectedTotal": 18.03
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 4880281,
-              "projectedTotal": 8.85
+              "projectedTotal": 8.95
             }
           ],
           "teamId": 17
@@ -3398,79 +2128,79 @@
               "defaultPositionId": 16,
               "lineupSlotId": 16,
               "playerId": -16033,
-              "projectedTotal": 6.14
+              "projectedTotal": 6.02
             },
             {
               "defaultPositionId": 5,
               "lineupSlotId": 17,
               "playerId": 17427,
-              "projectedTotal": 10.03
+              "projectedTotal": 10.29
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 3916433,
-              "projectedTotal": 11.74
+              "projectedTotal": 11.97
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4047365,
-              "projectedTotal": 16.01
+              "projectedTotal": 16.14
             },
             {
               "defaultPositionId": 1,
               "lineupSlotId": 0,
               "playerId": 4426348,
-              "projectedTotal": 14.61
+              "projectedTotal": 13.95
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4426502,
-              "projectedTotal": 15.1
+              "projectedTotal": 15.32
             },
             {
               "defaultPositionId": 4,
               "lineupSlotId": 6,
               "playerId": 4432665,
-              "projectedTotal": 16.3
+              "projectedTotal": 16.48
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 23,
               "playerId": 4432708,
-              "projectedTotal": 9.86
+              "projectedTotal": 9.82
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 20,
               "playerId": 4596334,
-              "projectedTotal": 2.85
+              "projectedTotal": 2.84
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 4597500,
-              "projectedTotal": 9.85
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 20,
-              "playerId": 4688813,
               "projectedTotal": 9.7
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 20,
+              "playerId": 4688813,
+              "projectedTotal": 9.55
+            },
+            {
+              "defaultPositionId": 3,
+              "lineupSlotId": 20,
               "playerId": 4832800,
-              "projectedTotal": 11.1
+              "projectedTotal": 11.22
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4882093,
-              "projectedTotal": 18.66
+              "projectedTotal": 18.55
             }
           ],
           "teamId": 18
@@ -3481,79 +2211,79 @@
               "defaultPositionId": 16,
               "lineupSlotId": 16,
               "playerId": -16007,
-              "projectedTotal": 4.87
+              "projectedTotal": 4.56
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 2976212,
-              "projectedTotal": 9.29
+              "projectedTotal": 9.08
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 20,
               "playerId": 3116389,
-              "projectedTotal": 8.55
+              "projectedTotal": 8.43
             },
             {
               "defaultPositionId": 5,
               "lineupSlotId": 17,
               "playerId": 3150744,
-              "projectedTotal": 7.85
+              "projectedTotal": 7.93
             },
             {
               "defaultPositionId": 1,
               "lineupSlotId": 0,
               "playerId": 3915511,
-              "projectedTotal": 20.31
+              "projectedTotal": 20.0
             },
             {
               "defaultPositionId": 4,
               "lineupSlotId": 6,
               "playerId": 4361050,
-              "projectedTotal": 13.32
+              "projectedTotal": 13.41
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4374302,
-              "projectedTotal": 18.84
+              "projectedTotal": 19.1
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 4427095,
-              "projectedTotal": 8.72
+              "projectedTotal": 8.67
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4567048,
-              "projectedTotal": 20.36
+              "projectedTotal": 19.83
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 23,
               "playerId": 4608686,
-              "projectedTotal": 10.7
+              "projectedTotal": 11.11
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 4635008,
-              "projectedTotal": 4.01
+              "projectedTotal": 4.42
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 20,
               "playerId": 4686658,
-              "projectedTotal": 6.93
+              "projectedTotal": 6.98
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4696981,
-              "projectedTotal": 9.56
+              "projectedTotal": 9.49
             }
           ],
           "teamId": 19
@@ -3564,13 +2294,13 @@
               "defaultPositionId": 16,
               "lineupSlotId": 16,
               "playerId": -16027,
-              "projectedTotal": 6.28
+              "projectedTotal": 6.13
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 3042519,
-              "projectedTotal": 10.5
+              "projectedTotal": 10.27
             },
             {
               "defaultPositionId": 2,
@@ -3582,67 +2312,61 @@
               "defaultPositionId": 2,
               "lineupSlotId": 20,
               "playerId": 4038441,
-              "projectedTotal": 9.17
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 21,
-              "playerId": 4047646,
-              "projectedTotal": 0.0
+              "projectedTotal": 8.73
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 20,
               "playerId": 4241985,
-              "projectedTotal": 5.43
+              "projectedTotal": 6.04
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4430737,
-              "projectedTotal": 9.54
+              "projectedTotal": 9.57
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4430878,
-              "projectedTotal": 19.8
+              "projectedTotal": 19.83
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4431299,
-              "projectedTotal": 12.81
+              "projectedTotal": 13.04
             },
             {
               "defaultPositionId": 4,
               "lineupSlotId": 6,
               "playerId": 4431459,
-              "projectedTotal": 8.94
+              "projectedTotal": 8.93
             },
             {
               "defaultPositionId": 5,
               "lineupSlotId": 17,
               "playerId": 4567104,
-              "projectedTotal": 10.34
+              "projectedTotal": 10.16
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 23,
               "playerId": 4600981,
-              "projectedTotal": 10.43
+              "projectedTotal": 10.67
             },
             {
               "defaultPositionId": 1,
               "lineupSlotId": 0,
               "playerId": 4688380,
-              "projectedTotal": 20.14
+              "projectedTotal": 20.73
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 5081432,
-              "projectedTotal": 8.24
+              "projectedTotal": 8.05
             }
           ],
           "teamId": 20
@@ -3659,85 +2383,85 @@
               "defaultPositionId": 16,
               "lineupSlotId": 16,
               "playerId": -16025,
-              "projectedTotal": 9.5
+              "projectedTotal": 9.51
             },
             {
               "defaultPositionId": 5,
               "lineupSlotId": 17,
               "playerId": 2971573,
-              "projectedTotal": 10.46
+              "projectedTotal": 10.7
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4426385,
-              "projectedTotal": 20.01
+              "projectedTotal": 20.3
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4428331,
-              "projectedTotal": 9.85
+              "projectedTotal": 9.73
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4429615,
-              "projectedTotal": 14.93
+              "projectedTotal": 15.0
             },
             {
               "defaultPositionId": 1,
               "lineupSlotId": 0,
               "playerId": 4431611,
-              "projectedTotal": 17.87
+              "projectedTotal": 17.89
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 4569559,
-              "projectedTotal": 8.6
+              "projectedTotal": 8.67
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4702555,
-              "projectedTotal": 15.6
+              "projectedTotal": 15.17
             },
             {
               "defaultPositionId": 4,
-              "lineupSlotId": 6,
+              "lineupSlotId": 21,
               "playerId": 4723086,
-              "projectedTotal": 9.82
+              "projectedTotal": 9.85
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 4723820,
-              "projectedTotal": 7.83
+              "projectedTotal": 7.67
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 20,
               "playerId": 4832955,
-              "projectedTotal": 6.17
+              "projectedTotal": 6.1
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 4870795,
-              "projectedTotal": 7.9
+              "projectedTotal": 7.77
             },
             {
               "defaultPositionId": 2,
-              "lineupSlotId": 21,
+              "lineupSlotId": 20,
               "playerId": 4870808,
-              "projectedTotal": 13.66
+              "projectedTotal": 13.92
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 23,
               "playerId": 4890973,
-              "projectedTotal": 17.05
+              "projectedTotal": 17.24
             }
           ],
           "teamId": 1
@@ -3748,85 +2472,73 @@
               "defaultPositionId": 16,
               "lineupSlotId": 16,
               "playerId": -16009,
-              "projectedTotal": 5.31
-            },
-            {
-              "defaultPositionId": 16,
-              "lineupSlotId": 20,
-              "playerId": -16005,
-              "projectedTotal": 6.69
+              "projectedTotal": 5.02
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 15818,
-              "projectedTotal": 7.55
+              "projectedTotal": 7.47
             },
             {
               "defaultPositionId": 4,
               "lineupSlotId": 20,
               "playerId": 3121023,
-              "projectedTotal": 7.51
+              "projectedTotal": 7.41
             },
             {
               "defaultPositionId": 5,
               "lineupSlotId": 17,
               "playerId": 3917232,
-              "projectedTotal": 9.22
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 21,
-              "playerId": 4361529,
-              "projectedTotal": 1.99
+              "projectedTotal": 9.55
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4429205,
-              "projectedTotal": 9.35
+              "projectedTotal": 9.3
             },
             {
               "defaultPositionId": 4,
               "lineupSlotId": 20,
               "playerId": 4430539,
-              "projectedTotal": 7.63
+              "projectedTotal": 6.79
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4430807,
-              "projectedTotal": 22.41
+              "projectedTotal": 23.34
             },
             {
               "defaultPositionId": 1,
               "lineupSlotId": 0,
               "playerId": 4432577,
-              "projectedTotal": 16.94
+              "projectedTotal": 17.91
             },
             {
               "defaultPositionId": 4,
               "lineupSlotId": 6,
               "playerId": 4576297,
-              "projectedTotal": 8.57
+              "projectedTotal": 8.61
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4596448,
-              "projectedTotal": 17.34
+              "projectedTotal": 17.16
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 20,
               "playerId": 4682745,
-              "projectedTotal": 3.94
+              "projectedTotal": 4.01
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 23,
               "playerId": 4685382,
-              "projectedTotal": 10.48
+              "projectedTotal": 10.56
             }
           ],
           "teamId": 2
@@ -3837,79 +2549,73 @@
               "defaultPositionId": 16,
               "lineupSlotId": 16,
               "playerId": -16026,
-              "projectedTotal": 6.63
+              "projectedTotal": 6.91
             },
             {
               "defaultPositionId": 5,
               "lineupSlotId": 17,
               "playerId": 2985659,
-              "projectedTotal": 8.79
+              "projectedTotal": 8.64
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4241389,
-              "projectedTotal": 21.96
+              "projectedTotal": 22.29
             },
             {
               "defaultPositionId": 4,
               "lineupSlotId": 6,
               "playerId": 4361307,
-              "projectedTotal": 15.35
+              "projectedTotal": 15.61
             },
             {
               "defaultPositionId": 4,
               "lineupSlotId": 20,
               "playerId": 4361411,
-              "projectedTotal": 8.06
+              "projectedTotal": 8.3
             },
             {
               "defaultPositionId": 1,
               "lineupSlotId": 0,
               "playerId": 4361741,
-              "projectedTotal": 23.96
+              "projectedTotal": 23.76
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 20,
               "playerId": 4429059,
-              "projectedTotal": 10.27
+              "projectedTotal": 10.55
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4568490,
-              "projectedTotal": 11.3
+              "projectedTotal": 11.2
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4569618,
-              "projectedTotal": 11.75
+              "projectedTotal": 11.51
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 23,
               "playerId": 4685278,
-              "projectedTotal": 12.67
+              "projectedTotal": 12.71
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4685702,
-              "projectedTotal": 14.63
+              "projectedTotal": 14.36
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 20,
               "playerId": 4696044,
-              "projectedTotal": 6.37
-            },
-            {
-              "defaultPositionId": 2,
-              "lineupSlotId": 20,
-              "playerId": 4912274,
-              "projectedTotal": 2.67
+              "projectedTotal": 6.38
             }
           ],
           "teamId": 3
@@ -3920,85 +2626,85 @@
               "defaultPositionId": 16,
               "lineupSlotId": 16,
               "playerId": -16023,
-              "projectedTotal": 6.6
+              "projectedTotal": 6.22
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 21,
               "playerId": 16800,
-              "projectedTotal": 12.37
+              "projectedTotal": 12.53
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 2977187,
-              "projectedTotal": 6.1
+              "projectedTotal": 6.11
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 2991662,
-              "projectedTotal": 8.34
+              "projectedTotal": 8.23
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 23,
               "playerId": 3068267,
-              "projectedTotal": 6.38
+              "projectedTotal": 6.24
             },
             {
               "defaultPositionId": 1,
               "lineupSlotId": 0,
               "playerId": 3918298,
-              "projectedTotal": 21.34
+              "projectedTotal": 22.63
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 3929630,
-              "projectedTotal": 9.44
+              "projectedTotal": 9.0
             },
             {
               "defaultPositionId": 4,
               "lineupSlotId": 20,
               "playerId": 3929645,
-              "projectedTotal": 7.29
+              "projectedTotal": 7.34
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4262921,
-              "projectedTotal": 20.73
+              "projectedTotal": 20.6
             },
             {
               "defaultPositionId": 4,
               "lineupSlotId": 6,
               "playerId": 4360248,
-              "projectedTotal": 8.58
+              "projectedTotal": 8.62
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4569987,
-              "projectedTotal": 16.1
+              "projectedTotal": 17.25
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 4683062,
-              "projectedTotal": 5.49
+              "projectedTotal": 5.42
             },
             {
               "defaultPositionId": 5,
               "lineupSlotId": 17,
               "playerId": 4689936,
-              "projectedTotal": 8.87
+              "projectedTotal": 8.97
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4701936,
-              "projectedTotal": 16.94
+              "projectedTotal": 17.05
             }
           ],
           "teamId": 8
@@ -4009,85 +2715,85 @@
               "defaultPositionId": 16,
               "lineupSlotId": 16,
               "playerId": -16013,
-              "projectedTotal": 5.99
+              "projectedTotal": 5.73
             },
             {
               "defaultPositionId": 1,
               "lineupSlotId": 20,
               "playerId": 12483,
-              "projectedTotal": 11.07
+              "projectedTotal": 11.42
             },
             {
               "defaultPositionId": 1,
               "lineupSlotId": 0,
               "playerId": 3046779,
-              "projectedTotal": 16.3
+              "projectedTotal": 16.56
             },
             {
               "defaultPositionId": 4,
               "lineupSlotId": 6,
               "playerId": 3117256,
-              "projectedTotal": 6.18
+              "projectedTotal": 6.31
             },
             {
               "defaultPositionId": 5,
               "lineupSlotId": 17,
               "playerId": 3124679,
-              "projectedTotal": 12.44
+              "projectedTotal": 12.27
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 21,
               "playerId": 3126486,
-              "projectedTotal": 14.52
+              "projectedTotal": 14.42
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 23,
               "playerId": 4239996,
-              "projectedTotal": 14.5
+              "projectedTotal": 14.65
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4361579,
-              "projectedTotal": 19.49
+              "projectedTotal": 20.17
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4362628,
-              "projectedTotal": 21.03
+              "projectedTotal": 21.2
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 4426354,
-              "projectedTotal": 15.16
+              "projectedTotal": 15.41
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4426388,
-              "projectedTotal": 12.74
+              "projectedTotal": 12.82
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 20,
               "playerId": 4429096,
-              "projectedTotal": 14.93
+              "projectedTotal": 15.2
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4569173,
-              "projectedTotal": 15.11
+              "projectedTotal": 15.0
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 20,
               "playerId": 4575131,
-              "projectedTotal": 9.36
+              "projectedTotal": 8.92
             }
           ],
           "teamId": 9
@@ -4098,79 +2804,79 @@
               "defaultPositionId": 16,
               "lineupSlotId": 16,
               "playerId": -16002,
-              "projectedTotal": 7.25
+              "projectedTotal": 7.17
             },
             {
               "defaultPositionId": 5,
               "lineupSlotId": 17,
               "playerId": 3953687,
-              "projectedTotal": 10.24
+              "projectedTotal": 10.48
             },
             {
               "defaultPositionId": 1,
               "lineupSlotId": 0,
               "playerId": 4036378,
-              "projectedTotal": 18.05
+              "projectedTotal": 18.11
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 20,
               "playerId": 4038815,
-              "projectedTotal": 8.93
+              "projectedTotal": 8.7
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4239993,
-              "projectedTotal": 14.69
+              "projectedTotal": 14.81
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4241463,
-              "projectedTotal": 5.4
+              "projectedTotal": 5.37
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 20,
               "playerId": 4360569,
-              "projectedTotal": 9.7
+              "projectedTotal": 9.75
             },
             {
               "defaultPositionId": 1,
               "lineupSlotId": 20,
               "playerId": 4360698,
-              "projectedTotal": 12.76
+              "projectedTotal": 12.05
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4427366,
-              "projectedTotal": 12.11
+              "projectedTotal": 11.84
             },
             {
               "defaultPositionId": 4,
               "lineupSlotId": 6,
               "playerId": 4430027,
-              "projectedTotal": 9.89
+              "projectedTotal": 9.94
             },
             {
               "defaultPositionId": 5,
               "lineupSlotId": 20,
               "playerId": 4571557,
-              "projectedTotal": 9.99
+              "projectedTotal": 10.05
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 23,
               "playerId": 4710855,
-              "projectedTotal": 6.39
+              "projectedTotal": 6.47
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4711533,
-              "projectedTotal": 12.73
+              "projectedTotal": 13.0
             }
           ],
           "teamId": 11
@@ -4181,55 +2887,55 @@
               "defaultPositionId": 16,
               "lineupSlotId": 16,
               "playerId": -16016,
-              "projectedTotal": 6.01
+              "projectedTotal": 6.25
             },
             {
               "defaultPositionId": 1,
               "lineupSlotId": 0,
               "playerId": 14880,
-              "projectedTotal": 15.06
+              "projectedTotal": 15.0
             },
             {
               "defaultPositionId": 4,
               "lineupSlotId": 6,
               "playerId": 15847,
-              "projectedTotal": 11.91
+              "projectedTotal": 11.79
             },
             {
               "defaultPositionId": 3,
-              "lineupSlotId": 4,
+              "lineupSlotId": 20,
               "playerId": 16737,
-              "projectedTotal": 14.42
+              "projectedTotal": 14.28
             },
             {
               "defaultPositionId": 1,
               "lineupSlotId": 20,
               "playerId": 2577417,
-              "projectedTotal": 20.6
+              "projectedTotal": 21.43
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 3128429,
-              "projectedTotal": 7.55
+              "projectedTotal": 7.44
             },
             {
               "defaultPositionId": 3,
-              "lineupSlotId": 20,
+              "lineupSlotId": 4,
               "playerId": 3915416,
-              "projectedTotal": 13.19
+              "projectedTotal": 13.44
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4241416,
-              "projectedTotal": 18.09
+              "projectedTotal": 17.7
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 23,
               "playerId": 4248528,
-              "projectedTotal": 15.6
+              "projectedTotal": 15.71
             },
             {
               "defaultPositionId": 2,
@@ -4241,19 +2947,19 @@
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4373678,
-              "projectedTotal": 11.68
+              "projectedTotal": 11.92
             },
             {
               "defaultPositionId": 5,
               "lineupSlotId": 17,
               "playerId": 4568263,
-              "projectedTotal": 7.41
+              "projectedTotal": 7.3
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4569682,
-              "projectedTotal": 5.96
+              "projectedTotal": 6.04
             }
           ],
           "teamId": 12
@@ -4264,85 +2970,85 @@
               "defaultPositionId": 16,
               "lineupSlotId": 20,
               "playerId": -16014,
-              "projectedTotal": 7.74
+              "projectedTotal": 7.6
             },
             {
               "defaultPositionId": 16,
               "lineupSlotId": 16,
               "playerId": -16003,
-              "projectedTotal": 4.27
+              "projectedTotal": 4.1
             },
             {
               "defaultPositionId": 4,
               "lineupSlotId": 6,
               "playerId": 3040151,
-              "projectedTotal": 14.07
+              "projectedTotal": 13.95
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 3043078,
-              "projectedTotal": 15.67
+              "projectedTotal": 16.17
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4242335,
-              "projectedTotal": 15.2
+              "projectedTotal": 15.37
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 20,
               "playerId": 4373626,
-              "projectedTotal": 8.89
+              "projectedTotal": 9.07
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 21,
               "playerId": 4432620,
-              "projectedTotal": 15.74
+              "projectedTotal": 15.06
             },
             {
               "defaultPositionId": 1,
               "lineupSlotId": 20,
               "playerId": 4433970,
-              "projectedTotal": 19.06
+              "projectedTotal": 19.01
             },
             {
               "defaultPositionId": 3,
-              "lineupSlotId": 4,
+              "lineupSlotId": 23,
               "playerId": 4567750,
-              "projectedTotal": 10.54
+              "projectedTotal": 10.35
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4685472,
-              "projectedTotal": 13.74
+              "projectedTotal": 13.65
             },
             {
               "defaultPositionId": 1,
               "lineupSlotId": 0,
               "playerId": 4685720,
-              "projectedTotal": 14.75
+              "projectedTotal": 14.41
             },
             {
               "defaultPositionId": 3,
-              "lineupSlotId": 23,
+              "lineupSlotId": 4,
               "playerId": 4695883,
-              "projectedTotal": 11.92
+              "projectedTotal": 11.84
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 20,
               "playerId": 4887558,
-              "projectedTotal": 7.71
+              "projectedTotal": 7.81
             },
             {
               "defaultPositionId": 5,
               "lineupSlotId": 17,
               "playerId": 5081335,
-              "projectedTotal": 9.46
+              "projectedTotal": 9.3
             }
           ],
           "teamId": 13
@@ -4353,79 +3059,79 @@
               "defaultPositionId": 16,
               "lineupSlotId": 16,
               "playerId": -16034,
-              "projectedTotal": 4.47
+              "projectedTotal": 4.58
             },
             {
               "defaultPositionId": 1,
               "lineupSlotId": 0,
               "playerId": 4360310,
-              "projectedTotal": 18.5
+              "projectedTotal": 17.3
             },
             {
               "defaultPositionId": 4,
               "lineupSlotId": 6,
               "playerId": 4360635,
-              "projectedTotal": 8.28
+              "projectedTotal": 8.17
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4362238,
-              "projectedTotal": 14.8
+              "projectedTotal": 14.95
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 4372016,
-              "projectedTotal": 8.57
+              "projectedTotal": 8.46
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4379399,
-              "projectedTotal": 17.14
+              "projectedTotal": 17.85
             },
             {
               "defaultPositionId": 4,
               "lineupSlotId": 23,
               "playerId": 4385690,
-              "projectedTotal": 7.93
+              "projectedTotal": 8.05
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4612826,
-              "projectedTotal": 12.08
+              "projectedTotal": 12.03
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 4685261,
-              "projectedTotal": 7.48
+              "projectedTotal": 7.56
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4869645,
-              "projectedTotal": 10.37
+              "projectedTotal": 10.65
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 4883647,
-              "projectedTotal": 6.87
+              "projectedTotal": 6.9
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 20,
               "playerId": 5081397,
-              "projectedTotal": 8.89
+              "projectedTotal": 8.84
             },
             {
               "defaultPositionId": 5,
               "lineupSlotId": 17,
               "playerId": 5082424,
-              "projectedTotal": 9.5
+              "projectedTotal": 9.47
             }
           ],
           "teamId": 15
@@ -4436,61 +3142,61 @@
               "defaultPositionId": 16,
               "lineupSlotId": 20,
               "playerId": -16030,
-              "projectedTotal": 7.0
+              "projectedTotal": 7.15
             },
             {
               "defaultPositionId": 16,
               "lineupSlotId": 16,
               "playerId": -16012,
-              "projectedTotal": 8.97
+              "projectedTotal": 8.87
             },
             {
               "defaultPositionId": 16,
               "lineupSlotId": 20,
               "playerId": -16004,
-              "projectedTotal": 6.3
+              "projectedTotal": 6.31
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 3117251,
-              "projectedTotal": 22.32
+              "projectedTotal": 22.27
             },
             {
               "defaultPositionId": 1,
               "lineupSlotId": 0,
               "playerId": 3139477,
-              "projectedTotal": 18.78
+              "projectedTotal": 18.21
             },
             {
               "defaultPositionId": 4,
               "lineupSlotId": 6,
               "playerId": 4036133,
-              "projectedTotal": 11.96
+              "projectedTotal": 11.89
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 4047650,
-              "projectedTotal": 12.31
+              "projectedTotal": 12.48
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4241478,
-              "projectedTotal": 15.29
+              "projectedTotal": 15.03
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4258173,
-              "projectedTotal": 12.75
+              "projectedTotal": 13.05
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4259545,
-              "projectedTotal": 14.64
+              "projectedTotal": 14.62
             },
             {
               "defaultPositionId": 2,
@@ -4502,19 +3208,19 @@
               "defaultPositionId": 2,
               "lineupSlotId": 20,
               "playerId": 4601080,
-              "projectedTotal": 1.25
+              "projectedTotal": 1.22
             },
             {
               "defaultPositionId": 5,
               "lineupSlotId": 17,
               "playerId": 4686361,
-              "projectedTotal": 11.29
+              "projectedTotal": 10.85
             },
             {
               "defaultPositionId": 4,
               "lineupSlotId": 23,
               "playerId": 5083076,
-              "projectedTotal": 11.56
+              "projectedTotal": 11.51
             }
           ],
           "teamId": 16
@@ -4525,19 +3231,19 @@
               "defaultPositionId": 16,
               "lineupSlotId": 20,
               "playerId": -16008,
-              "projectedTotal": 4.88
+              "projectedTotal": 5.01
             },
             {
               "defaultPositionId": 1,
-              "lineupSlotId": 20,
+              "lineupSlotId": 0,
               "playerId": 3052587,
-              "projectedTotal": 12.64
+              "projectedTotal": 13.22
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 3916148,
-              "projectedTotal": 15.69
+              "projectedTotal": 16.12
             },
             {
               "defaultPositionId": 1,
@@ -4549,61 +3255,55 @@
               "defaultPositionId": 5,
               "lineupSlotId": 17,
               "playerId": 4360234,
-              "projectedTotal": 8.91
+              "projectedTotal": 9.03
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4361370,
-              "projectedTotal": 16.21
+              "projectedTotal": 16.33
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4429795,
-              "projectedTotal": 23.81
+              "projectedTotal": 24.09
             },
             {
               "defaultPositionId": 1,
-              "lineupSlotId": 0,
-              "playerId": 4432762,
-              "projectedTotal": 16.71
-            },
-            {
-              "defaultPositionId": 4,
               "lineupSlotId": 20,
-              "playerId": 4572680,
-              "projectedTotal": 0.0
+              "playerId": 4432762,
+              "projectedTotal": 16.44
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4595348,
-              "projectedTotal": 16.59
+              "projectedTotal": 16.67
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 20,
               "playerId": 4685247,
-              "projectedTotal": 9.34
+              "projectedTotal": 9.09
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 4870653,
-              "projectedTotal": 11.97
+              "projectedTotal": 11.9
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 23,
               "playerId": 4871023,
-              "projectedTotal": 15.68
+              "projectedTotal": 15.73
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 4880281,
-              "projectedTotal": 9.17
+              "projectedTotal": 9.24
             }
           ],
           "teamId": 17
@@ -4614,7 +3314,7 @@
               "defaultPositionId": 16,
               "lineupSlotId": 16,
               "playerId": -16033,
-              "projectedTotal": 4.06
+              "projectedTotal": 3.85
             },
             {
               "defaultPositionId": 5,
@@ -4626,37 +3326,37 @@
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 3916433,
-              "projectedTotal": 10.37
+              "projectedTotal": 10.46
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4047365,
-              "projectedTotal": 16.75
+              "projectedTotal": 16.7
             },
             {
               "defaultPositionId": 1,
               "lineupSlotId": 0,
               "playerId": 4426348,
-              "projectedTotal": 14.57
+              "projectedTotal": 13.97
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4426502,
-              "projectedTotal": 16.52
+              "projectedTotal": 16.6
             },
             {
               "defaultPositionId": 4,
               "lineupSlotId": 6,
               "playerId": 4432665,
-              "projectedTotal": 14.89
+              "projectedTotal": 15.11
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 23,
               "playerId": 4432708,
-              "projectedTotal": 9.39
+              "projectedTotal": 9.63
             },
             {
               "defaultPositionId": 2,
@@ -4668,25 +3368,25 @@
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 4597500,
-              "projectedTotal": 8.84
+              "projectedTotal": 8.64
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 4688813,
-              "projectedTotal": 10.03
+              "projectedTotal": 9.89
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 4832800,
-              "projectedTotal": 10.92
+              "projectedTotal": 10.86
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4882093,
-              "projectedTotal": 15.8
+              "projectedTotal": 15.37
             }
           ],
           "teamId": 18
@@ -4697,79 +3397,79 @@
               "defaultPositionId": 16,
               "lineupSlotId": 16,
               "playerId": -16007,
-              "projectedTotal": 7.98
+              "projectedTotal": 8.2
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 2976212,
-              "projectedTotal": 9.47
+              "projectedTotal": 9.33
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 20,
               "playerId": 3116389,
-              "projectedTotal": 8.35
+              "projectedTotal": 8.5
             },
             {
               "defaultPositionId": 5,
               "lineupSlotId": 17,
               "playerId": 3150744,
-              "projectedTotal": 7.11
+              "projectedTotal": 7.19
             },
             {
               "defaultPositionId": 1,
               "lineupSlotId": 0,
               "playerId": 3915511,
-              "projectedTotal": 21.42
+              "projectedTotal": 21.86
             },
             {
               "defaultPositionId": 4,
               "lineupSlotId": 6,
               "playerId": 4361050,
-              "projectedTotal": 15.01
+              "projectedTotal": 15.08
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4374302,
-              "projectedTotal": 18.24
+              "projectedTotal": 18.35
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 4427095,
-              "projectedTotal": 7.82
+              "projectedTotal": 7.73
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4567048,
-              "projectedTotal": 22.67
+              "projectedTotal": 22.15
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 23,
               "playerId": 4608686,
-              "projectedTotal": 9.96
+              "projectedTotal": 9.94
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 4635008,
-              "projectedTotal": 4.4
+              "projectedTotal": 4.82
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 20,
               "playerId": 4686658,
-              "projectedTotal": 6.39
+              "projectedTotal": 6.46
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4696981,
-              "projectedTotal": 12.58
+              "projectedTotal": 12.41
             }
           ],
           "teamId": 19
@@ -4780,13 +3480,13 @@
               "defaultPositionId": 16,
               "lineupSlotId": 16,
               "playerId": -16027,
-              "projectedTotal": 5.87
+              "projectedTotal": 5.64
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 3042519,
-              "projectedTotal": 11.04
+              "projectedTotal": 11.06
             },
             {
               "defaultPositionId": 2,
@@ -4798,37 +3498,31 @@
               "defaultPositionId": 2,
               "lineupSlotId": 20,
               "playerId": 4038441,
-              "projectedTotal": 9.52
-            },
-            {
-              "defaultPositionId": 3,
-              "lineupSlotId": 21,
-              "playerId": 4047646,
-              "projectedTotal": 0.0
+              "projectedTotal": 9.05
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 20,
               "playerId": 4241985,
-              "projectedTotal": 4.53
+              "projectedTotal": 4.88
             },
             {
               "defaultPositionId": 2,
               "lineupSlotId": 2,
               "playerId": 4430737,
-              "projectedTotal": 11.17
+              "projectedTotal": 11.36
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4430878,
-              "projectedTotal": 22.1
+              "projectedTotal": 22.13
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 4,
               "playerId": 4431299,
-              "projectedTotal": 13.05
+              "projectedTotal": 13.09
             },
             {
               "defaultPositionId": 4,
@@ -4840,25 +3534,25 @@
               "defaultPositionId": 5,
               "lineupSlotId": 17,
               "playerId": 4567104,
-              "projectedTotal": 10.05
+              "projectedTotal": 10.04
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 23,
               "playerId": 4600981,
-              "projectedTotal": 10.95
+              "projectedTotal": 10.81
             },
             {
               "defaultPositionId": 1,
               "lineupSlotId": 0,
               "playerId": 4688380,
-              "projectedTotal": 14.65
+              "projectedTotal": 15.08
             },
             {
               "defaultPositionId": 3,
               "lineupSlotId": 20,
               "playerId": 5081432,
-              "projectedTotal": 8.41
+              "projectedTotal": 8.28
             }
           ],
           "teamId": 20
