@@ -4914,10 +4914,10 @@
       2025
     ],
     "requestedMatchupPeriodId": 15,
-    "standingsUpdateDate": 1797326267004,
+    "standingsUpdateDate": 1797412059943,
     "teamsJoined": 14,
     "transactionScoringPeriod": 15,
-    "waiverLastExecutionDate": 1797326266531,
+    "waiverLastExecutionDate": 1797412059836,
     "waiverProcessStatus": {
       "2026-08-28T07:08:41.999+00:00": 3,
       "2026-08-31T07:09:32.025+00:00": 1,
@@ -4964,7 +4964,8 @@
       "2026-12-02T08:34:02.388+00:00": 10,
       "2026-12-03T08:52:21.630+00:00": 1,
       "2026-12-09T08:46:11.169+00:00": 8,
-      "2026-12-10T09:17:04.540+00:00": 1
+      "2026-12-10T09:17:04.540+00:00": 1,
+      "2026-12-16T09:07:39.836+00:00": 12
     }
   },
   "teams": [
@@ -5041,14 +5042,15 @@
       },
       "transactionCounter": {
         "acquisitionBudgetSpent": 0,
-        "acquisitions": 27,
-        "drops": 27,
+        "acquisitions": 29,
+        "drops": 29,
         "matchupAcquisitionTotals": {
           "10": 3,
           "11": 1,
           "12": 2,
           "13": 2,
           "14": 1,
+          "15": 2,
           "2": 4,
           "3": 4,
           "4": 1,
@@ -5059,7 +5061,7 @@
           "9": 1
         },
         "misc": 0,
-        "moveToActive": 71,
+        "moveToActive": 72,
         "moveToIR": 11,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -5113,7 +5115,7 @@
         "98": 0.0,
         "99": 33.0
       },
-      "waiverRank": 8
+      "waiverRank": 7
     },
     {
       "abbrev": "BBL",
@@ -5187,8 +5189,8 @@
       },
       "transactionCounter": {
         "acquisitionBudgetSpent": 0,
-        "acquisitions": 57,
-        "drops": 61,
+        "acquisitions": 60,
+        "drops": 63,
         "matchupAcquisitionTotals": {
           "1": 1,
           "10": 4,
@@ -5196,6 +5198,7 @@
           "12": 4,
           "13": 4,
           "14": 4,
+          "15": 3,
           "2": 3,
           "3": 4,
           "4": 6,
@@ -5206,7 +5209,7 @@
           "9": 4
         },
         "misc": 0,
-        "moveToActive": 91,
+        "moveToActive": 95,
         "moveToIR": 4,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -5260,7 +5263,7 @@
         "98": 1.0,
         "99": 29.0
       },
-      "waiverRank": 3
+      "waiverRank": 14
     },
     {
       "abbrev": "LLA",
@@ -5334,7 +5337,7 @@
       },
       "transactionCounter": {
         "acquisitionBudgetSpent": 0,
-        "acquisitions": 28,
+        "acquisitions": 29,
         "drops": 32,
         "matchupAcquisitionTotals": {
           "10": 3,
@@ -5342,6 +5345,7 @@
           "12": 3,
           "13": 4,
           "14": 3,
+          "15": 1,
           "2": 2,
           "3": 1,
           "4": 1,
@@ -5406,7 +5410,7 @@
         "98": 0.0,
         "99": 36.0
       },
-      "waiverRank": 14
+      "waiverRank": 12
     },
     {
       "abbrev": "AAT",
@@ -5480,11 +5484,12 @@
       },
       "transactionCounter": {
         "acquisitionBudgetSpent": 0,
-        "acquisitions": 14,
-        "drops": 13,
+        "acquisitions": 15,
+        "drops": 14,
         "matchupAcquisitionTotals": {
           "11": 1,
           "13": 2,
+          "15": 1,
           "4": 1,
           "5": 1,
           "7": 4,
@@ -5546,7 +5551,7 @@
         "98": 0.0,
         "99": 35.0
       },
-      "waiverRank": 9
+      "waiverRank": 8
     },
     {
       "abbrev": "FAH",
@@ -5620,13 +5625,14 @@
       },
       "transactionCounter": {
         "acquisitionBudgetSpent": 0,
-        "acquisitions": 47,
-        "drops": 48,
+        "acquisitions": 49,
+        "drops": 50,
         "matchupAcquisitionTotals": {
           "10": 3,
           "11": 2,
           "13": 3,
           "14": 7,
+          "15": 2,
           "2": 3,
           "3": 5,
           "4": 5,
@@ -5637,7 +5643,7 @@
           "9": 3
         },
         "misc": 0,
-        "moveToActive": 133,
+        "moveToActive": 135,
         "moveToIR": 7,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -5691,7 +5697,7 @@
         "98": 0.0,
         "99": 26.0
       },
-      "waiverRank": 7
+      "waiverRank": 13
     },
     {
       "abbrev": "BIG3",
@@ -5765,14 +5771,15 @@
       },
       "transactionCounter": {
         "acquisitionBudgetSpent": 0,
-        "acquisitions": 47,
-        "drops": 49,
+        "acquisitions": 48,
+        "drops": 50,
         "matchupAcquisitionTotals": {
           "10": 3,
           "11": 3,
           "12": 4,
           "13": 3,
           "14": 2,
+          "15": 1,
           "2": 3,
           "3": 4,
           "4": 7,
@@ -5782,7 +5789,7 @@
           "9": 6
         },
         "misc": 0,
-        "moveToActive": 103,
+        "moveToActive": 106,
         "moveToIR": 7,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -5836,7 +5843,7 @@
         "98": 0.0,
         "99": 40.0
       },
-      "waiverRank": 5
+      "waiverRank": 3
     },
     {
       "abbrev": "BC",
@@ -5910,11 +5917,12 @@
       },
       "transactionCounter": {
         "acquisitionBudgetSpent": 0,
-        "acquisitions": 15,
-        "drops": 15,
+        "acquisitions": 17,
+        "drops": 17,
         "matchupAcquisitionTotals": {
           "10": 1,
           "14": 1,
+          "15": 2,
           "2": 2,
           "3": 1,
           "4": 1,
@@ -5924,7 +5932,7 @@
           "8": 3
         },
         "misc": 0,
-        "moveToActive": 54,
+        "moveToActive": 58,
         "moveToIR": 0,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -5978,7 +5986,7 @@
         "98": 0.0,
         "99": 47.0
       },
-      "waiverRank": 10
+      "waiverRank": 9
     },
     {
       "abbrev": "MAYO",
@@ -6052,13 +6060,14 @@
       },
       "transactionCounter": {
         "acquisitionBudgetSpent": 0,
-        "acquisitions": 15,
-        "drops": 14,
+        "acquisitions": 16,
+        "drops": 15,
         "matchupAcquisitionTotals": {
           "10": 2,
           "11": 1,
           "12": 1,
           "13": 5,
+          "15": 1,
           "2": 1,
           "4": 1,
           "6": 1,
@@ -6066,7 +6075,7 @@
           "8": 2
         },
         "misc": 0,
-        "moveToActive": 42,
+        "moveToActive": 43,
         "moveToIR": 3,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -6120,7 +6129,7 @@
         "98": 1.0,
         "99": 45.0
       },
-      "waiverRank": 12
+      "waiverRank": 11
     },
     {
       "abbrev": "PTWP",
@@ -6194,10 +6203,11 @@
       },
       "transactionCounter": {
         "acquisitionBudgetSpent": 0,
-        "acquisitions": 30,
-        "drops": 30,
+        "acquisitions": 31,
+        "drops": 31,
         "matchupAcquisitionTotals": {
           "13": 1,
+          "15": 1,
           "3": 1,
           "4": 3,
           "5": 2,
@@ -6207,7 +6217,7 @@
           "9": 4
         },
         "misc": 0,
-        "moveToActive": 45,
+        "moveToActive": 46,
         "moveToIR": 2,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -6335,13 +6345,14 @@
       },
       "transactionCounter": {
         "acquisitionBudgetSpent": 0,
-        "acquisitions": 24,
-        "drops": 24,
+        "acquisitions": 25,
+        "drops": 25,
         "matchupAcquisitionTotals": {
           "10": 3,
           "11": 1,
           "13": 2,
           "14": 2,
+          "15": 1,
           "2": 1,
           "3": 2,
           "4": 1,
@@ -6406,7 +6417,7 @@
         "98": 0.0,
         "99": 38.0
       },
-      "waiverRank": 13
+      "waiverRank": 5
     },
     {
       "abbrev": "LFY",
@@ -6481,13 +6492,14 @@
       },
       "transactionCounter": {
         "acquisitionBudgetSpent": 0,
-        "acquisitions": 29,
-        "drops": 31,
+        "acquisitions": 31,
+        "drops": 32,
         "matchupAcquisitionTotals": {
           "10": 3,
           "11": 1,
           "12": 1,
           "13": 1,
+          "15": 2,
           "2": 3,
           "3": 1,
           "4": 3,
@@ -6498,7 +6510,7 @@
           "9": 4
         },
         "misc": 0,
-        "moveToActive": 76,
+        "moveToActive": 78,
         "moveToIR": 2,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -6552,7 +6564,7 @@
         "98": 0.0,
         "99": 31.0
       },
-      "waiverRank": 11
+      "waiverRank": 10
     },
     {
       "abbrev": "RA",
@@ -6839,7 +6851,7 @@
         "98": 1.0,
         "99": 38.0
       },
-      "waiverRank": 6
+      "waiverRank": 4
     },
     {
       "abbrev": "JEFE",
@@ -6856,48 +6868,6 @@
       "name": "AJ's Brown Fried Rice",
       "owners": [
         "{6A2D5E1F-F054-48FD-8BAE-7C80ECFBBB6D}"
-      ],
-      "pendingTransactions": [
-        {
-          "bidAmount": 0,
-          "executionType": "EXECUTE",
-          "id": "5efcfd6f-5313-463c-824c-9b2a464fa530",
-          "isActingAsTeamOwner": false,
-          "isLeagueManager": false,
-          "isPending": true,
-          "items": [
-            {
-              "fromLineupSlotId": -1,
-              "fromTeamId": 0,
-              "isKeeper": false,
-              "overallPickNumber": 0,
-              "playerId": 4430871,
-              "toLineupSlotId": -1,
-              "toTeamId": 20,
-              "type": "ADD"
-            },
-            {
-              "fromLineupSlotId": 20,
-              "fromTeamId": 20,
-              "isKeeper": false,
-              "overallPickNumber": 0,
-              "playerId": 3116385,
-              "toLineupSlotId": -1,
-              "toTeamId": 0,
-              "type": "DROP"
-            }
-          ],
-          "memberId": "{6A2D5E1F-F054-48FD-8BAE-7C80ECFBBB6D}",
-          "processDate": 1797408000000,
-          "proposedDate": 1797393174616,
-          "rating": 0,
-          "scoringPeriodId": 15,
-          "skipTransactionCounters": false,
-          "status": "PENDING",
-          "subOrder": 1,
-          "teamId": 20,
-          "type": "WAIVER"
-        }
       ],
       "playoffClinchType": "ELIMINATED",
       "playoffSeed": 11,
@@ -6955,8 +6925,8 @@
       },
       "transactionCounter": {
         "acquisitionBudgetSpent": 0,
-        "acquisitions": 41,
-        "drops": 43,
+        "acquisitions": 42,
+        "drops": 44,
         "matchupAcquisitionTotals": {
           "1": 2,
           "10": 4,
@@ -6964,6 +6934,7 @@
           "12": 1,
           "13": 4,
           "14": 4,
+          "15": 1,
           "2": 2,
           "3": 3,
           "4": 2,
@@ -6974,7 +6945,7 @@
           "9": 3
         },
         "misc": 0,
-        "moveToActive": 105,
+        "moveToActive": 106,
         "moveToIR": 5,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -7028,7 +6999,7 @@
         "98": 0.0,
         "99": 32.0
       },
-      "waiverRank": 4
+      "waiverRank": 6
     }
   ]
 }
