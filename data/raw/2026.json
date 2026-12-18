@@ -4008,7 +4008,7 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "15": 0.0
+          "15": 22.58
         },
         "teamId": 3,
         "tiebreak": 0.0,
@@ -4031,7 +4031,7 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "15": 0.0
+          "15": 15.6
         },
         "teamId": 12,
         "tiebreak": 0.0,
@@ -4088,7 +4088,7 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "15": 0.0
+          "15": 13.8
         },
         "teamId": 13,
         "tiebreak": 0.0,
@@ -4111,7 +4111,7 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "15": 0.0
+          "15": 8.0
         },
         "teamId": 1,
         "tiebreak": 0.0,
@@ -4128,7 +4128,7 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "15": 0.0
+          "15": 28.2
         },
         "teamId": 16,
         "tiebreak": 0.0,
@@ -4191,7 +4191,7 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "15": 0.0
+          "15": 8.6
         },
         "teamId": 2,
         "tiebreak": 0.0,
@@ -4231,7 +4231,7 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "15": 0.0
+          "15": 4.3
         },
         "teamId": 15,
         "tiebreak": 0.0,
@@ -4914,10 +4914,10 @@
       2025
     ],
     "requestedMatchupPeriodId": 15,
-    "standingsUpdateDate": 1797497710531,
+    "standingsUpdateDate": 1797583227239,
     "teamsJoined": 14,
     "transactionScoringPeriod": 15,
-    "waiverLastExecutionDate": 1797497710407,
+    "waiverLastExecutionDate": 1797583227113,
     "waiverProcessStatus": {
       "2026-08-28T07:08:41.999+00:00": 3,
       "2026-08-31T07:09:32.025+00:00": 1,
@@ -5190,7 +5190,7 @@
       },
       "transactionCounter": {
         "acquisitionBudgetSpent": 0,
-        "acquisitions": 60,
+        "acquisitions": 61,
         "drops": 63,
         "matchupAcquisitionTotals": {
           "1": 1,
@@ -5199,7 +5199,7 @@
           "12": 4,
           "13": 4,
           "14": 4,
-          "15": 3,
+          "15": 4,
           "2": 3,
           "3": 4,
           "4": 6,
@@ -5210,8 +5210,8 @@
           "9": 4
         },
         "misc": 0,
-        "moveToActive": 95,
-        "moveToIR": 4,
+        "moveToActive": 96,
+        "moveToIR": 5,
         "paid": 0.0,
         "teamCharges": 0.0,
         "trades": 2
@@ -5357,7 +5357,7 @@
           "9": 1
         },
         "misc": 0,
-        "moveToActive": 44,
+        "moveToActive": 45,
         "moveToIR": 2,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -6218,7 +6218,7 @@
           "9": 4
         },
         "misc": 0,
-        "moveToActive": 46,
+        "moveToActive": 48,
         "moveToIR": 2,
         "paid": 0.0,
         "teamCharges": 0.0,
