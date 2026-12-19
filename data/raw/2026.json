@@ -4914,10 +4914,10 @@
       2025
     ],
     "requestedMatchupPeriodId": 15,
-    "standingsUpdateDate": 1797583227239,
+    "standingsUpdateDate": 1797667301752,
     "teamsJoined": 14,
     "transactionScoringPeriod": 15,
-    "waiverLastExecutionDate": 1797583227113,
+    "waiverLastExecutionDate": 1797667301653,
     "waiverProcessStatus": {
       "2026-08-28T07:08:41.999+00:00": 3,
       "2026-08-31T07:09:32.025+00:00": 1,
@@ -4966,7 +4966,8 @@
       "2026-12-09T08:46:11.169+00:00": 8,
       "2026-12-10T09:17:04.540+00:00": 1,
       "2026-12-16T09:07:39.836+00:00": 12,
-      "2026-12-17T08:55:10.407+00:00": 1
+      "2026-12-17T08:55:10.407+00:00": 1,
+      "2026-12-19T08:01:41.653+00:00": 1
     }
   },
   "teams": [
@@ -5043,15 +5044,15 @@
       },
       "transactionCounter": {
         "acquisitionBudgetSpent": 0,
-        "acquisitions": 30,
-        "drops": 30,
+        "acquisitions": 31,
+        "drops": 31,
         "matchupAcquisitionTotals": {
           "10": 3,
           "11": 1,
           "12": 2,
           "13": 2,
           "14": 1,
-          "15": 3,
+          "15": 4,
           "2": 4,
           "3": 4,
           "4": 1,
@@ -5062,7 +5063,7 @@
           "9": 1
         },
         "misc": 0,
-        "moveToActive": 73,
+        "moveToActive": 74,
         "moveToIR": 11,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -5116,7 +5117,7 @@
         "98": 0.0,
         "99": 33.0
       },
-      "waiverRank": 7
+      "waiverRank": 14
     },
     {
       "abbrev": "BBL",
@@ -5264,7 +5265,7 @@
         "98": 1.0,
         "99": 29.0
       },
-      "waiverRank": 13
+      "waiverRank": 12
     },
     {
       "abbrev": "LLA",
@@ -5411,7 +5412,7 @@
         "98": 0.0,
         "99": 36.0
       },
-      "waiverRank": 12
+      "waiverRank": 11
     },
     {
       "abbrev": "AAT",
@@ -5552,7 +5553,7 @@
         "98": 0.0,
         "99": 35.0
       },
-      "waiverRank": 8
+      "waiverRank": 7
     },
     {
       "abbrev": "FAH",
@@ -5698,7 +5699,7 @@
         "98": 0.0,
         "99": 26.0
       },
-      "waiverRank": 14
+      "waiverRank": 13
     },
     {
       "abbrev": "BIG3",
@@ -5790,7 +5791,7 @@
           "9": 6
         },
         "misc": 0,
-        "moveToActive": 106,
+        "moveToActive": 107,
         "moveToIR": 7,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -5987,7 +5988,7 @@
         "98": 0.0,
         "99": 47.0
       },
-      "waiverRank": 9
+      "waiverRank": 8
     },
     {
       "abbrev": "MAYO",
@@ -6062,7 +6063,7 @@
       "transactionCounter": {
         "acquisitionBudgetSpent": 0,
         "acquisitions": 16,
-        "drops": 15,
+        "drops": 16,
         "matchupAcquisitionTotals": {
           "10": 2,
           "11": 1,
@@ -6076,7 +6077,7 @@
           "8": 2
         },
         "misc": 0,
-        "moveToActive": 43,
+        "moveToActive": 44,
         "moveToIR": 3,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -6130,7 +6131,7 @@
         "98": 1.0,
         "99": 45.0
       },
-      "waiverRank": 11
+      "waiverRank": 10
     },
     {
       "abbrev": "PTWP",
@@ -6565,7 +6566,7 @@
         "98": 0.0,
         "99": 31.0
       },
-      "waiverRank": 10
+      "waiverRank": 9
     },
     {
       "abbrev": "RA",
