@@ -4008,7 +4008,7 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "15": 22.58
+          "15": 49.78
         },
         "teamId": 3,
         "tiebreak": 0.0,
@@ -4031,7 +4031,7 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "15": 15.6
+          "15": 44.9
         },
         "teamId": 12,
         "tiebreak": 0.0,
@@ -4071,7 +4071,7 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "15": 0.0
+          "15": 40.14
         },
         "teamId": 8,
         "tiebreak": 0.0,
@@ -4111,7 +4111,7 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "15": 8.0
+          "15": 48.24
         },
         "teamId": 1,
         "tiebreak": 0.0,
@@ -4128,7 +4128,7 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "15": 28.2
+          "15": 64.6
         },
         "teamId": 16,
         "tiebreak": 0.0,
@@ -4151,7 +4151,7 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "15": 0.0
+          "15": -1.0
         },
         "teamId": 11,
         "tiebreak": 0.0,
@@ -4168,7 +4168,7 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "15": 0.0
+          "15": 12.9
         },
         "teamId": 19,
         "tiebreak": 0.0,
@@ -4191,7 +4191,7 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "15": 8.6
+          "15": 17.6
         },
         "teamId": 2,
         "tiebreak": 0.0,
@@ -4208,7 +4208,7 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "15": 0.0
+          "15": 32.7
         },
         "teamId": 20,
         "tiebreak": 0.0,
@@ -4231,7 +4231,7 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "15": 4.3
+          "15": 15.8
         },
         "teamId": 15,
         "tiebreak": 0.0,
@@ -4248,7 +4248,7 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "15": 0.0
+          "15": 3.0
         },
         "teamId": 18,
         "tiebreak": 0.0,
@@ -4914,10 +4914,10 @@
       2025
     ],
     "requestedMatchupPeriodId": 15,
-    "standingsUpdateDate": 1797667301752,
+    "standingsUpdateDate": 1797754578712,
     "teamsJoined": 14,
     "transactionScoringPeriod": 15,
-    "waiverLastExecutionDate": 1797667301653,
+    "waiverLastExecutionDate": 1797754578498,
     "waiverProcessStatus": {
       "2026-08-28T07:08:41.999+00:00": 3,
       "2026-08-31T07:09:32.025+00:00": 1,
@@ -5791,7 +5791,7 @@
           "9": 6
         },
         "misc": 0,
-        "moveToActive": 107,
+        "moveToActive": 108,
         "moveToIR": 7,
         "paid": 0.0,
         "teamCharges": 0.0,
