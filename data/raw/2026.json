@@ -4328,7 +4328,7 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "16": 0.0
+          "16": 11.7
         },
         "teamId": 16,
         "tiebreak": 0.0,
@@ -4408,7 +4408,7 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "16": 0.0
+          "16": 4.0
         },
         "teamId": 1,
         "tiebreak": 0.0,
@@ -4511,7 +4511,7 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "16": 0.0
+          "16": 10.0
         },
         "teamId": 15,
         "tiebreak": 0.0,
@@ -5194,10 +5194,10 @@
       2025
     ],
     "requestedMatchupPeriodId": 16,
-    "standingsUpdateDate": 1798100410728,
+    "standingsUpdateDate": 1798188939540,
     "teamsJoined": 14,
     "transactionScoringPeriod": 16,
-    "waiverLastExecutionDate": 1798100410694,
+    "waiverLastExecutionDate": 1798188939476,
     "waiverProcessStatus": {
       "2026-08-28T07:08:41.999+00:00": 3,
       "2026-08-31T07:09:32.025+00:00": 1,
@@ -5770,12 +5770,13 @@
       },
       "transactionCounter": {
         "acquisitionBudgetSpent": 0,
-        "acquisitions": 15,
-        "drops": 14,
+        "acquisitions": 16,
+        "drops": 15,
         "matchupAcquisitionTotals": {
           "11": 1,
           "13": 2,
           "15": 1,
+          "16": 1,
           "4": 1,
           "5": 1,
           "7": 4,
@@ -5783,7 +5784,7 @@
           "9": 4
         },
         "misc": 0,
-        "moveToActive": 35,
+        "moveToActive": 36,
         "moveToIR": 1,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -6077,7 +6078,7 @@
           "9": 6
         },
         "misc": 0,
-        "moveToActive": 111,
+        "moveToActive": 114,
         "moveToIR": 7,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -6949,7 +6950,7 @@
           "9": 3
         },
         "misc": 0,
-        "moveToActive": 133,
+        "moveToActive": 135,
         "moveToIR": 9,
         "paid": 0.0,
         "teamCharges": 0.0,
