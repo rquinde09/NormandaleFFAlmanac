@@ -4271,7 +4271,7 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "16": 33.36
+          "16": 53.7
         },
         "teamId": 12,
         "tiebreak": 0.0,
@@ -4311,7 +4311,7 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "16": 14.9
+          "16": 28.4
         },
         "teamId": 13,
         "tiebreak": 0.0,
@@ -4328,7 +4328,7 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "16": 33.7
+          "16": 59.52
         },
         "teamId": 16,
         "tiebreak": 0.0,
@@ -4351,7 +4351,7 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "16": 42.64
+          "16": 75.74
         },
         "teamId": 8,
         "tiebreak": 0.0,
@@ -4368,7 +4368,7 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "16": 4.4
+          "16": 17.4
         },
         "teamId": 17,
         "tiebreak": 0.0,
@@ -4391,7 +4391,7 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "16": 0.0
+          "16": 14.0
         },
         "teamId": 9,
         "tiebreak": 0.0,
@@ -4431,7 +4431,7 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "16": 63.9
+          "16": 91.2
         },
         "teamId": 20,
         "tiebreak": 0.0,
@@ -4448,7 +4448,7 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "16": 15.3
+          "16": 38.48
         },
         "teamId": 19,
         "tiebreak": 0.0,
@@ -4471,7 +4471,7 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "16": 8.6
+          "16": 22.02
         },
         "teamId": 18,
         "tiebreak": 0.0,
@@ -4488,7 +4488,7 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "16": 29.5
+          "16": 36.8
         },
         "teamId": 11,
         "tiebreak": 0.0,
@@ -4528,7 +4528,7 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "16": 6.0
+          "16": 13.2
         },
         "teamId": 2,
         "tiebreak": 0.0,
@@ -5194,10 +5194,10 @@
       2025
     ],
     "requestedMatchupPeriodId": 16,
-    "standingsUpdateDate": 1798274022303,
+    "standingsUpdateDate": 1798358869349,
     "teamsJoined": 14,
     "transactionScoringPeriod": 16,
-    "waiverLastExecutionDate": 1798274022239,
+    "waiverLastExecutionDate": 1798358869245,
     "waiverProcessStatus": {
       "2026-08-28T07:08:41.999+00:00": 3,
       "2026-08-31T07:09:32.025+00:00": 1,
@@ -5249,7 +5249,8 @@
       "2026-12-17T08:55:10.407+00:00": 1,
       "2026-12-19T08:01:41.653+00:00": 1,
       "2026-12-23T09:00:16.309+00:00": 9,
-      "2026-12-24T08:20:10.694+00:00": 2
+      "2026-12-24T08:20:10.694+00:00": 2,
+      "2026-12-27T08:07:49.245+00:00": 1
     }
   },
   "teams": [
@@ -5400,7 +5401,7 @@
         "98": 0.0,
         "99": 37.0
       },
-      "waiverRank": 10
+      "waiverRank": 9
     },
     {
       "abbrev": "BBL",
@@ -5549,7 +5550,7 @@
         "98": 1.0,
         "99": 33.0
       },
-      "waiverRank": 13
+      "waiverRank": 12
     },
     {
       "abbrev": "LLA",
@@ -5623,8 +5624,8 @@
       },
       "transactionCounter": {
         "acquisitionBudgetSpent": 0,
-        "acquisitions": 29,
-        "drops": 32,
+        "acquisitions": 31,
+        "drops": 34,
         "matchupAcquisitionTotals": {
           "10": 3,
           "11": 2,
@@ -5632,6 +5633,7 @@
           "13": 4,
           "14": 3,
           "15": 1,
+          "16": 2,
           "2": 2,
           "3": 1,
           "4": 1,
@@ -5696,7 +5698,7 @@
         "98": 0.0,
         "99": 40.0
       },
-      "waiverRank": 8
+      "waiverRank": 14
     },
     {
       "abbrev": "AAT",
@@ -5931,8 +5933,8 @@
           "9": 3
         },
         "misc": 0,
-        "moveToActive": 139,
-        "moveToIR": 7,
+        "moveToActive": 141,
+        "moveToIR": 8,
         "paid": 0.0,
         "teamCharges": 0.0,
         "trades": 2
@@ -6132,7 +6134,7 @@
         "98": 0.0,
         "99": 45.0
       },
-      "waiverRank": 9
+      "waiverRank": 8
     },
     {
       "abbrev": "BC",
@@ -6222,7 +6224,7 @@
           "8": 3
         },
         "misc": 0,
-        "moveToActive": 60,
+        "moveToActive": 61,
         "moveToIR": 0,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -6420,7 +6422,7 @@
         "98": 1.0,
         "99": 47.0
       },
-      "waiverRank": 12
+      "waiverRank": 11
     },
     {
       "abbrev": "PTWP",
@@ -6509,7 +6511,7 @@
           "9": 4
         },
         "misc": 0,
-        "moveToActive": 52,
+        "moveToActive": 53,
         "moveToIR": 2,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -6563,7 +6565,7 @@
         "98": 1.0,
         "99": 34.0
       },
-      "waiverRank": 11
+      "waiverRank": 10
     },
     {
       "abbrev": "CMC",
@@ -6710,7 +6712,7 @@
         "98": 0.0,
         "99": 42.0
       },
-      "waiverRank": 14
+      "waiverRank": 13
     },
     {
       "abbrev": "LFY",
