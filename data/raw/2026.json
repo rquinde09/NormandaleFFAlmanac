@@ -4275,7 +4275,7 @@
         },
         "teamId": 12,
         "tiebreak": 0.0,
-        "totalPoints": 0.0
+        "totalPoints": 89.2
       },
       "home": {
         "adjustment": 0.0,
@@ -4292,12 +4292,12 @@
         },
         "teamId": 3,
         "tiebreak": 0.0,
-        "totalPoints": 0.0
+        "totalPoints": 89.04
       },
       "id": 106,
       "matchupPeriodId": 16,
       "playoffTierType": "WINNERS_BRACKET",
-      "winner": "UNDECIDED"
+      "winner": "AWAY"
     },
     {
       "away": {
@@ -4315,7 +4315,7 @@
         },
         "teamId": 13,
         "tiebreak": 0.0,
-        "totalPoints": 0.0
+        "totalPoints": 84.52
       },
       "home": {
         "adjustment": 0.0,
@@ -4332,12 +4332,12 @@
         },
         "teamId": 16,
         "tiebreak": 0.0,
-        "totalPoints": 0.0
+        "totalPoints": 111.12
       },
       "id": 107,
       "matchupPeriodId": 16,
       "playoffTierType": "WINNERS_BRACKET",
-      "winner": "UNDECIDED"
+      "winner": "HOME"
     },
     {
       "away": {
@@ -4351,11 +4351,11 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "16": 107.64
+          "16": 111.64
         },
         "teamId": 8,
         "tiebreak": 0.0,
-        "totalPoints": 0.0
+        "totalPoints": 111.64
       },
       "home": {
         "adjustment": 0.0,
@@ -4368,16 +4368,16 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "16": 84.48
+          "16": 115.48
         },
         "teamId": 17,
         "tiebreak": 0.0,
-        "totalPoints": 0.0
+        "totalPoints": 115.48
       },
       "id": 108,
       "matchupPeriodId": 16,
       "playoffTierType": "WINNERS_CONSOLATION_LADDER",
-      "winner": "UNDECIDED"
+      "winner": "HOME"
     },
     {
       "away": {
@@ -4391,11 +4391,11 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "16": 74.2
+          "16": 110.2
         },
         "teamId": 9,
         "tiebreak": 0.0,
-        "totalPoints": 0.0
+        "totalPoints": 110.2
       },
       "home": {
         "adjustment": 0.0,
@@ -4412,12 +4412,12 @@
         },
         "teamId": 1,
         "tiebreak": 0.0,
-        "totalPoints": 0.0
+        "totalPoints": 85.7
       },
       "id": 109,
       "matchupPeriodId": 16,
       "playoffTierType": "WINNERS_CONSOLATION_LADDER",
-      "winner": "UNDECIDED"
+      "winner": "AWAY"
     },
     {
       "away": {
@@ -4435,7 +4435,7 @@
         },
         "teamId": 20,
         "tiebreak": 0.0,
-        "totalPoints": 0.0
+        "totalPoints": 150.9
       },
       "home": {
         "adjustment": 0.0,
@@ -4448,16 +4448,16 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "16": 71.58
+          "16": 113.88
         },
         "teamId": 19,
         "tiebreak": 0.0,
-        "totalPoints": 0.0
+        "totalPoints": 113.88
       },
       "id": 110,
       "matchupPeriodId": 16,
       "playoffTierType": "LOSERS_CONSOLATION_LADDER",
-      "winner": "UNDECIDED"
+      "winner": "AWAY"
     },
     {
       "away": {
@@ -4475,7 +4475,7 @@
         },
         "teamId": 18,
         "tiebreak": 0.0,
-        "totalPoints": 0.0
+        "totalPoints": 87.62
       },
       "home": {
         "adjustment": 0.0,
@@ -4488,16 +4488,16 @@
         "eliminationMatchupPeriod": 0,
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "16": 73.1
+          "16": 78.6
         },
         "teamId": 11,
         "tiebreak": 0.0,
-        "totalPoints": 0.0
+        "totalPoints": 78.6
       },
       "id": 111,
       "matchupPeriodId": 16,
       "playoffTierType": "LOSERS_CONSOLATION_LADDER",
-      "winner": "UNDECIDED"
+      "winner": "AWAY"
     },
     {
       "away": {
@@ -4515,7 +4515,7 @@
         },
         "teamId": 15,
         "tiebreak": 0.0,
-        "totalPoints": 0.0
+        "totalPoints": 117.34
       },
       "home": {
         "adjustment": 0.0,
@@ -4532,15 +4532,295 @@
         },
         "teamId": 2,
         "tiebreak": 0.0,
-        "totalPoints": 0.0
+        "totalPoints": 72.24
       },
       "id": 112,
       "matchupPeriodId": 16,
       "playoffTierType": "LOSERS_CONSOLATION_LADDER",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "gamesPlayed": 0,
+        "pointsByScoringPeriod": {
+          "17": 0.0
+        },
+        "teamId": 12,
+        "tiebreak": 0.0,
+        "totalPoints": 0.0
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "gamesPlayed": 0,
+        "pointsByScoringPeriod": {
+          "17": 0.0
+        },
+        "teamId": 16,
+        "tiebreak": 0.0,
+        "totalPoints": 0.0
+      },
+      "id": 113,
+      "matchupPeriodId": 17,
+      "playoffTierType": "WINNERS_BRACKET",
+      "winner": "UNDECIDED"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "gamesPlayed": 0,
+        "pointsByScoringPeriod": {
+          "17": 0.0
+        },
+        "teamId": 13,
+        "tiebreak": 0.0,
+        "totalPoints": 0.0
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "gamesPlayed": 0,
+        "pointsByScoringPeriod": {
+          "17": 0.0
+        },
+        "teamId": 3,
+        "tiebreak": 0.0,
+        "totalPoints": 0.0
+      },
+      "id": 114,
+      "matchupPeriodId": 17,
+      "playoffTierType": "WINNERS_CONSOLATION_LADDER",
+      "winner": "UNDECIDED"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "gamesPlayed": 0,
+        "pointsByScoringPeriod": {
+          "17": 0.0
+        },
+        "teamId": 9,
+        "tiebreak": 0.0,
+        "totalPoints": 0.0
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "gamesPlayed": 0,
+        "pointsByScoringPeriod": {
+          "17": 0.0
+        },
+        "teamId": 17,
+        "tiebreak": 0.0,
+        "totalPoints": 0.0
+      },
+      "id": 115,
+      "matchupPeriodId": 17,
+      "playoffTierType": "WINNERS_CONSOLATION_LADDER",
+      "winner": "UNDECIDED"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "gamesPlayed": 0,
+        "pointsByScoringPeriod": {
+          "17": 0.0
+        },
+        "teamId": 1,
+        "tiebreak": 0.0,
+        "totalPoints": 0.0
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "gamesPlayed": 0,
+        "pointsByScoringPeriod": {
+          "17": 0.0
+        },
+        "teamId": 8,
+        "tiebreak": 0.0,
+        "totalPoints": 0.0
+      },
+      "id": 116,
+      "matchupPeriodId": 17,
+      "playoffTierType": "WINNERS_CONSOLATION_LADDER",
+      "winner": "UNDECIDED"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "gamesPlayed": 0,
+        "pointsByScoringPeriod": {
+          "17": 0.0
+        },
+        "teamId": 18,
+        "tiebreak": 0.0,
+        "totalPoints": 0.0
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "gamesPlayed": 0,
+        "pointsByScoringPeriod": {
+          "17": 0.0
+        },
+        "teamId": 20,
+        "tiebreak": 0.0,
+        "totalPoints": 0.0
+      },
+      "id": 117,
+      "matchupPeriodId": 17,
+      "playoffTierType": "LOSERS_CONSOLATION_LADDER",
+      "winner": "UNDECIDED"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "gamesPlayed": 0,
+        "pointsByScoringPeriod": {
+          "17": 0.0
+        },
+        "teamId": 15,
+        "tiebreak": 0.0,
+        "totalPoints": 0.0
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "gamesPlayed": 0,
+        "pointsByScoringPeriod": {
+          "17": 0.0
+        },
+        "teamId": 19,
+        "tiebreak": 0.0,
+        "totalPoints": 0.0
+      },
+      "id": 118,
+      "matchupPeriodId": 17,
+      "playoffTierType": "LOSERS_CONSOLATION_LADDER",
+      "winner": "UNDECIDED"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "gamesPlayed": 0,
+        "pointsByScoringPeriod": {
+          "17": 0.0
+        },
+        "teamId": 2,
+        "tiebreak": 0.0,
+        "totalPoints": 0.0
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "gamesPlayed": 0,
+        "pointsByScoringPeriod": {
+          "17": 0.0
+        },
+        "teamId": 11,
+        "tiebreak": 0.0,
+        "totalPoints": 0.0
+      },
+      "id": 119,
+      "matchupPeriodId": 17,
+      "playoffTierType": "LOSERS_CONSOLATION_LADDER",
       "winner": "UNDECIDED"
     }
   ],
-  "scoringPeriodId": 16,
+  "scoringPeriodId": 17,
   "seasonId": 2026,
   "segmentId": 0,
   "settings": {
@@ -5171,7 +5451,7 @@
     "activatedDate": 1786414062809,
     "createdAsLeagueType": 0,
     "currentLeagueType": 0,
-    "currentMatchupPeriod": 16,
+    "currentMatchupPeriod": 17,
     "finalScoringPeriod": 17,
     "firstScoringPeriod": 1,
     "isActive": true,
@@ -5181,7 +5461,7 @@
     "isToBeDeleted": false,
     "isViewable": false,
     "isWaiverOrderEdited": false,
-    "latestScoringPeriod": 16,
+    "latestScoringPeriod": 17,
     "previousSeasons": [
       2017,
       2018,
@@ -5193,11 +5473,11 @@
       2024,
       2025
     ],
-    "requestedMatchupPeriodId": 16,
-    "standingsUpdateDate": 1798445869105,
+    "requestedMatchupPeriodId": 17,
+    "standingsUpdateDate": 1798531944940,
     "teamsJoined": 14,
-    "transactionScoringPeriod": 16,
-    "waiverLastExecutionDate": 1798445868996,
+    "transactionScoringPeriod": 17,
+    "waiverLastExecutionDate": 1798531944908,
     "waiverProcessStatus": {
       "2026-08-28T07:08:41.999+00:00": 3,
       "2026-08-31T07:09:32.025+00:00": 1,
@@ -5363,7 +5643,7 @@
         "125": 0.0,
         "128": 0.0,
         "129": 0.0,
-        "130": 8.0,
+        "130": 9.0,
         "132": 1.0,
         "133": 2.0,
         "134": 0.0,
@@ -5375,33 +5655,33 @@
         "201": 0.0,
         "206": 0.0,
         "209": 0.0,
-        "24": 2349.0,
-        "25": 17.0,
+        "24": 2552.0,
+        "25": 18.0,
         "26": 1.0,
-        "3": 3810.0,
-        "4": 26.0,
-        "42": 3749.0,
+        "3": 3930.0,
+        "4": 27.0,
+        "42": 3975.0,
         "43": 27.0,
         "44": 0.0,
-        "53": 345.0,
+        "53": 368.0,
         "63": 0.0,
-        "72": 7.0,
-        "77": 7.0,
+        "72": 9.0,
+        "77": 8.0,
         "80": 13.0,
-        "85": 3.0,
-        "86": 38.0,
+        "85": 5.0,
+        "86": 40.0,
         "89": 1.0,
         "90": 0.0,
         "91": 4.0,
         "92": 4.0,
         "93": 0.0,
-        "95": 16.0,
+        "95": 17.0,
         "96": 10.0,
         "97": 0.0,
         "98": 0.0,
-        "99": 37.0
+        "99": 38.0
       },
-      "waiverRank": 9
+      "waiverRank": 8
     },
     {
       "abbrev": "BBL",
@@ -5496,7 +5776,7 @@
           "9": 4
         },
         "misc": 0,
-        "moveToActive": 104,
+        "moveToActive": 106,
         "moveToIR": 5,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -5524,33 +5804,33 @@
         "201": 1.0,
         "206": 0.0,
         "209": 0.0,
-        "24": 3268.0,
+        "24": 3391.0,
         "25": 23.0,
         "26": 0.0,
-        "3": 3242.0,
+        "3": 3483.0,
         "4": 24.0,
-        "42": 2692.0,
+        "42": 2855.0,
         "43": 8.0,
         "44": 1.0,
-        "53": 265.0,
+        "53": 285.0,
         "63": 0.0,
         "72": 4.0,
-        "77": 5.0,
+        "77": 6.0,
         "80": 11.0,
-        "85": 1.0,
-        "86": 41.0,
+        "85": 2.0,
+        "86": 44.0,
         "89": 0.0,
         "90": 2.0,
         "91": 4.0,
         "92": 1.0,
         "93": 0.0,
-        "95": 7.0,
+        "95": 9.0,
         "96": 9.0,
         "97": 1.0,
         "98": 1.0,
-        "99": 33.0
+        "99": 37.0
       },
-      "waiverRank": 12
+      "waiverRank": 3
     },
     {
       "abbrev": "LLA",
@@ -5660,7 +5940,7 @@
         "125": 0.0,
         "128": 0.0,
         "129": 4.0,
-        "130": 5.0,
+        "130": 6.0,
         "132": 3.0,
         "133": 1.0,
         "134": 0.0,
@@ -5668,31 +5948,31 @@
         "136": 0.0,
         "19": 2.0,
         "198": 4.0,
-        "20": 8.0,
+        "20": 10.0,
         "201": 0.0,
         "206": 0.0,
         "209": 0.0,
-        "24": 1483.0,
+        "24": 1556.0,
         "25": 9.0,
         "26": 0.0,
-        "3": 3831.0,
+        "3": 4037.0,
         "4": 33.0,
-        "42": 4943.0,
-        "43": 30.0,
+        "42": 5238.0,
+        "43": 31.0,
         "44": 1.0,
-        "53": 446.0,
+        "53": 468.0,
         "63": 0.0,
-        "72": 7.0,
-        "77": 5.0,
-        "80": 11.0,
+        "72": 8.0,
+        "77": 6.0,
+        "80": 14.0,
         "85": 8.0,
         "86": 32.0,
         "89": 0.0,
         "90": 2.0,
-        "91": 5.0,
+        "91": 6.0,
         "92": 2.0,
         "93": 0.0,
-        "95": 14.0,
+        "95": 16.0,
         "96": 6.0,
         "97": 1.0,
         "98": 0.0,
@@ -5814,33 +6094,33 @@
         "201": 0.0,
         "206": 0.0,
         "209": 0.0,
-        "24": 2109.0,
-        "25": 21.0,
+        "24": 2285.0,
+        "25": 22.0,
         "26": 1.0,
-        "3": 3672.0,
-        "4": 26.0,
-        "42": 3758.0,
-        "43": 23.0,
+        "3": 3963.0,
+        "4": 29.0,
+        "42": 3982.0,
+        "43": 25.0,
         "44": 2.0,
-        "53": 324.0,
+        "53": 340.0,
         "63": 0.0,
         "72": 4.0,
         "77": 6.0,
-        "80": 17.0,
-        "85": 5.0,
-        "86": 35.0,
+        "80": 18.0,
+        "85": 6.0,
+        "86": 37.0,
         "89": 0.0,
         "90": 3.0,
         "91": 4.0,
-        "92": 1.0,
+        "92": 2.0,
         "93": 0.0,
         "95": 14.0,
-        "96": 10.0,
+        "96": 13.0,
         "97": 0.0,
         "98": 0.0,
-        "99": 38.0
+        "99": 41.0
       },
-      "waiverRank": 5
+      "waiverRank": 9
     },
     {
       "abbrev": "FAH",
@@ -5915,7 +6195,7 @@
       "transactionCounter": {
         "acquisitionBudgetSpent": 0,
         "acquisitions": 51,
-        "drops": 53,
+        "drops": 54,
         "matchupAcquisitionTotals": {
           "10": 3,
           "11": 2,
@@ -5933,7 +6213,7 @@
           "9": 3
         },
         "misc": 0,
-        "moveToActive": 141,
+        "moveToActive": 143,
         "moveToIR": 8,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -5949,7 +6229,7 @@
         "125": 0.0,
         "128": 0.0,
         "129": 0.0,
-        "130": 6.0,
+        "130": 7.0,
         "132": 4.0,
         "133": 1.0,
         "134": 2.0,
@@ -5961,33 +6241,33 @@
         "201": 0.0,
         "206": 0.0,
         "209": 0.0,
-        "24": 2436.0,
+        "24": 2509.0,
         "25": 21.0,
         "26": 0.0,
-        "3": 3799.0,
-        "4": 26.0,
-        "42": 4173.0,
-        "43": 26.0,
+        "3": 4074.0,
+        "4": 27.0,
+        "42": 4442.0,
+        "43": 29.0,
         "44": 0.0,
-        "53": 338.0,
+        "53": 366.0,
         "63": 0.0,
-        "72": 9.0,
+        "72": 10.0,
         "77": 9.0,
-        "80": 12.0,
+        "80": 14.0,
         "85": 4.0,
-        "86": 38.0,
+        "86": 42.0,
         "89": 0.0,
         "90": 0.0,
-        "91": 3.0,
+        "91": 4.0,
         "92": 1.0,
         "93": 0.0,
         "95": 13.0,
         "96": 8.0,
         "97": 1.0,
         "98": 0.0,
-        "99": 27.0
+        "99": 29.0
       },
-      "waiverRank": 4
+      "waiverRank": 7
     },
     {
       "abbrev": "BIG3",
@@ -6080,7 +6360,7 @@
           "9": 6
         },
         "misc": 0,
-        "moveToActive": 114,
+        "moveToActive": 116,
         "moveToIR": 7,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -6097,44 +6377,44 @@
         "128": 0.0,
         "129": 1.0,
         "130": 4.0,
-        "132": 5.0,
+        "132": 6.0,
         "133": 1.0,
         "134": 2.0,
         "135": 0.0,
         "136": 0.0,
         "19": 0.0,
-        "198": 5.0,
-        "20": 11.0,
+        "198": 6.0,
+        "20": 13.0,
         "201": 1.0,
         "206": 0.0,
         "209": 0.0,
-        "24": 1808.0,
-        "25": 14.0,
+        "24": 1939.0,
+        "25": 15.0,
         "26": 1.0,
-        "3": 3480.0,
-        "4": 25.0,
-        "42": 3711.0,
-        "43": 25.0,
+        "3": 3750.0,
+        "4": 27.0,
+        "42": 3858.0,
+        "43": 26.0,
         "44": 0.0,
-        "53": 364.0,
+        "53": 381.0,
         "63": 0.0,
-        "72": 2.0,
+        "72": 3.0,
         "77": 5.0,
         "80": 13.0,
         "85": 8.0,
-        "86": 42.0,
+        "86": 45.0,
         "89": 0.0,
         "90": 0.0,
         "91": 1.0,
         "92": 1.0,
         "93": 0.0,
         "95": 5.0,
-        "96": 6.0,
+        "96": 7.0,
         "97": 1.0,
         "98": 0.0,
         "99": 45.0
       },
-      "waiverRank": 8
+      "waiverRank": 5
     },
     {
       "abbrev": "BC",
@@ -6209,7 +6489,7 @@
       "transactionCounter": {
         "acquisitionBudgetSpent": 0,
         "acquisitions": 18,
-        "drops": 18,
+        "drops": 21,
         "matchupAcquisitionTotals": {
           "10": 1,
           "14": 1,
@@ -6224,7 +6504,7 @@
           "8": 3
         },
         "misc": 0,
-        "moveToActive": 61,
+        "moveToActive": 62,
         "moveToIR": 0,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -6248,37 +6528,37 @@
         "136": 0.0,
         "19": 1.0,
         "198": 5.0,
-        "20": 12.0,
+        "20": 13.0,
         "201": 0.0,
         "206": 0.0,
         "209": 0.0,
-        "24": 1787.0,
-        "25": 28.0,
+        "24": 1912.0,
+        "25": 30.0,
         "26": 1.0,
-        "3": 3789.0,
+        "3": 4029.0,
         "4": 22.0,
-        "42": 4131.0,
-        "43": 31.0,
+        "42": 4372.0,
+        "43": 32.0,
         "44": 2.0,
-        "53": 303.0,
+        "53": 323.0,
         "63": 0.0,
-        "72": 3.0,
+        "72": 5.0,
         "77": 5.0,
-        "80": 9.0,
+        "80": 10.0,
         "85": 4.0,
-        "86": 43.0,
+        "86": 44.0,
         "89": 0.0,
         "90": 1.0,
         "91": 5.0,
-        "92": 3.0,
+        "92": 4.0,
         "93": 0.0,
         "95": 15.0,
         "96": 9.0,
-        "97": 1.0,
+        "97": 2.0,
         "98": 0.0,
-        "99": 48.0
+        "99": 52.0
       },
-      "waiverRank": 6
+      "waiverRank": 10
     },
     {
       "abbrev": "MAYO",
@@ -6396,21 +6676,21 @@
         "201": 0.0,
         "206": 0.0,
         "209": 0.0,
-        "24": 2465.0,
-        "25": 28.0,
+        "24": 2678.0,
+        "25": 30.0,
         "26": 1.0,
-        "3": 3891.0,
-        "4": 31.0,
-        "42": 4028.0,
+        "3": 4104.0,
+        "4": 32.0,
+        "42": 4185.0,
         "43": 31.0,
         "44": 1.0,
-        "53": 332.0,
+        "53": 348.0,
         "63": 0.0,
-        "72": 9.0,
-        "77": 6.0,
-        "80": 16.0,
-        "85": 2.0,
-        "86": 42.0,
+        "72": 10.0,
+        "77": 7.0,
+        "80": 17.0,
+        "85": 3.0,
+        "86": 44.0,
         "89": 0.0,
         "90": 1.0,
         "91": 3.0,
@@ -6420,9 +6700,9 @@
         "96": 8.0,
         "97": 1.0,
         "98": 1.0,
-        "99": 47.0
+        "99": 48.0
       },
-      "waiverRank": 11
+      "waiverRank": 12
     },
     {
       "abbrev": "PTWP",
@@ -6527,7 +6807,7 @@
         "125": 0.0,
         "128": 0.0,
         "129": 3.0,
-        "130": 3.0,
+        "130": 4.0,
         "132": 4.0,
         "133": 1.0,
         "134": 0.0,
@@ -6535,37 +6815,37 @@
         "136": 0.0,
         "19": 0.0,
         "198": 6.0,
-        "20": 13.0,
+        "20": 14.0,
         "201": 0.0,
         "206": 0.0,
         "209": 0.0,
-        "24": 2678.0,
+        "24": 2782.0,
         "25": 19.0,
         "26": 0.0,
-        "3": 3715.0,
-        "4": 27.0,
-        "42": 3008.0,
-        "43": 14.0,
+        "3": 3856.0,
+        "4": 29.0,
+        "42": 3391.0,
+        "43": 15.0,
         "44": 3.0,
-        "53": 284.0,
+        "53": 315.0,
         "63": 0.0,
         "72": 9.0,
-        "77": 6.0,
-        "80": 10.0,
-        "85": 9.0,
-        "86": 26.0,
+        "77": 7.0,
+        "80": 12.0,
+        "85": 10.0,
+        "86": 27.0,
         "89": 0.0,
         "90": 2.0,
-        "91": 1.0,
+        "91": 2.0,
         "92": 1.0,
         "93": 0.0,
         "95": 12.0,
-        "96": 3.0,
+        "96": 4.0,
         "97": 3.0,
         "98": 1.0,
-        "99": 34.0
+        "99": 37.0
       },
-      "waiverRank": 10
+      "waiverRank": 1
     },
     {
       "abbrev": "CMC",
@@ -6658,7 +6938,7 @@
           "9": 5
         },
         "misc": 0,
-        "moveToActive": 71,
+        "moveToActive": 73,
         "moveToIR": 6,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -6674,43 +6954,43 @@
         "125": 0.0,
         "128": 0.0,
         "129": 0.0,
-        "130": 9.0,
+        "130": 10.0,
         "132": 1.0,
         "133": 1.0,
         "134": 0.0,
         "135": 0.0,
         "136": 0.0,
         "19": 1.0,
-        "198": 3.0,
-        "20": 9.0,
+        "198": 6.0,
+        "20": 13.0,
         "201": 1.0,
         "206": 0.0,
         "209": 0.0,
-        "24": 2021.0,
-        "25": 29.0,
+        "24": 2192.0,
+        "25": 32.0,
         "26": 0.0,
-        "3": 3842.0,
-        "4": 27.0,
-        "42": 4243.0,
+        "3": 4045.0,
+        "4": 28.0,
+        "42": 4452.0,
         "43": 33.0,
         "44": 2.0,
-        "53": 376.0,
+        "53": 400.0,
         "63": 0.0,
-        "72": 7.0,
+        "72": 9.0,
         "77": 8.0,
         "80": 17.0,
         "85": 6.0,
-        "86": 36.0,
+        "86": 39.0,
         "89": 0.0,
         "90": 0.0,
         "91": 4.0,
-        "92": 1.0,
+        "92": 2.0,
         "93": 0.0,
-        "95": 12.0,
-        "96": 9.0,
+        "95": 15.0,
+        "96": 10.0,
         "97": 0.0,
         "98": 0.0,
-        "99": 42.0
+        "99": 44.0
       },
       "waiverRank": 13
     },
@@ -6819,7 +7099,7 @@
         "123": 1.0,
         "124": 2.0,
         "125": 0.0,
-        "128": 0.0,
+        "128": 1.0,
         "129": 1.0,
         "130": 4.0,
         "132": 3.0,
@@ -6828,38 +7108,38 @@
         "135": 0.0,
         "136": 0.0,
         "19": 0.0,
-        "198": 3.0,
+        "198": 4.0,
         "20": 10.0,
         "201": 0.0,
         "206": 0.0,
         "209": 0.0,
-        "24": 3290.0,
-        "25": 29.0,
+        "24": 3451.0,
+        "25": 31.0,
         "26": 0.0,
-        "3": 3293.0,
-        "4": 14.0,
-        "42": 4437.0,
-        "43": 21.0,
+        "3": 3525.0,
+        "4": 15.0,
+        "42": 4628.0,
+        "43": 23.0,
         "44": 0.0,
-        "53": 381.0,
+        "53": 398.0,
         "63": 0.0,
-        "72": 8.0,
+        "72": 9.0,
         "77": 8.0,
-        "80": 11.0,
+        "80": 12.0,
         "85": 3.0,
-        "86": 36.0,
-        "89": 0.0,
+        "86": 41.0,
+        "89": 1.0,
         "90": 0.0,
         "91": 2.0,
         "92": 2.0,
         "93": 0.0,
         "95": 9.0,
-        "96": 7.0,
+        "96": 8.0,
         "97": 2.0,
         "98": 0.0,
-        "99": 33.0
+        "99": 36.0
       },
-      "waiverRank": 7
+      "waiverRank": 11
     },
     {
       "abbrev": "RA",
@@ -6953,7 +7233,7 @@
           "9": 3
         },
         "misc": 0,
-        "moveToActive": 136,
+        "moveToActive": 139,
         "moveToIR": 9,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -6969,7 +7249,7 @@
         "125": 0.0,
         "128": 0.0,
         "129": 0.0,
-        "130": 6.0,
+        "130": 7.0,
         "132": 2.0,
         "133": 2.0,
         "134": 0.0,
@@ -6981,33 +7261,33 @@
         "201": 0.0,
         "206": 1.0,
         "209": 0.0,
-        "24": 2309.0,
-        "25": 16.0,
+        "24": 2401.0,
+        "25": 17.0,
         "26": 0.0,
-        "3": 2917.0,
-        "4": 18.0,
-        "42": 3804.0,
-        "43": 22.0,
+        "3": 3135.0,
+        "4": 19.0,
+        "42": 4031.0,
+        "43": 23.0,
         "44": 2.0,
-        "53": 307.0,
+        "53": 325.0,
         "63": 0.0,
         "72": 7.0,
         "77": 10.0,
         "80": 9.0,
         "85": 4.0,
-        "86": 28.0,
+        "86": 31.0,
         "89": 0.0,
         "90": 1.0,
         "91": 2.0,
-        "92": 2.0,
+        "92": 3.0,
         "93": 0.0,
         "95": 7.0,
         "96": 7.0,
         "97": 1.0,
         "98": 0.0,
-        "99": 39.0
+        "99": 46.0
       },
-      "waiverRank": 1
+      "waiverRank": 2
     },
     {
       "abbrev": "AMON",
@@ -7109,7 +7389,7 @@
         "128": 0.0,
         "129": 1.0,
         "130": 4.0,
-        "132": 9.0,
+        "132": 10.0,
         "133": 0.0,
         "134": 1.0,
         "135": 0.0,
@@ -7120,33 +7400,33 @@
         "201": 0.0,
         "206": 0.0,
         "209": 0.0,
-        "24": 2439.0,
+        "24": 2582.0,
         "25": 23.0,
         "26": 0.0,
-        "3": 4328.0,
-        "4": 35.0,
-        "42": 3378.0,
-        "43": 27.0,
+        "3": 4445.0,
+        "4": 39.0,
+        "42": 3617.0,
+        "43": 29.0,
         "44": 2.0,
-        "53": 308.0,
+        "53": 328.0,
         "63": 0.0,
         "72": 6.0,
-        "77": 6.0,
-        "80": 12.0,
+        "77": 8.0,
+        "80": 14.0,
         "85": 7.0,
-        "86": 36.0,
+        "86": 38.0,
         "89": 0.0,
         "90": 0.0,
         "91": 2.0,
         "92": 4.0,
         "93": 0.0,
         "95": 11.0,
-        "96": 6.0,
+        "96": 8.0,
         "97": 1.0,
         "98": 1.0,
-        "99": 43.0
+        "99": 47.0
       },
-      "waiverRank": 3
+      "waiverRank": 6
     },
     {
       "abbrev": "JEFE",
@@ -7255,7 +7535,7 @@
         "124": 2.0,
         "125": 0.0,
         "128": 0.0,
-        "129": 1.0,
+        "129": 2.0,
         "130": 6.0,
         "132": 2.0,
         "133": 1.0,
@@ -7263,38 +7543,38 @@
         "135": 0.0,
         "136": 0.0,
         "19": 1.0,
-        "198": 10.0,
-        "20": 7.0,
+        "198": 11.0,
+        "20": 8.0,
         "201": 0.0,
         "206": 0.0,
         "209": 0.0,
-        "24": 2243.0,
-        "25": 17.0,
+        "24": 2486.0,
+        "25": 19.0,
         "26": 0.0,
-        "3": 3246.0,
+        "3": 3471.0,
         "4": 20.0,
-        "42": 4151.0,
-        "43": 28.0,
+        "42": 4507.0,
+        "43": 32.0,
         "44": 0.0,
-        "53": 348.0,
+        "53": 380.0,
         "63": 0.0,
-        "72": 7.0,
+        "72": 8.0,
         "77": 11.0,
         "80": 12.0,
         "85": 6.0,
-        "86": 27.0,
+        "86": 28.0,
         "89": 0.0,
         "90": 0.0,
-        "91": 4.0,
+        "91": 5.0,
         "92": 2.0,
         "93": 0.0,
-        "95": 10.0,
+        "95": 11.0,
         "96": 6.0,
         "97": 0.0,
         "98": 0.0,
-        "99": 36.0
+        "99": 40.0
       },
-      "waiverRank": 2
+      "waiverRank": 4
     }
   ]
 }
